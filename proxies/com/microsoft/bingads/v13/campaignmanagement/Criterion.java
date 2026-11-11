@@ -50,14 +50,22 @@ import jakarta.xml.bind.annotation.XmlType;
     LocationIntentCriterion.class,
     AudienceCriterion.class,
     ProfileCriterion.class,
+    CustomLinkedInCriterion.class,
     StoreCriterion.class,
     DealCriterion.class,
-    GenreCriterion.class
+    GenreCriterion.class,
+    PlacementCriterion.class,
+    TopicCriterion.class,
+    ChannelPlacementCriterion.class
 })
 public class Criterion {
 
     @XmlElement(name = "Type", nillable = true)
     protected String type;
+
+    public Criterion() {
+        this.type = "Criterion";
+    }
 
     /**
      * Gets the value of the type property.
@@ -80,7 +88,7 @@ public class Criterion {
      *     
      */
     public void setType(String value) {
-        this.type = value;
+
     }
 
 }

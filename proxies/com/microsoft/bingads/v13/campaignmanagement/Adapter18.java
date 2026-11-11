@@ -5,16 +5,16 @@ import java.util.Collection;
 import jakarta.xml.bind.annotation.adapters.XmlAdapter;
 
 public class Adapter18
-    extends XmlAdapter<String, Collection<ConversionGoalType>>
+    extends XmlAdapter<String, Collection<AssetGroupListingGroupAdditionalField>>
 {
 
 
-    public Collection<ConversionGoalType> unmarshal(String value) {
-        return (com.microsoft.bingads.v13.campaignmanagement.ConversionGoalTypeConverter.convertToList(value));
+    public Collection<AssetGroupListingGroupAdditionalField> unmarshal(String value) {
+        return (com.microsoft.bingads.v13.campaignmanagement.AssetGroupListingGroupAdditionalFieldConverter.convertToList(value));
     }
 
-    public String marshal(Collection<ConversionGoalType> value) {
-        return (com.microsoft.bingads.v13.campaignmanagement.ConversionGoalTypeConverter.convertToString(value));
+    public String marshal(Collection<AssetGroupListingGroupAdditionalField> value) {
+        return (com.microsoft.bingads.v13.campaignmanagement.AssetGroupListingGroupAdditionalFieldConverter.convertToString(value));
     }
 
 }

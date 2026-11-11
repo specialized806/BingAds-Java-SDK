@@ -1,6 +1,7 @@
 
 package com.microsoft.bingads.v13.campaignmanagement;
 
+import java.util.Calendar;
 import java.util.Collection;
 import jakarta.xml.bind.annotation.XmlAccessType;
 import jakarta.xml.bind.annotation.XmlAccessorType;
@@ -21,21 +22,35 @@ import jakarta.xml.bind.annotation.adapters.XmlJavaTypeAdapter;
  *     <restriction base="{http://www.w3.org/2001/XMLSchema}anyType">
  *       <sequence>
  *         <element name="AudienceAdsBidAdjustment" type="{http://www.w3.org/2001/XMLSchema}int" minOccurs="0"/>
+ *         <element name="BidStrategyScope" type="{https://bingads.microsoft.com/CampaignManagement/v13}EntityScope" minOccurs="0"/>
  *         <element name="BiddingScheme" type="{https://bingads.microsoft.com/CampaignManagement/v13}BiddingScheme" minOccurs="0"/>
+ *         <element name="BrandColor" type="{https://bingads.microsoft.com/CampaignManagement/v13}ArrayOfAssetLink" minOccurs="0"/>
+ *         <element name="BrandLogo" type="{https://bingads.microsoft.com/CampaignManagement/v13}ArrayOfAssetLink" minOccurs="0"/>
  *         <element name="BudgetType" type="{https://bingads.microsoft.com/CampaignManagement/v13}BudgetLimitType" minOccurs="0"/>
+ *         <element name="BusinessName" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/>
  *         <element name="DailyBudget" type="{http://www.w3.org/2001/XMLSchema}double" minOccurs="0"/>
+ *         <element name="DealIds" type="{http://schemas.microsoft.com/2003/10/Serialization/Arrays}ArrayOflong" minOccurs="0"/>
+ *         <element name="EndDate" type="{http://www.w3.org/2001/XMLSchema}dateTime" minOccurs="0"/>
  *         <element name="ExperimentId" type="{http://www.w3.org/2001/XMLSchema}long" minOccurs="0"/>
  *         <element name="FinalUrlSuffix" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/>
  *         <element name="ForwardCompatibilityMap" type="{http://schemas.datacontract.org/2004/07/System.Collections.Generic}ArrayOfKeyValuePairOfstringstring" minOccurs="0"/>
  *         <element name="GoalIds" type="{http://schemas.microsoft.com/2003/10/Serialization/Arrays}ArrayOflong" minOccurs="0"/>
  *         <element name="Id" type="{http://www.w3.org/2001/XMLSchema}long" minOccurs="0"/>
+ *         <element name="IsDealCampaign" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="IsPolitical" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="MarketingObjective" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/>
+ *         <element name="MessagingRestrictions" type="{https://bingads.microsoft.com/CampaignManagement/v13}ArrayOfAssetLink" minOccurs="0"/>
  *         <element name="MultimediaAdsBidAdjustment" type="{http://www.w3.org/2001/XMLSchema}int" minOccurs="0"/>
  *         <element name="Name" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/>
+ *         <element name="PrivacyStatus" type="{https://bingads.microsoft.com/CampaignManagement/v13}CampaignPrivacyStatus" minOccurs="0"/>
+ *         <element name="StartDate" type="{http://www.w3.org/2001/XMLSchema}dateTime" minOccurs="0"/>
  *         <element name="Status" type="{https://bingads.microsoft.com/CampaignManagement/v13}CampaignStatus" minOccurs="0"/>
  *         <element name="SubType" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/>
+ *         <element name="TermExclusions" type="{https://bingads.microsoft.com/CampaignManagement/v13}ArrayOfAssetLink" minOccurs="0"/>
  *         <element name="TimeZone" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/>
  *         <element name="TrackingUrlTemplate" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/>
  *         <element name="UrlCustomParameters" type="{https://bingads.microsoft.com/CampaignManagement/v13}CustomParameters" minOccurs="0"/>
+ *         <element name="UseCampaignLevelDates" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="CampaignType" type="{https://bingads.microsoft.com/CampaignManagement/v13}CampaignType" minOccurs="0"/>
  *         <element name="Settings" type="{https://bingads.microsoft.com/CampaignManagement/v13}ArrayOfSetting" minOccurs="0"/>
  *         <element name="BudgetId" type="{http://www.w3.org/2001/XMLSchema}long" minOccurs="0"/>
@@ -53,21 +68,35 @@ import jakarta.xml.bind.annotation.adapters.XmlJavaTypeAdapter;
 @XmlAccessorType(XmlAccessType.FIELD)
 @XmlType(name = "Campaign", propOrder = {
     "audienceAdsBidAdjustment",
+    "bidStrategyScope",
     "biddingScheme",
+    "brandColor",
+    "brandLogo",
     "budgetType",
+    "businessName",
     "dailyBudget",
+    "dealIds",
+    "endDate",
     "experimentId",
     "finalUrlSuffix",
     "forwardCompatibilityMap",
     "goalIds",
     "id",
+    "isDealCampaign",
+    "isPolitical",
+    "marketingObjective",
+    "messagingRestrictions",
     "multimediaAdsBidAdjustment",
     "name",
+    "privacyStatus",
+    "startDate",
     "status",
     "subType",
+    "termExclusions",
     "timeZone",
     "trackingUrlTemplate",
     "urlCustomParameters",
+    "useCampaignLevelDates",
     "campaignType",
     "settings",
     "budgetId",
@@ -79,13 +108,28 @@ public class Campaign {
 
     @XmlElement(name = "AudienceAdsBidAdjustment", nillable = true)
     protected Integer audienceAdsBidAdjustment;
+    @XmlElement(name = "BidStrategyScope", nillable = true)
+    @XmlSchemaType(name = "string")
+    protected EntityScope bidStrategyScope;
     @XmlElement(name = "BiddingScheme", nillable = true)
     protected BiddingScheme biddingScheme;
+    @XmlElement(name = "BrandColor", nillable = true)
+    protected ArrayOfAssetLink brandColor;
+    @XmlElement(name = "BrandLogo", nillable = true)
+    protected ArrayOfAssetLink brandLogo;
     @XmlElement(name = "BudgetType", nillable = true)
     @XmlSchemaType(name = "string")
     protected BudgetLimitType budgetType;
+    @XmlElement(name = "BusinessName", nillable = true)
+    protected String businessName;
     @XmlElement(name = "DailyBudget", nillable = true)
     protected Double dailyBudget;
+    @XmlElement(name = "DealIds", nillable = true)
+    protected ArrayOflong dealIds;
+    @XmlElement(name = "EndDate", type = String.class, nillable = true)
+    @XmlJavaTypeAdapter(Adapter1 .class)
+    @XmlSchemaType(name = "dateTime")
+    protected Calendar endDate;
     @XmlElement(name = "ExperimentId", nillable = true)
     protected Long experimentId;
     @XmlElement(name = "FinalUrlSuffix", nillable = true)
@@ -96,23 +140,42 @@ public class Campaign {
     protected ArrayOflong goalIds;
     @XmlElement(name = "Id", nillable = true)
     protected Long id;
+    @XmlElement(name = "IsDealCampaign", nillable = true)
+    protected Boolean isDealCampaign;
+    @XmlElement(name = "IsPolitical")
+    protected Boolean isPolitical;
+    @XmlElement(name = "MarketingObjective", nillable = true)
+    protected String marketingObjective;
+    @XmlElement(name = "MessagingRestrictions", nillable = true)
+    protected ArrayOfAssetLink messagingRestrictions;
     @XmlElement(name = "MultimediaAdsBidAdjustment", nillable = true)
     protected Integer multimediaAdsBidAdjustment;
     @XmlElement(name = "Name", nillable = true)
     protected String name;
+    @XmlElement(name = "PrivacyStatus", nillable = true)
+    @XmlSchemaType(name = "string")
+    protected CampaignPrivacyStatus privacyStatus;
+    @XmlElement(name = "StartDate", type = String.class, nillable = true)
+    @XmlJavaTypeAdapter(Adapter1 .class)
+    @XmlSchemaType(name = "dateTime")
+    protected Calendar startDate;
     @XmlElement(name = "Status", nillable = true)
     @XmlSchemaType(name = "string")
     protected CampaignStatus status;
     @XmlElement(name = "SubType", nillable = true)
     protected String subType;
+    @XmlElement(name = "TermExclusions", nillable = true)
+    protected ArrayOfAssetLink termExclusions;
     @XmlElement(name = "TimeZone", nillable = true)
     protected String timeZone;
     @XmlElement(name = "TrackingUrlTemplate", nillable = true)
     protected String trackingUrlTemplate;
     @XmlElement(name = "UrlCustomParameters", nillable = true)
     protected CustomParameters urlCustomParameters;
+    @XmlElement(name = "UseCampaignLevelDates", nillable = true)
+    protected Boolean useCampaignLevelDates;
     @XmlElement(name = "CampaignType", type = String.class, nillable = true)
-    @XmlJavaTypeAdapter(Adapter3 .class)
+    @XmlJavaTypeAdapter(Adapter5 .class)
     protected Collection<CampaignType> campaignType;
     @XmlElement(name = "Settings", nillable = true)
     protected ArrayOfSetting settings;
@@ -150,6 +213,30 @@ public class Campaign {
     }
 
     /**
+     * Gets the value of the bidStrategyScope property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link EntityScope }
+     *     
+     */
+    public EntityScope getBidStrategyScope() {
+        return bidStrategyScope;
+    }
+
+    /**
+     * Sets the value of the bidStrategyScope property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link EntityScope }
+     *     
+     */
+    public void setBidStrategyScope(EntityScope value) {
+        this.bidStrategyScope = value;
+    }
+
+    /**
      * Gets the value of the biddingScheme property.
      * 
      * @return
@@ -171,6 +258,54 @@ public class Campaign {
      */
     public void setBiddingScheme(BiddingScheme value) {
         this.biddingScheme = value;
+    }
+
+    /**
+     * Gets the value of the brandColor property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link ArrayOfAssetLink }
+     *     
+     */
+    public ArrayOfAssetLink getBrandColor() {
+        return brandColor;
+    }
+
+    /**
+     * Sets the value of the brandColor property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link ArrayOfAssetLink }
+     *     
+     */
+    public void setBrandColor(ArrayOfAssetLink value) {
+        this.brandColor = value;
+    }
+
+    /**
+     * Gets the value of the brandLogo property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link ArrayOfAssetLink }
+     *     
+     */
+    public ArrayOfAssetLink getBrandLogo() {
+        return brandLogo;
+    }
+
+    /**
+     * Sets the value of the brandLogo property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link ArrayOfAssetLink }
+     *     
+     */
+    public void setBrandLogo(ArrayOfAssetLink value) {
+        this.brandLogo = value;
     }
 
     /**
@@ -198,6 +333,30 @@ public class Campaign {
     }
 
     /**
+     * Gets the value of the businessName property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getBusinessName() {
+        return businessName;
+    }
+
+    /**
+     * Sets the value of the businessName property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setBusinessName(String value) {
+        this.businessName = value;
+    }
+
+    /**
      * Gets the value of the dailyBudget property.
      * 
      * @return
@@ -219,6 +378,54 @@ public class Campaign {
      */
     public void setDailyBudget(Double value) {
         this.dailyBudget = value;
+    }
+
+    /**
+     * Gets the value of the dealIds property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link ArrayOflong }
+     *     
+     */
+    public ArrayOflong getDealIds() {
+        return dealIds;
+    }
+
+    /**
+     * Sets the value of the dealIds property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link ArrayOflong }
+     *     
+     */
+    public void setDealIds(ArrayOflong value) {
+        this.dealIds = value;
+    }
+
+    /**
+     * Gets the value of the endDate property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public Calendar getEndDate() {
+        return endDate;
+    }
+
+    /**
+     * Sets the value of the endDate property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setEndDate(Calendar value) {
+        this.endDate = value;
     }
 
     /**
@@ -342,6 +549,102 @@ public class Campaign {
     }
 
     /**
+     * Gets the value of the isDealCampaign property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getIsDealCampaign() {
+        return isDealCampaign;
+    }
+
+    /**
+     * Sets the value of the isDealCampaign property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setIsDealCampaign(Boolean value) {
+        this.isDealCampaign = value;
+    }
+
+    /**
+     * Gets the value of the isPolitical property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getIsPolitical() {
+        return isPolitical;
+    }
+
+    /**
+     * Sets the value of the isPolitical property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setIsPolitical(Boolean value) {
+        this.isPolitical = value;
+    }
+
+    /**
+     * Gets the value of the marketingObjective property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public String getMarketingObjective() {
+        return marketingObjective;
+    }
+
+    /**
+     * Sets the value of the marketingObjective property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setMarketingObjective(String value) {
+        this.marketingObjective = value;
+    }
+
+    /**
+     * Gets the value of the messagingRestrictions property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link ArrayOfAssetLink }
+     *     
+     */
+    public ArrayOfAssetLink getMessagingRestrictions() {
+        return messagingRestrictions;
+    }
+
+    /**
+     * Sets the value of the messagingRestrictions property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link ArrayOfAssetLink }
+     *     
+     */
+    public void setMessagingRestrictions(ArrayOfAssetLink value) {
+        this.messagingRestrictions = value;
+    }
+
+    /**
      * Gets the value of the multimediaAdsBidAdjustment property.
      * 
      * @return
@@ -390,6 +693,54 @@ public class Campaign {
     }
 
     /**
+     * Gets the value of the privacyStatus property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link CampaignPrivacyStatus }
+     *     
+     */
+    public CampaignPrivacyStatus getPrivacyStatus() {
+        return privacyStatus;
+    }
+
+    /**
+     * Sets the value of the privacyStatus property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link CampaignPrivacyStatus }
+     *     
+     */
+    public void setPrivacyStatus(CampaignPrivacyStatus value) {
+        this.privacyStatus = value;
+    }
+
+    /**
+     * Gets the value of the startDate property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link String }
+     *     
+     */
+    public Calendar getStartDate() {
+        return startDate;
+    }
+
+    /**
+     * Sets the value of the startDate property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link String }
+     *     
+     */
+    public void setStartDate(Calendar value) {
+        this.startDate = value;
+    }
+
+    /**
      * Gets the value of the status property.
      * 
      * @return
@@ -435,6 +786,30 @@ public class Campaign {
      */
     public void setSubType(String value) {
         this.subType = value;
+    }
+
+    /**
+     * Gets the value of the termExclusions property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link ArrayOfAssetLink }
+     *     
+     */
+    public ArrayOfAssetLink getTermExclusions() {
+        return termExclusions;
+    }
+
+    /**
+     * Sets the value of the termExclusions property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link ArrayOfAssetLink }
+     *     
+     */
+    public void setTermExclusions(ArrayOfAssetLink value) {
+        this.termExclusions = value;
     }
 
     /**
@@ -507,6 +882,30 @@ public class Campaign {
      */
     public void setUrlCustomParameters(CustomParameters value) {
         this.urlCustomParameters = value;
+    }
+
+    /**
+     * Gets the value of the useCampaignLevelDates property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getUseCampaignLevelDates() {
+        return useCampaignLevelDates;
+    }
+
+    /**
+     * Sets the value of the useCampaignLevelDates property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setUseCampaignLevelDates(Boolean value) {
+        this.useCampaignLevelDates = value;
     }
 
     /**

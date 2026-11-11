@@ -43,8 +43,8 @@ import jakarta.xml.bind.annotation.XmlType;
     "type"
 })
 @XmlSeeAlso({
-    NegativeCampaignCriterion.class,
-    BiddableCampaignCriterion.class
+    BiddableCampaignCriterion.class,
+    NegativeCampaignCriterion.class
 })
 public class CampaignCriterion {
 
@@ -61,6 +61,10 @@ public class CampaignCriterion {
     protected CampaignCriterionStatus status;
     @XmlElement(name = "Type", nillable = true)
     protected String type;
+
+    public CampaignCriterion() {
+        this.type = "CampaignCriterion";
+    }
 
     /**
      * Gets the value of the campaignId property.
@@ -195,7 +199,7 @@ public class CampaignCriterion {
      *     
      */
     public void setType(String value) {
-        this.type = value;
+
     }
 
 }

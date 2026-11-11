@@ -66,6 +66,10 @@ import jakarta.xml.bind.annotation.XmlType;
  *     <enumeration value="AverageCpm"/>
  *     <enumeration value="ConversionsQualified"/>
  *     <enumeration value="AllConversionsQualified"/>
+ *     <enumeration value="GoalId"/>
+ *     <enumeration value="MarketingObjective"/>
+ *     <enumeration value="Channel"/>
+ *     <enumeration value="SubChannel"/>
  *   </restriction>
  * </simpleType>
  * }</pre>
@@ -180,7 +184,15 @@ public enum AdExtensionByAdReportColumn {
     @XmlEnumValue("ConversionsQualified")
     CONVERSIONS_QUALIFIED("ConversionsQualified"),
     @XmlEnumValue("AllConversionsQualified")
-    ALL_CONVERSIONS_QUALIFIED("AllConversionsQualified");
+    ALL_CONVERSIONS_QUALIFIED("AllConversionsQualified"),
+    @XmlEnumValue("GoalId")
+    GOAL_ID("GoalId"),
+    @XmlEnumValue("MarketingObjective")
+    MARKETING_OBJECTIVE("MarketingObjective"),
+    @XmlEnumValue("Channel")
+    CHANNEL("Channel"),
+    @XmlEnumValue("SubChannel")
+    SUB_CHANNEL("SubChannel");
     private final String value;
 
     AdExtensionByAdReportColumn(String v) {

@@ -16,6 +16,8 @@ import com.microsoft.bingads.v13.internal.bulk.entities.BulkAdGroupNegativeSites
 import com.microsoft.bingads.v13.internal.bulk.entities.BulkCampaignNegativeSitesIdentifier;
 import com.microsoft.bingads.v13.internal.bulk.entities.BulkEntityIdentifier;
 import com.microsoft.bingads.v13.internal.bulk.entities.SingleRecordBulkEntity;
+import com.microsoft.bingads.v13.internal.bulk.entities.BulkSharedNegativeSite;
+import com.microsoft.bingads.v13.internal.bulk.entities.BulkSharedSite;
 
 /**
  * Reserved for internal use.
@@ -150,6 +152,12 @@ public class StaticBulkObjectFactory implements BulkObjectFactory {
             @Override
             public SingleRecordBulkEntity create() {
                 return new BulkAdGroupDynamicSearchAdTarget();
+            }
+        }));        
+        m.put(StringTable.AdGroupUrlTarget, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAdGroupUrlTarget();
             }
         }));        
         m.put(StringTable.Keyword, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
@@ -338,6 +346,18 @@ public class StaticBulkObjectFactory implements BulkObjectFactory {
                 return new BulkCustomerListItem();
             }
         }));
+        m.put(StringTable.CompanyList, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkCompanyList();
+            }
+        }));
+        m.put(StringTable.CompanyItem, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkCompanyItem();
+            }
+        }));
         m.put(StringTable.AdGroupCombinedListAssociation, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
             @Override
             public SingleRecordBulkEntity create() {
@@ -384,6 +404,36 @@ public class StaticBulkObjectFactory implements BulkObjectFactory {
             @Override
             public SingleRecordBulkEntity create() {
                 return new BulkCampaignNegativeCustomerListAssociation();
+            }
+        }));
+        m.put(StringTable.ImpressionBasedRemarketingList, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkImpressionBasedRemarketingList();
+            }
+        }));
+        m.put(StringTable.AdGroupImpressionBasedRemarketingListAssociation, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAdGroupImpressionBasedRemarketingListAssociation();
+            }
+        }));
+        m.put(StringTable.AdGroupNegativeImpressionBasedRemarketingListAssociation, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAdGroupNegativeImpressionBasedRemarketingListAssociation();
+            }
+        }));
+        m.put(StringTable.CampaignImpressionBasedRemarketingListAssociation, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkCampaignImpressionBasedRemarketingListAssociation();
+            }
+        }));
+        m.put(StringTable.CampaignNegativeImpressionBasedRemarketingListAssociation, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkCampaignNegativeImpressionBasedRemarketingListAssociation();
             }
         }));
         m.put(StringTable.CalloutAdExtension, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
@@ -686,6 +736,18 @@ public class StaticBulkObjectFactory implements BulkObjectFactory {
                 return new BulkInMarketAudience();
             }
         }));
+        m.put(StringTable.AIPromptAudience, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAIPromptAudience();
+            }
+        }));
+        m.put(StringTable.AdGroupAIPromptAssociation, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAdGroupAIPromptAssociation();
+            }
+        }));
         m.put(StringTable.AdGroupInMarketAudienceAssociation, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
             @Override
             public SingleRecordBulkEntity create() {
@@ -840,6 +902,12 @@ public class StaticBulkObjectFactory implements BulkObjectFactory {
                 return new BulkAdGroupGenreCriterion();
             }
         }));
+        m.put(StringTable.AdGroupTopicCriterion, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAdGroupTopicCriterion();
+            }
+        }));
         m.put(StringTable.AdGroupLocationCriterion, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
             @Override
             public SingleRecordBulkEntity create() {
@@ -947,6 +1015,24 @@ public class StaticBulkObjectFactory implements BulkObjectFactory {
             @Override
             public SingleRecordBulkEntity create() {
                 return new BulkCampaignLocationIntentCriterion();
+            }
+        }));
+        m.put(StringTable.CampaignNegativeAgeCriterion, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkCampaignNegativeAgeCriterion();
+            }
+        }));
+        m.put(StringTable.CampaignNegativeDeviceCriterion, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkCampaignNegativeDeviceCriterion();
+            }
+        }));
+        m.put(StringTable.CampaignNegativeGenderCriterion, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkCampaignNegativeGenderCriterion();
             }
         }));
         m.put(StringTable.CampaignNegativeLocationCriterion, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
@@ -1141,6 +1227,200 @@ public class StaticBulkObjectFactory implements BulkObjectFactory {
             @Override
             public SingleRecordBulkEntity create() {
                 return new BulkAdGroupHotelCheckInDateCriterion();
+            }
+        }));
+        
+        m.put(StringTable.SeasonalityAdjustment, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkSeasonalityAdjustment();
+            }
+        }));
+        
+        m.put(StringTable.DataExclusion, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkDataExclusion();
+            }
+        }));
+        m.put("Account Negative Keyword List", new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAccountNegativeKeywordList();
+            }
+        }));
+        m.put("Account Negative Keyword List Association", new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAccountNegativeKeywordListAssociation();
+            }
+        }));
+        m.put("Account Shared Negative Keyword", new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAccountSharedNegativeKeyword();
+            }
+        }));
+        m.put(StringTable.EventGoal, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkEventGoal();
+            }
+        }));
+        m.put(StringTable.UrlGoal, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkUrlGoal();
+            }
+        }));
+        m.put(StringTable.OfflineConversionGoal, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkOfflineConversionGoal();
+            }
+        }));
+        m.put(StringTable.AppInstallGoal, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAppInstallGoal();
+            }
+        }));
+        m.put(StringTable.AppDownloadGoal, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAppDownloadGoal();
+            }
+        }));
+        m.put(StringTable.AccountContentNegativeKeywordList, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAccountContentNegativeKeywordList();
+            }
+        }));
+        m.put(StringTable.AccountContentNegativeKeywordListAssociation, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAccountContentNegativeKeywordListAssociation();
+            }
+        }));
+        m.put(StringTable.AccountContentSharedNegativeKeyword, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAccountContentSharedNegativeKeyword();
+            }
+        }));
+        m.put(StringTable.PagesViewedPerVisitGoal, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkPagesViewedPerVisitGoal();
+            }
+        }));
+        m.put(StringTable.DurationGoal, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkDurationGoal();
+            }
+        }));
+        m.put(StringTable.InStoreTransactionGoal, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkInStoreTransactionGoal();
+            }
+        }));
+        m.put(StringTable.ProductGoal, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkProductGoal();
+            }
+        }));
+        m.put(StringTable.InStoreVisitGoal, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkInStoreVisitGoal();
+            }
+        }));
+        m.put(StringTable.AssetGroupSearchTheme, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAssetGroupSearchTheme();
+            }
+        }));
+        m.put(StringTable.BrandList, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkBrandList();
+            }
+        }));
+        m.put(StringTable.BrandItem, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkBrandItem();
+            }
+        }));
+        m.put(StringTable.CampaignBrandList, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkCampaignBrandListAssociation();
+            }
+        }));
+        m.put(StringTable.AssetGroupUrlTarget, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAssetGroupUrlTarget();
+            }
+        }));
+        m.put(StringTable.NewCustomerAcquisitionGoal, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkNewCustomerAcquisitionGoal();
+            }
+        }));
+        m.put(StringTable.AccountPlacementExclusionList, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAccountPlacementExclusionList();
+            }
+        }));
+        m.put(StringTable.AccountPlacementExclusionListItem, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkSharedListNegativeSite();
+            }
+        }));
+        m.put(StringTable.CampaignAccountPlacementListAssociation, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAccountPlacementExclusionListAssociation();
+            }
+        }));
+        m.put(StringTable.AccountPlacementInclusionList, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAccountPlacementInclusionList();
+            }
+        }));
+        m.put(StringTable.AccountPlacementInclusionListItem, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkSharedListSite();
+            }
+        }));
+        m.put(StringTable.CampaignAccountPlacementInclusionListAssociation, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkAccountPlacementInclusionListAssociation();
+            }
+        }));
+        m.put(StringTable.Topic, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkTopic();
+            }
+        }));
+        m.put(StringTable.ContentPlacement, new EntityInfo(new Creator<SingleRecordBulkEntity>() {
+            @Override
+            public SingleRecordBulkEntity create() {
+                return new BulkContentPlacement();
             }
         }));
         

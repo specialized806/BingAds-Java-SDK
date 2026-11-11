@@ -93,6 +93,7 @@ public class ObjectFactory {
     private static final QName _ArrayOfAgeGenderAudienceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfAgeGenderAudienceReportColumn");
     private static final QName _AgeGenderAudienceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "AgeGenderAudienceReportColumn");
     private static final QName _AgeGenderAudienceReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "AgeGenderAudienceReportFilter");
+    private static final QName _AssetGroupStatusReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "AssetGroupStatusReportFilter");
     private static final QName _ProfessionalDemographicsAudienceReportRequest_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ProfessionalDemographicsAudienceReportRequest");
     private static final QName _ArrayOfProfessionalDemographicsAudienceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfProfessionalDemographicsAudienceReportColumn");
     private static final QName _ProfessionalDemographicsAudienceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ProfessionalDemographicsAudienceReportColumn");
@@ -105,7 +106,6 @@ public class ObjectFactory {
     private static final QName _ArrayOfPublisherUsagePerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfPublisherUsagePerformanceReportColumn");
     private static final QName _PublisherUsagePerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "PublisherUsagePerformanceReportColumn");
     private static final QName _PublisherUsagePerformanceReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "PublisherUsagePerformanceReportFilter");
-    private static final QName _AssetGroupStatusReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "AssetGroupStatusReportFilter");
     private static final QName _SearchQueryPerformanceReportRequest_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "SearchQueryPerformanceReportRequest");
     private static final QName _ArrayOfSearchQueryPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfSearchQueryPerformanceReportColumn");
     private static final QName _SearchQueryPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "SearchQueryPerformanceReportColumn");
@@ -156,6 +156,7 @@ public class ObjectFactory {
     private static final QName _ArrayOfProductPartitionPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfProductPartitionPerformanceReportColumn");
     private static final QName _ProductPartitionPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ProductPartitionPerformanceReportColumn");
     private static final QName _ProductPartitionPerformanceReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ProductPartitionPerformanceReportFilter");
+    private static final QName _CampaignTypeReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "CampaignTypeReportFilter");
     private static final QName _ProductPartitionUnitPerformanceReportRequest_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ProductPartitionUnitPerformanceReportRequest");
     private static final QName _ArrayOfProductPartitionUnitPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfProductPartitionUnitPerformanceReportColumn");
     private static final QName _ProductPartitionUnitPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ProductPartitionUnitPerformanceReportColumn");
@@ -200,6 +201,60 @@ public class ObjectFactory {
     private static final QName _ArrayOfHotelGroupPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfHotelGroupPerformanceReportColumn");
     private static final QName _HotelGroupPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "HotelGroupPerformanceReportColumn");
     private static final QName _HotelGroupPerformanceReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "HotelGroupPerformanceReportFilter");
+    private static final QName _AssetGroupPerformanceReportRequest_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "AssetGroupPerformanceReportRequest");
+    private static final QName _ArrayOfAssetGroupPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfAssetGroupPerformanceReportColumn");
+    private static final QName _AssetGroupPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "AssetGroupPerformanceReportColumn");
+    private static final QName _AssetGroupPerformanceReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "AssetGroupPerformanceReportFilter");
+    private static final QName _AccountThroughAssetGroupReportScope_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "AccountThroughAssetGroupReportScope");
+    private static final QName _ArrayOfAssetGroupReportScope_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfAssetGroupReportScope");
+    private static final QName _AssetGroupReportScope_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "AssetGroupReportScope");
+    private static final QName _SearchInsightPerformanceReportRequest_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "SearchInsightPerformanceReportRequest");
+    private static final QName _ArrayOfSearchInsightPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfSearchInsightPerformanceReportColumn");
+    private static final QName _SearchInsightPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "SearchInsightPerformanceReportColumn");
+    private static final QName _SearchInsightPerformanceReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "SearchInsightPerformanceReportFilter");
+    private static final QName _AssetPerformanceReportRequest_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "AssetPerformanceReportRequest");
+    private static final QName _ArrayOfAssetPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfAssetPerformanceReportColumn");
+    private static final QName _AssetPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "AssetPerformanceReportColumn");
+    private static final QName _CategoryInsightsReportRequest_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "CategoryInsightsReportRequest");
+    private static final QName _ArrayOfCategoryInsightsReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfCategoryInsightsReportColumn");
+    private static final QName _CategoryInsightsReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "CategoryInsightsReportColumn");
+    private static final QName _CategoryInsightsReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "CategoryInsightsReportFilter");
+    private static final QName _CategoryClickCoverageReportRequest_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "CategoryClickCoverageReportRequest");
+    private static final QName _ArrayOfCategoryClickCoverageReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfCategoryClickCoverageReportColumn");
+    private static final QName _CategoryClickCoverageReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "CategoryClickCoverageReportColumn");
+    private static final QName _CategoryClickCoverageReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "CategoryClickCoverageReportFilter");
+    private static final QName _CombinationPerformanceReportRequest_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "CombinationPerformanceReportRequest");
+    private static final QName _ArrayOfCombinationPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfCombinationPerformanceReportColumn");
+    private static final QName _CombinationPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "CombinationPerformanceReportColumn");
+    private static final QName _CombinationPerformanceReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "CombinationPerformanceReportFilter");
+    private static final QName _AppsPerformanceReportRequest_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "AppsPerformanceReportRequest");
+    private static final QName _ArrayOfAppsPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfAppsPerformanceReportColumn");
+    private static final QName _AppsPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "AppsPerformanceReportColumn");
+    private static final QName _AppsPerformanceReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "AppsPerformanceReportFilter");
+    private static final QName _FeedItemPerformanceReportRequest_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "FeedItemPerformanceReportRequest");
+    private static final QName _ArrayOfFeedItemPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfFeedItemPerformanceReportColumn");
+    private static final QName _FeedItemPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "FeedItemPerformanceReportColumn");
+    private static final QName _FeedItemPerformanceReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "FeedItemPerformanceReportFilter");
+    private static final QName _TravelQueryInsightReportRequest_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "TravelQueryInsightReportRequest");
+    private static final QName _ArrayOfTravelQueryInsightReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfTravelQueryInsightReportColumn");
+    private static final QName _TravelQueryInsightReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "TravelQueryInsightReportColumn");
+    private static final QName _TravelQueryInsightReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "TravelQueryInsightReportFilter");
+    private static final QName _BidStrategyReportRequest_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "BidStrategyReportRequest");
+    private static final QName _ArrayOfBidStrategyReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfBidStrategyReportColumn");
+    private static final QName _BidStrategyReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "BidStrategyReportColumn");
+    private static final QName _BidStrategyReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "BidStrategyReportFilter");
+    private static final QName _MSClickIdPerformanceReportRequest_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "MSClickIdPerformanceReportRequest");
+    private static final QName _ArrayOfMSClickIdPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfMSClickIdPerformanceReportColumn");
+    private static final QName _MSClickIdPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "MSClickIdPerformanceReportColumn");
+    private static final QName _MSClickIdPerformanceReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "MSClickIdPerformanceReportFilter");
+    private static final QName _MMMPerformanceReportRequest_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "MMMPerformanceReportRequest");
+    private static final QName _ArrayOfMMMPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfMMMPerformanceReportColumn");
+    private static final QName _MMMPerformanceReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "MMMPerformanceReportColumn");
+    private static final QName _MMMPerformanceReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "MMMPerformanceReportFilter");
+    private static final QName _SearchTermLandingPageReportRequest_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "SearchTermLandingPageReportRequest");
+    private static final QName _ArrayOfSearchTermLandingPageReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ArrayOfSearchTermLandingPageReportColumn");
+    private static final QName _SearchTermLandingPageReportColumn_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "SearchTermLandingPageReportColumn");
+    private static final QName _SearchTermLandingPageReportFilter_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "SearchTermLandingPageReportFilter");
     private static final QName _ApplicationToken_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "ApplicationToken");
     private static final QName _AuthenticationToken_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "AuthenticationToken");
     private static final QName _CustomerAccountId_QNAME = new QName("https://bingads.microsoft.com/Reporting/v13", "CustomerAccountId");
@@ -1542,6 +1597,416 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link AssetGroupPerformanceReportRequest }
+     * 
+     * @return
+     *     the new instance of {@link AssetGroupPerformanceReportRequest }
+     */
+    public AssetGroupPerformanceReportRequest createAssetGroupPerformanceReportRequest() {
+        return new AssetGroupPerformanceReportRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAssetGroupPerformanceReportColumn }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAssetGroupPerformanceReportColumn }
+     */
+    public ArrayOfAssetGroupPerformanceReportColumn createArrayOfAssetGroupPerformanceReportColumn() {
+        return new ArrayOfAssetGroupPerformanceReportColumn();
+    }
+
+    /**
+     * Create an instance of {@link AssetGroupPerformanceReportFilter }
+     * 
+     * @return
+     *     the new instance of {@link AssetGroupPerformanceReportFilter }
+     */
+    public AssetGroupPerformanceReportFilter createAssetGroupPerformanceReportFilter() {
+        return new AssetGroupPerformanceReportFilter();
+    }
+
+    /**
+     * Create an instance of {@link AccountThroughAssetGroupReportScope }
+     * 
+     * @return
+     *     the new instance of {@link AccountThroughAssetGroupReportScope }
+     */
+    public AccountThroughAssetGroupReportScope createAccountThroughAssetGroupReportScope() {
+        return new AccountThroughAssetGroupReportScope();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAssetGroupReportScope }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAssetGroupReportScope }
+     */
+    public ArrayOfAssetGroupReportScope createArrayOfAssetGroupReportScope() {
+        return new ArrayOfAssetGroupReportScope();
+    }
+
+    /**
+     * Create an instance of {@link AssetGroupReportScope }
+     * 
+     * @return
+     *     the new instance of {@link AssetGroupReportScope }
+     */
+    public AssetGroupReportScope createAssetGroupReportScope() {
+        return new AssetGroupReportScope();
+    }
+
+    /**
+     * Create an instance of {@link SearchInsightPerformanceReportRequest }
+     * 
+     * @return
+     *     the new instance of {@link SearchInsightPerformanceReportRequest }
+     */
+    public SearchInsightPerformanceReportRequest createSearchInsightPerformanceReportRequest() {
+        return new SearchInsightPerformanceReportRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfSearchInsightPerformanceReportColumn }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfSearchInsightPerformanceReportColumn }
+     */
+    public ArrayOfSearchInsightPerformanceReportColumn createArrayOfSearchInsightPerformanceReportColumn() {
+        return new ArrayOfSearchInsightPerformanceReportColumn();
+    }
+
+    /**
+     * Create an instance of {@link SearchInsightPerformanceReportFilter }
+     * 
+     * @return
+     *     the new instance of {@link SearchInsightPerformanceReportFilter }
+     */
+    public SearchInsightPerformanceReportFilter createSearchInsightPerformanceReportFilter() {
+        return new SearchInsightPerformanceReportFilter();
+    }
+
+    /**
+     * Create an instance of {@link AssetPerformanceReportRequest }
+     * 
+     * @return
+     *     the new instance of {@link AssetPerformanceReportRequest }
+     */
+    public AssetPerformanceReportRequest createAssetPerformanceReportRequest() {
+        return new AssetPerformanceReportRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAssetPerformanceReportColumn }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAssetPerformanceReportColumn }
+     */
+    public ArrayOfAssetPerformanceReportColumn createArrayOfAssetPerformanceReportColumn() {
+        return new ArrayOfAssetPerformanceReportColumn();
+    }
+
+    /**
+     * Create an instance of {@link CategoryInsightsReportRequest }
+     * 
+     * @return
+     *     the new instance of {@link CategoryInsightsReportRequest }
+     */
+    public CategoryInsightsReportRequest createCategoryInsightsReportRequest() {
+        return new CategoryInsightsReportRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfCategoryInsightsReportColumn }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfCategoryInsightsReportColumn }
+     */
+    public ArrayOfCategoryInsightsReportColumn createArrayOfCategoryInsightsReportColumn() {
+        return new ArrayOfCategoryInsightsReportColumn();
+    }
+
+    /**
+     * Create an instance of {@link CategoryInsightsReportFilter }
+     * 
+     * @return
+     *     the new instance of {@link CategoryInsightsReportFilter }
+     */
+    public CategoryInsightsReportFilter createCategoryInsightsReportFilter() {
+        return new CategoryInsightsReportFilter();
+    }
+
+    /**
+     * Create an instance of {@link CategoryClickCoverageReportRequest }
+     * 
+     * @return
+     *     the new instance of {@link CategoryClickCoverageReportRequest }
+     */
+    public CategoryClickCoverageReportRequest createCategoryClickCoverageReportRequest() {
+        return new CategoryClickCoverageReportRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfCategoryClickCoverageReportColumn }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfCategoryClickCoverageReportColumn }
+     */
+    public ArrayOfCategoryClickCoverageReportColumn createArrayOfCategoryClickCoverageReportColumn() {
+        return new ArrayOfCategoryClickCoverageReportColumn();
+    }
+
+    /**
+     * Create an instance of {@link CategoryClickCoverageReportFilter }
+     * 
+     * @return
+     *     the new instance of {@link CategoryClickCoverageReportFilter }
+     */
+    public CategoryClickCoverageReportFilter createCategoryClickCoverageReportFilter() {
+        return new CategoryClickCoverageReportFilter();
+    }
+
+    /**
+     * Create an instance of {@link CombinationPerformanceReportRequest }
+     * 
+     * @return
+     *     the new instance of {@link CombinationPerformanceReportRequest }
+     */
+    public CombinationPerformanceReportRequest createCombinationPerformanceReportRequest() {
+        return new CombinationPerformanceReportRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfCombinationPerformanceReportColumn }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfCombinationPerformanceReportColumn }
+     */
+    public ArrayOfCombinationPerformanceReportColumn createArrayOfCombinationPerformanceReportColumn() {
+        return new ArrayOfCombinationPerformanceReportColumn();
+    }
+
+    /**
+     * Create an instance of {@link CombinationPerformanceReportFilter }
+     * 
+     * @return
+     *     the new instance of {@link CombinationPerformanceReportFilter }
+     */
+    public CombinationPerformanceReportFilter createCombinationPerformanceReportFilter() {
+        return new CombinationPerformanceReportFilter();
+    }
+
+    /**
+     * Create an instance of {@link AppsPerformanceReportRequest }
+     * 
+     * @return
+     *     the new instance of {@link AppsPerformanceReportRequest }
+     */
+    public AppsPerformanceReportRequest createAppsPerformanceReportRequest() {
+        return new AppsPerformanceReportRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAppsPerformanceReportColumn }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAppsPerformanceReportColumn }
+     */
+    public ArrayOfAppsPerformanceReportColumn createArrayOfAppsPerformanceReportColumn() {
+        return new ArrayOfAppsPerformanceReportColumn();
+    }
+
+    /**
+     * Create an instance of {@link AppsPerformanceReportFilter }
+     * 
+     * @return
+     *     the new instance of {@link AppsPerformanceReportFilter }
+     */
+    public AppsPerformanceReportFilter createAppsPerformanceReportFilter() {
+        return new AppsPerformanceReportFilter();
+    }
+
+    /**
+     * Create an instance of {@link FeedItemPerformanceReportRequest }
+     * 
+     * @return
+     *     the new instance of {@link FeedItemPerformanceReportRequest }
+     */
+    public FeedItemPerformanceReportRequest createFeedItemPerformanceReportRequest() {
+        return new FeedItemPerformanceReportRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfFeedItemPerformanceReportColumn }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfFeedItemPerformanceReportColumn }
+     */
+    public ArrayOfFeedItemPerformanceReportColumn createArrayOfFeedItemPerformanceReportColumn() {
+        return new ArrayOfFeedItemPerformanceReportColumn();
+    }
+
+    /**
+     * Create an instance of {@link FeedItemPerformanceReportFilter }
+     * 
+     * @return
+     *     the new instance of {@link FeedItemPerformanceReportFilter }
+     */
+    public FeedItemPerformanceReportFilter createFeedItemPerformanceReportFilter() {
+        return new FeedItemPerformanceReportFilter();
+    }
+
+    /**
+     * Create an instance of {@link TravelQueryInsightReportRequest }
+     * 
+     * @return
+     *     the new instance of {@link TravelQueryInsightReportRequest }
+     */
+    public TravelQueryInsightReportRequest createTravelQueryInsightReportRequest() {
+        return new TravelQueryInsightReportRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfTravelQueryInsightReportColumn }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfTravelQueryInsightReportColumn }
+     */
+    public ArrayOfTravelQueryInsightReportColumn createArrayOfTravelQueryInsightReportColumn() {
+        return new ArrayOfTravelQueryInsightReportColumn();
+    }
+
+    /**
+     * Create an instance of {@link TravelQueryInsightReportFilter }
+     * 
+     * @return
+     *     the new instance of {@link TravelQueryInsightReportFilter }
+     */
+    public TravelQueryInsightReportFilter createTravelQueryInsightReportFilter() {
+        return new TravelQueryInsightReportFilter();
+    }
+
+    /**
+     * Create an instance of {@link BidStrategyReportRequest }
+     * 
+     * @return
+     *     the new instance of {@link BidStrategyReportRequest }
+     */
+    public BidStrategyReportRequest createBidStrategyReportRequest() {
+        return new BidStrategyReportRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfBidStrategyReportColumn }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfBidStrategyReportColumn }
+     */
+    public ArrayOfBidStrategyReportColumn createArrayOfBidStrategyReportColumn() {
+        return new ArrayOfBidStrategyReportColumn();
+    }
+
+    /**
+     * Create an instance of {@link BidStrategyReportFilter }
+     * 
+     * @return
+     *     the new instance of {@link BidStrategyReportFilter }
+     */
+    public BidStrategyReportFilter createBidStrategyReportFilter() {
+        return new BidStrategyReportFilter();
+    }
+
+    /**
+     * Create an instance of {@link MSClickIdPerformanceReportRequest }
+     * 
+     * @return
+     *     the new instance of {@link MSClickIdPerformanceReportRequest }
+     */
+    public MSClickIdPerformanceReportRequest createMSClickIdPerformanceReportRequest() {
+        return new MSClickIdPerformanceReportRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfMSClickIdPerformanceReportColumn }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfMSClickIdPerformanceReportColumn }
+     */
+    public ArrayOfMSClickIdPerformanceReportColumn createArrayOfMSClickIdPerformanceReportColumn() {
+        return new ArrayOfMSClickIdPerformanceReportColumn();
+    }
+
+    /**
+     * Create an instance of {@link MSClickIdPerformanceReportFilter }
+     * 
+     * @return
+     *     the new instance of {@link MSClickIdPerformanceReportFilter }
+     */
+    public MSClickIdPerformanceReportFilter createMSClickIdPerformanceReportFilter() {
+        return new MSClickIdPerformanceReportFilter();
+    }
+
+    /**
+     * Create an instance of {@link MMMPerformanceReportRequest }
+     * 
+     * @return
+     *     the new instance of {@link MMMPerformanceReportRequest }
+     */
+    public MMMPerformanceReportRequest createMMMPerformanceReportRequest() {
+        return new MMMPerformanceReportRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfMMMPerformanceReportColumn }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfMMMPerformanceReportColumn }
+     */
+    public ArrayOfMMMPerformanceReportColumn createArrayOfMMMPerformanceReportColumn() {
+        return new ArrayOfMMMPerformanceReportColumn();
+    }
+
+    /**
+     * Create an instance of {@link MMMPerformanceReportFilter }
+     * 
+     * @return
+     *     the new instance of {@link MMMPerformanceReportFilter }
+     */
+    public MMMPerformanceReportFilter createMMMPerformanceReportFilter() {
+        return new MMMPerformanceReportFilter();
+    }
+
+    /**
+     * Create an instance of {@link SearchTermLandingPageReportRequest }
+     * 
+     * @return
+     *     the new instance of {@link SearchTermLandingPageReportRequest }
+     */
+    public SearchTermLandingPageReportRequest createSearchTermLandingPageReportRequest() {
+        return new SearchTermLandingPageReportRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfSearchTermLandingPageReportColumn }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfSearchTermLandingPageReportColumn }
+     */
+    public ArrayOfSearchTermLandingPageReportColumn createArrayOfSearchTermLandingPageReportColumn() {
+        return new ArrayOfSearchTermLandingPageReportColumn();
+    }
+
+    /**
+     * Create an instance of {@link SearchTermLandingPageReportFilter }
+     * 
+     * @return
+     *     the new instance of {@link SearchTermLandingPageReportFilter }
+     */
+    public SearchTermLandingPageReportFilter createSearchTermLandingPageReportFilter() {
+        return new SearchTermLandingPageReportFilter();
+    }
+
+    /**
      * Create an instance of {@link SubmitGenerateReportResponse }
      * 
      * @return
@@ -1659,6 +2124,26 @@ public class ObjectFactory {
      */
     public Guid createGuid() {
         return new Guid();
+    }
+
+    /**
+     * Create an instance of {@link DateOnly }
+     *
+     * @return
+     *     the new instance of {@link DateOnly }
+     */
+    public DateOnly createDateOnly() {
+        return new DateOnly();
+    }
+
+    /**
+     * Create an instance of {@link TimeOnly }
+     *
+     * @return
+     *     the new instance of {@link TimeOnly }
+     */
+    public TimeOnly createTimeOnly() {
+        return new TimeOnly();
     }
 
     /**
@@ -2590,6 +3075,20 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AssetGroupStatusReportFilter }{@code >}{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AssetGroupStatusReportFilter }{@code >}{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "AssetGroupStatusReportFilter")
+    @XmlJavaTypeAdapter(Adapter15 .class)
+    public JAXBElement<Collection<AssetGroupStatusReportFilter>> createAssetGroupStatusReportFilter(Collection<AssetGroupStatusReportFilter> value) {
+        return new JAXBElement<>(_AssetGroupStatusReportFilter_QNAME, ((Class) Collection.class), null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ProfessionalDemographicsAudienceReportRequest }{@code >}
      * 
      * @param value
@@ -2743,20 +3242,6 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "PublisherUsagePerformanceReportFilter")
     public JAXBElement<PublisherUsagePerformanceReportFilter> createPublisherUsagePerformanceReportFilter(PublisherUsagePerformanceReportFilter value) {
         return new JAXBElement<>(_PublisherUsagePerformanceReportFilter_QNAME, PublisherUsagePerformanceReportFilter.class, null, value);
-    }
-
-    /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AssetGroupStatusReportFilter }{@code >}{@code >}
-     * 
-     * @param value
-     *     Java instance representing xml element's value.
-     * @return
-     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AssetGroupStatusReportFilter }{@code >}{@code >}
-     */
-    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "AssetGroupStatusReportFilter")
-    @XmlJavaTypeAdapter(Adapter15 .class)
-    public JAXBElement<Collection<AssetGroupStatusReportFilter>> createAssetGroupStatusReportFilter(Collection<AssetGroupStatusReportFilter> value) {
-        return new JAXBElement<>(_AssetGroupStatusReportFilter_QNAME, ((Class) Collection.class), null, value);
     }
 
     /**
@@ -3412,6 +3897,20 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link CampaignTypeReportFilter }{@code >}{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link CampaignTypeReportFilter }{@code >}{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "CampaignTypeReportFilter")
+    @XmlJavaTypeAdapter(Adapter18 .class)
+    public JAXBElement<Collection<CampaignTypeReportFilter>> createCampaignTypeReportFilter(Collection<CampaignTypeReportFilter> value) {
+        return new JAXBElement<>(_CampaignTypeReportFilter_QNAME, ((Class) Collection.class), null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ProductPartitionUnitPerformanceReportRequest }{@code >}
      * 
      * @param value
@@ -3823,7 +4322,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link DynamicAdTargetStatusReportFilter }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "DynamicAdTargetStatusReportFilter")
-    @XmlJavaTypeAdapter(Adapter18 .class)
+    @XmlJavaTypeAdapter(Adapter19 .class)
     public JAXBElement<Collection<DynamicAdTargetStatusReportFilter>> createDynamicAdTargetStatusReportFilter(Collection<DynamicAdTargetStatusReportFilter> value) {
         return new JAXBElement<>(_DynamicAdTargetStatusReportFilter_QNAME, ((Class) Collection.class), null, value);
     }
@@ -3982,6 +4481,708 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "HotelGroupPerformanceReportFilter")
     public JAXBElement<HotelGroupPerformanceReportFilter> createHotelGroupPerformanceReportFilter(HotelGroupPerformanceReportFilter value) {
         return new JAXBElement<>(_HotelGroupPerformanceReportFilter_QNAME, HotelGroupPerformanceReportFilter.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AssetGroupPerformanceReportRequest }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AssetGroupPerformanceReportRequest }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "AssetGroupPerformanceReportRequest")
+    public JAXBElement<AssetGroupPerformanceReportRequest> createAssetGroupPerformanceReportRequest(AssetGroupPerformanceReportRequest value) {
+        return new JAXBElement<>(_AssetGroupPerformanceReportRequest_QNAME, AssetGroupPerformanceReportRequest.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAssetGroupPerformanceReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAssetGroupPerformanceReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "ArrayOfAssetGroupPerformanceReportColumn")
+    public JAXBElement<ArrayOfAssetGroupPerformanceReportColumn> createArrayOfAssetGroupPerformanceReportColumn(ArrayOfAssetGroupPerformanceReportColumn value) {
+        return new JAXBElement<>(_ArrayOfAssetGroupPerformanceReportColumn_QNAME, ArrayOfAssetGroupPerformanceReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AssetGroupPerformanceReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AssetGroupPerformanceReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "AssetGroupPerformanceReportColumn")
+    public JAXBElement<AssetGroupPerformanceReportColumn> createAssetGroupPerformanceReportColumn(AssetGroupPerformanceReportColumn value) {
+        return new JAXBElement<>(_AssetGroupPerformanceReportColumn_QNAME, AssetGroupPerformanceReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AssetGroupPerformanceReportFilter }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AssetGroupPerformanceReportFilter }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "AssetGroupPerformanceReportFilter")
+    public JAXBElement<AssetGroupPerformanceReportFilter> createAssetGroupPerformanceReportFilter(AssetGroupPerformanceReportFilter value) {
+        return new JAXBElement<>(_AssetGroupPerformanceReportFilter_QNAME, AssetGroupPerformanceReportFilter.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AccountThroughAssetGroupReportScope }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AccountThroughAssetGroupReportScope }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "AccountThroughAssetGroupReportScope")
+    public JAXBElement<AccountThroughAssetGroupReportScope> createAccountThroughAssetGroupReportScope(AccountThroughAssetGroupReportScope value) {
+        return new JAXBElement<>(_AccountThroughAssetGroupReportScope_QNAME, AccountThroughAssetGroupReportScope.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAssetGroupReportScope }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAssetGroupReportScope }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "ArrayOfAssetGroupReportScope")
+    public JAXBElement<ArrayOfAssetGroupReportScope> createArrayOfAssetGroupReportScope(ArrayOfAssetGroupReportScope value) {
+        return new JAXBElement<>(_ArrayOfAssetGroupReportScope_QNAME, ArrayOfAssetGroupReportScope.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AssetGroupReportScope }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AssetGroupReportScope }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "AssetGroupReportScope")
+    public JAXBElement<AssetGroupReportScope> createAssetGroupReportScope(AssetGroupReportScope value) {
+        return new JAXBElement<>(_AssetGroupReportScope_QNAME, AssetGroupReportScope.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link SearchInsightPerformanceReportRequest }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link SearchInsightPerformanceReportRequest }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "SearchInsightPerformanceReportRequest")
+    public JAXBElement<SearchInsightPerformanceReportRequest> createSearchInsightPerformanceReportRequest(SearchInsightPerformanceReportRequest value) {
+        return new JAXBElement<>(_SearchInsightPerformanceReportRequest_QNAME, SearchInsightPerformanceReportRequest.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfSearchInsightPerformanceReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfSearchInsightPerformanceReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "ArrayOfSearchInsightPerformanceReportColumn")
+    public JAXBElement<ArrayOfSearchInsightPerformanceReportColumn> createArrayOfSearchInsightPerformanceReportColumn(ArrayOfSearchInsightPerformanceReportColumn value) {
+        return new JAXBElement<>(_ArrayOfSearchInsightPerformanceReportColumn_QNAME, ArrayOfSearchInsightPerformanceReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link SearchInsightPerformanceReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link SearchInsightPerformanceReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "SearchInsightPerformanceReportColumn")
+    public JAXBElement<SearchInsightPerformanceReportColumn> createSearchInsightPerformanceReportColumn(SearchInsightPerformanceReportColumn value) {
+        return new JAXBElement<>(_SearchInsightPerformanceReportColumn_QNAME, SearchInsightPerformanceReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link SearchInsightPerformanceReportFilter }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link SearchInsightPerformanceReportFilter }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "SearchInsightPerformanceReportFilter")
+    public JAXBElement<SearchInsightPerformanceReportFilter> createSearchInsightPerformanceReportFilter(SearchInsightPerformanceReportFilter value) {
+        return new JAXBElement<>(_SearchInsightPerformanceReportFilter_QNAME, SearchInsightPerformanceReportFilter.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AssetPerformanceReportRequest }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AssetPerformanceReportRequest }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "AssetPerformanceReportRequest")
+    public JAXBElement<AssetPerformanceReportRequest> createAssetPerformanceReportRequest(AssetPerformanceReportRequest value) {
+        return new JAXBElement<>(_AssetPerformanceReportRequest_QNAME, AssetPerformanceReportRequest.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAssetPerformanceReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAssetPerformanceReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "ArrayOfAssetPerformanceReportColumn")
+    public JAXBElement<ArrayOfAssetPerformanceReportColumn> createArrayOfAssetPerformanceReportColumn(ArrayOfAssetPerformanceReportColumn value) {
+        return new JAXBElement<>(_ArrayOfAssetPerformanceReportColumn_QNAME, ArrayOfAssetPerformanceReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AssetPerformanceReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AssetPerformanceReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "AssetPerformanceReportColumn")
+    public JAXBElement<AssetPerformanceReportColumn> createAssetPerformanceReportColumn(AssetPerformanceReportColumn value) {
+        return new JAXBElement<>(_AssetPerformanceReportColumn_QNAME, AssetPerformanceReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CategoryInsightsReportRequest }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CategoryInsightsReportRequest }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "CategoryInsightsReportRequest")
+    public JAXBElement<CategoryInsightsReportRequest> createCategoryInsightsReportRequest(CategoryInsightsReportRequest value) {
+        return new JAXBElement<>(_CategoryInsightsReportRequest_QNAME, CategoryInsightsReportRequest.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfCategoryInsightsReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfCategoryInsightsReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "ArrayOfCategoryInsightsReportColumn")
+    public JAXBElement<ArrayOfCategoryInsightsReportColumn> createArrayOfCategoryInsightsReportColumn(ArrayOfCategoryInsightsReportColumn value) {
+        return new JAXBElement<>(_ArrayOfCategoryInsightsReportColumn_QNAME, ArrayOfCategoryInsightsReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CategoryInsightsReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CategoryInsightsReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "CategoryInsightsReportColumn")
+    public JAXBElement<CategoryInsightsReportColumn> createCategoryInsightsReportColumn(CategoryInsightsReportColumn value) {
+        return new JAXBElement<>(_CategoryInsightsReportColumn_QNAME, CategoryInsightsReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CategoryInsightsReportFilter }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CategoryInsightsReportFilter }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "CategoryInsightsReportFilter")
+    public JAXBElement<CategoryInsightsReportFilter> createCategoryInsightsReportFilter(CategoryInsightsReportFilter value) {
+        return new JAXBElement<>(_CategoryInsightsReportFilter_QNAME, CategoryInsightsReportFilter.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CategoryClickCoverageReportRequest }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CategoryClickCoverageReportRequest }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "CategoryClickCoverageReportRequest")
+    public JAXBElement<CategoryClickCoverageReportRequest> createCategoryClickCoverageReportRequest(CategoryClickCoverageReportRequest value) {
+        return new JAXBElement<>(_CategoryClickCoverageReportRequest_QNAME, CategoryClickCoverageReportRequest.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfCategoryClickCoverageReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfCategoryClickCoverageReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "ArrayOfCategoryClickCoverageReportColumn")
+    public JAXBElement<ArrayOfCategoryClickCoverageReportColumn> createArrayOfCategoryClickCoverageReportColumn(ArrayOfCategoryClickCoverageReportColumn value) {
+        return new JAXBElement<>(_ArrayOfCategoryClickCoverageReportColumn_QNAME, ArrayOfCategoryClickCoverageReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CategoryClickCoverageReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CategoryClickCoverageReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "CategoryClickCoverageReportColumn")
+    public JAXBElement<CategoryClickCoverageReportColumn> createCategoryClickCoverageReportColumn(CategoryClickCoverageReportColumn value) {
+        return new JAXBElement<>(_CategoryClickCoverageReportColumn_QNAME, CategoryClickCoverageReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CategoryClickCoverageReportFilter }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CategoryClickCoverageReportFilter }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "CategoryClickCoverageReportFilter")
+    public JAXBElement<CategoryClickCoverageReportFilter> createCategoryClickCoverageReportFilter(CategoryClickCoverageReportFilter value) {
+        return new JAXBElement<>(_CategoryClickCoverageReportFilter_QNAME, CategoryClickCoverageReportFilter.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CombinationPerformanceReportRequest }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CombinationPerformanceReportRequest }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "CombinationPerformanceReportRequest")
+    public JAXBElement<CombinationPerformanceReportRequest> createCombinationPerformanceReportRequest(CombinationPerformanceReportRequest value) {
+        return new JAXBElement<>(_CombinationPerformanceReportRequest_QNAME, CombinationPerformanceReportRequest.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfCombinationPerformanceReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfCombinationPerformanceReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "ArrayOfCombinationPerformanceReportColumn")
+    public JAXBElement<ArrayOfCombinationPerformanceReportColumn> createArrayOfCombinationPerformanceReportColumn(ArrayOfCombinationPerformanceReportColumn value) {
+        return new JAXBElement<>(_ArrayOfCombinationPerformanceReportColumn_QNAME, ArrayOfCombinationPerformanceReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CombinationPerformanceReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CombinationPerformanceReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "CombinationPerformanceReportColumn")
+    public JAXBElement<CombinationPerformanceReportColumn> createCombinationPerformanceReportColumn(CombinationPerformanceReportColumn value) {
+        return new JAXBElement<>(_CombinationPerformanceReportColumn_QNAME, CombinationPerformanceReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CombinationPerformanceReportFilter }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CombinationPerformanceReportFilter }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "CombinationPerformanceReportFilter")
+    public JAXBElement<CombinationPerformanceReportFilter> createCombinationPerformanceReportFilter(CombinationPerformanceReportFilter value) {
+        return new JAXBElement<>(_CombinationPerformanceReportFilter_QNAME, CombinationPerformanceReportFilter.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AppsPerformanceReportRequest }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AppsPerformanceReportRequest }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "AppsPerformanceReportRequest")
+    public JAXBElement<AppsPerformanceReportRequest> createAppsPerformanceReportRequest(AppsPerformanceReportRequest value) {
+        return new JAXBElement<>(_AppsPerformanceReportRequest_QNAME, AppsPerformanceReportRequest.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAppsPerformanceReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAppsPerformanceReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "ArrayOfAppsPerformanceReportColumn")
+    public JAXBElement<ArrayOfAppsPerformanceReportColumn> createArrayOfAppsPerformanceReportColumn(ArrayOfAppsPerformanceReportColumn value) {
+        return new JAXBElement<>(_ArrayOfAppsPerformanceReportColumn_QNAME, ArrayOfAppsPerformanceReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AppsPerformanceReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AppsPerformanceReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "AppsPerformanceReportColumn")
+    public JAXBElement<AppsPerformanceReportColumn> createAppsPerformanceReportColumn(AppsPerformanceReportColumn value) {
+        return new JAXBElement<>(_AppsPerformanceReportColumn_QNAME, AppsPerformanceReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AppsPerformanceReportFilter }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AppsPerformanceReportFilter }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "AppsPerformanceReportFilter")
+    public JAXBElement<AppsPerformanceReportFilter> createAppsPerformanceReportFilter(AppsPerformanceReportFilter value) {
+        return new JAXBElement<>(_AppsPerformanceReportFilter_QNAME, AppsPerformanceReportFilter.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link FeedItemPerformanceReportRequest }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link FeedItemPerformanceReportRequest }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "FeedItemPerformanceReportRequest")
+    public JAXBElement<FeedItemPerformanceReportRequest> createFeedItemPerformanceReportRequest(FeedItemPerformanceReportRequest value) {
+        return new JAXBElement<>(_FeedItemPerformanceReportRequest_QNAME, FeedItemPerformanceReportRequest.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfFeedItemPerformanceReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfFeedItemPerformanceReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "ArrayOfFeedItemPerformanceReportColumn")
+    public JAXBElement<ArrayOfFeedItemPerformanceReportColumn> createArrayOfFeedItemPerformanceReportColumn(ArrayOfFeedItemPerformanceReportColumn value) {
+        return new JAXBElement<>(_ArrayOfFeedItemPerformanceReportColumn_QNAME, ArrayOfFeedItemPerformanceReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link FeedItemPerformanceReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link FeedItemPerformanceReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "FeedItemPerformanceReportColumn")
+    public JAXBElement<FeedItemPerformanceReportColumn> createFeedItemPerformanceReportColumn(FeedItemPerformanceReportColumn value) {
+        return new JAXBElement<>(_FeedItemPerformanceReportColumn_QNAME, FeedItemPerformanceReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link FeedItemPerformanceReportFilter }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link FeedItemPerformanceReportFilter }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "FeedItemPerformanceReportFilter")
+    public JAXBElement<FeedItemPerformanceReportFilter> createFeedItemPerformanceReportFilter(FeedItemPerformanceReportFilter value) {
+        return new JAXBElement<>(_FeedItemPerformanceReportFilter_QNAME, FeedItemPerformanceReportFilter.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link TravelQueryInsightReportRequest }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link TravelQueryInsightReportRequest }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "TravelQueryInsightReportRequest")
+    public JAXBElement<TravelQueryInsightReportRequest> createTravelQueryInsightReportRequest(TravelQueryInsightReportRequest value) {
+        return new JAXBElement<>(_TravelQueryInsightReportRequest_QNAME, TravelQueryInsightReportRequest.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfTravelQueryInsightReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfTravelQueryInsightReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "ArrayOfTravelQueryInsightReportColumn")
+    public JAXBElement<ArrayOfTravelQueryInsightReportColumn> createArrayOfTravelQueryInsightReportColumn(ArrayOfTravelQueryInsightReportColumn value) {
+        return new JAXBElement<>(_ArrayOfTravelQueryInsightReportColumn_QNAME, ArrayOfTravelQueryInsightReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link TravelQueryInsightReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link TravelQueryInsightReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "TravelQueryInsightReportColumn")
+    public JAXBElement<TravelQueryInsightReportColumn> createTravelQueryInsightReportColumn(TravelQueryInsightReportColumn value) {
+        return new JAXBElement<>(_TravelQueryInsightReportColumn_QNAME, TravelQueryInsightReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link TravelQueryInsightReportFilter }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link TravelQueryInsightReportFilter }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "TravelQueryInsightReportFilter")
+    public JAXBElement<TravelQueryInsightReportFilter> createTravelQueryInsightReportFilter(TravelQueryInsightReportFilter value) {
+        return new JAXBElement<>(_TravelQueryInsightReportFilter_QNAME, TravelQueryInsightReportFilter.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link BidStrategyReportRequest }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link BidStrategyReportRequest }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "BidStrategyReportRequest")
+    public JAXBElement<BidStrategyReportRequest> createBidStrategyReportRequest(BidStrategyReportRequest value) {
+        return new JAXBElement<>(_BidStrategyReportRequest_QNAME, BidStrategyReportRequest.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfBidStrategyReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfBidStrategyReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "ArrayOfBidStrategyReportColumn")
+    public JAXBElement<ArrayOfBidStrategyReportColumn> createArrayOfBidStrategyReportColumn(ArrayOfBidStrategyReportColumn value) {
+        return new JAXBElement<>(_ArrayOfBidStrategyReportColumn_QNAME, ArrayOfBidStrategyReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link BidStrategyReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link BidStrategyReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "BidStrategyReportColumn")
+    public JAXBElement<BidStrategyReportColumn> createBidStrategyReportColumn(BidStrategyReportColumn value) {
+        return new JAXBElement<>(_BidStrategyReportColumn_QNAME, BidStrategyReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link BidStrategyReportFilter }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link BidStrategyReportFilter }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "BidStrategyReportFilter")
+    public JAXBElement<BidStrategyReportFilter> createBidStrategyReportFilter(BidStrategyReportFilter value) {
+        return new JAXBElement<>(_BidStrategyReportFilter_QNAME, BidStrategyReportFilter.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link MSClickIdPerformanceReportRequest }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link MSClickIdPerformanceReportRequest }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "MSClickIdPerformanceReportRequest")
+    public JAXBElement<MSClickIdPerformanceReportRequest> createMSClickIdPerformanceReportRequest(MSClickIdPerformanceReportRequest value) {
+        return new JAXBElement<>(_MSClickIdPerformanceReportRequest_QNAME, MSClickIdPerformanceReportRequest.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfMSClickIdPerformanceReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfMSClickIdPerformanceReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "ArrayOfMSClickIdPerformanceReportColumn")
+    public JAXBElement<ArrayOfMSClickIdPerformanceReportColumn> createArrayOfMSClickIdPerformanceReportColumn(ArrayOfMSClickIdPerformanceReportColumn value) {
+        return new JAXBElement<>(_ArrayOfMSClickIdPerformanceReportColumn_QNAME, ArrayOfMSClickIdPerformanceReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link MSClickIdPerformanceReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link MSClickIdPerformanceReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "MSClickIdPerformanceReportColumn")
+    public JAXBElement<MSClickIdPerformanceReportColumn> createMSClickIdPerformanceReportColumn(MSClickIdPerformanceReportColumn value) {
+        return new JAXBElement<>(_MSClickIdPerformanceReportColumn_QNAME, MSClickIdPerformanceReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link MSClickIdPerformanceReportFilter }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link MSClickIdPerformanceReportFilter }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "MSClickIdPerformanceReportFilter")
+    public JAXBElement<MSClickIdPerformanceReportFilter> createMSClickIdPerformanceReportFilter(MSClickIdPerformanceReportFilter value) {
+        return new JAXBElement<>(_MSClickIdPerformanceReportFilter_QNAME, MSClickIdPerformanceReportFilter.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link MMMPerformanceReportRequest }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link MMMPerformanceReportRequest }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "MMMPerformanceReportRequest")
+    public JAXBElement<MMMPerformanceReportRequest> createMMMPerformanceReportRequest(MMMPerformanceReportRequest value) {
+        return new JAXBElement<>(_MMMPerformanceReportRequest_QNAME, MMMPerformanceReportRequest.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfMMMPerformanceReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfMMMPerformanceReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "ArrayOfMMMPerformanceReportColumn")
+    public JAXBElement<ArrayOfMMMPerformanceReportColumn> createArrayOfMMMPerformanceReportColumn(ArrayOfMMMPerformanceReportColumn value) {
+        return new JAXBElement<>(_ArrayOfMMMPerformanceReportColumn_QNAME, ArrayOfMMMPerformanceReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link MMMPerformanceReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link MMMPerformanceReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "MMMPerformanceReportColumn")
+    public JAXBElement<MMMPerformanceReportColumn> createMMMPerformanceReportColumn(MMMPerformanceReportColumn value) {
+        return new JAXBElement<>(_MMMPerformanceReportColumn_QNAME, MMMPerformanceReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link MMMPerformanceReportFilter }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link MMMPerformanceReportFilter }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "MMMPerformanceReportFilter")
+    public JAXBElement<MMMPerformanceReportFilter> createMMMPerformanceReportFilter(MMMPerformanceReportFilter value) {
+        return new JAXBElement<>(_MMMPerformanceReportFilter_QNAME, MMMPerformanceReportFilter.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link SearchTermLandingPageReportRequest }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link SearchTermLandingPageReportRequest }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "SearchTermLandingPageReportRequest")
+    public JAXBElement<SearchTermLandingPageReportRequest> createSearchTermLandingPageReportRequest(SearchTermLandingPageReportRequest value) {
+        return new JAXBElement<>(_SearchTermLandingPageReportRequest_QNAME, SearchTermLandingPageReportRequest.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfSearchTermLandingPageReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfSearchTermLandingPageReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "ArrayOfSearchTermLandingPageReportColumn")
+    public JAXBElement<ArrayOfSearchTermLandingPageReportColumn> createArrayOfSearchTermLandingPageReportColumn(ArrayOfSearchTermLandingPageReportColumn value) {
+        return new JAXBElement<>(_ArrayOfSearchTermLandingPageReportColumn_QNAME, ArrayOfSearchTermLandingPageReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link SearchTermLandingPageReportColumn }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link SearchTermLandingPageReportColumn }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "SearchTermLandingPageReportColumn")
+    public JAXBElement<SearchTermLandingPageReportColumn> createSearchTermLandingPageReportColumn(SearchTermLandingPageReportColumn value) {
+        return new JAXBElement<>(_SearchTermLandingPageReportColumn_QNAME, SearchTermLandingPageReportColumn.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link SearchTermLandingPageReportFilter }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link SearchTermLandingPageReportFilter }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/Reporting/v13", name = "SearchTermLandingPageReportFilter")
+    public JAXBElement<SearchTermLandingPageReportFilter> createSearchTermLandingPageReportFilter(SearchTermLandingPageReportFilter value) {
+        return new JAXBElement<>(_SearchTermLandingPageReportFilter_QNAME, SearchTermLandingPageReportFilter.class, null, value);
     }
 
     /**

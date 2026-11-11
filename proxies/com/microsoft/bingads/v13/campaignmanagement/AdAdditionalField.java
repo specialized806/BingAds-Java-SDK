@@ -8,7 +8,9 @@ public enum AdAdditionalField {
     IMPRESSION_TRACKING_URLS("ImpressionTrackingUrls"),
     VIDEOS("Videos"),
     LONG_HEADLINES("LongHeadlines"),
-    IMAGE_TARGET_DIMENSION("ImageTargetDimension");
+    IMAGE_TARGET_DIMENSION("ImageTargetDimension"),
+    AD_SUB_TYPE("AdSubType"),
+    CROPPING_TYPE("CroppingType");
         
     private final String value;
 

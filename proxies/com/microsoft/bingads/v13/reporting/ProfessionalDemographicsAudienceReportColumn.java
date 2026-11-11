@@ -24,6 +24,11 @@ import jakarta.xml.bind.annotation.XmlType;
  *     <enumeration value="CompanyName"/>
  *     <enumeration value="IndustryName"/>
  *     <enumeration value="JobFunctionName"/>
+ *     <enumeration value="JobSeniorityName"/>
+ *     <enumeration value="CustomLinkedInName"/>
+ *     <enumeration value="LinkedInSegmentName"/>
+ *     <enumeration value="LinkedInSegmentId"/>
+ *     <enumeration value="LinkedInSegmentType"/>
  *     <enumeration value="AdDistribution"/>
  *     <enumeration value="Impressions"/>
  *     <enumeration value="Clicks"/>
@@ -47,6 +52,13 @@ import jakarta.xml.bind.annotation.XmlType;
  *     <enumeration value="AllConversionsQualified"/>
  *     <enumeration value="ViewThroughConversionsQualified"/>
  *     <enumeration value="ViewThroughRevenue"/>
+ *     <enumeration value="CampaignType"/>
+ *     <enumeration value="AssetGroupId"/>
+ *     <enumeration value="AssetGroupName"/>
+ *     <enumeration value="AssetGroupStatus"/>
+ *     <enumeration value="MarketingObjective"/>
+ *     <enumeration value="Channel"/>
+ *     <enumeration value="SubChannel"/>
  *   </restriction>
  * </simpleType>
  * }</pre>
@@ -78,6 +90,16 @@ public enum ProfessionalDemographicsAudienceReportColumn {
     INDUSTRY_NAME("IndustryName"),
     @XmlEnumValue("JobFunctionName")
     JOB_FUNCTION_NAME("JobFunctionName"),
+    @XmlEnumValue("JobSeniorityName")
+    JOB_SENIORITY_NAME("JobSeniorityName"),
+    @XmlEnumValue("CustomLinkedInName")
+    CUSTOM_LINKED_IN_NAME("CustomLinkedInName"),
+    @XmlEnumValue("LinkedInSegmentName")
+    LINKED_IN_SEGMENT_NAME("LinkedInSegmentName"),
+    @XmlEnumValue("LinkedInSegmentId")
+    LINKED_IN_SEGMENT_ID("LinkedInSegmentId"),
+    @XmlEnumValue("LinkedInSegmentType")
+    LINKED_IN_SEGMENT_TYPE("LinkedInSegmentType"),
     @XmlEnumValue("AdDistribution")
     AD_DISTRIBUTION("AdDistribution"),
     @XmlEnumValue("Impressions")
@@ -123,7 +145,21 @@ public enum ProfessionalDemographicsAudienceReportColumn {
     @XmlEnumValue("ViewThroughConversionsQualified")
     VIEW_THROUGH_CONVERSIONS_QUALIFIED("ViewThroughConversionsQualified"),
     @XmlEnumValue("ViewThroughRevenue")
-    VIEW_THROUGH_REVENUE("ViewThroughRevenue");
+    VIEW_THROUGH_REVENUE("ViewThroughRevenue"),
+    @XmlEnumValue("CampaignType")
+    CAMPAIGN_TYPE("CampaignType"),
+    @XmlEnumValue("AssetGroupId")
+    ASSET_GROUP_ID("AssetGroupId"),
+    @XmlEnumValue("AssetGroupName")
+    ASSET_GROUP_NAME("AssetGroupName"),
+    @XmlEnumValue("AssetGroupStatus")
+    ASSET_GROUP_STATUS("AssetGroupStatus"),
+    @XmlEnumValue("MarketingObjective")
+    MARKETING_OBJECTIVE("MarketingObjective"),
+    @XmlEnumValue("Channel")
+    CHANNEL("Channel"),
+    @XmlEnumValue("SubChannel")
+    SUB_CHANNEL("SubChannel");
     private final String value;
 
     ProfessionalDemographicsAudienceReportColumn(String v) {

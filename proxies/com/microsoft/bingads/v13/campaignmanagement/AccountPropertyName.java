@@ -28,6 +28,13 @@ import jakarta.xml.bind.annotation.XmlType;
  *     <enumeration value="BusinessAttributes"/>
  *     <enumeration value="EnableMMAUnderDSAAdgroups"/>
  *     <enumeration value="OptOutFromMCM"/>
+ *     <enumeration value="NetflixTCAccepted"/>
+ *     <enumeration value="BlockedContentSegments"/>
+ *     <enumeration value="AssetAIEnhancementOptout"/>
+ *     <enumeration value="AcceptNielsenTermsAndConditions"/>
+ *     <enumeration value="ImageMissingWarningOptout"/>
+ *     <enumeration value="OptOutFromSystemSourcedImagesInSWF"/>
+ *     <enumeration value="AIDetectedContentWatermarkPolicy"/>
  *   </restriction>
  * </simpleType>
  * }</pre>
@@ -66,7 +73,21 @@ public enum AccountPropertyName {
     @XmlEnumValue("EnableMMAUnderDSAAdgroups")
     ENABLE_MMA_UNDER_DSA_ADGROUPS("EnableMMAUnderDSAAdgroups"),
     @XmlEnumValue("OptOutFromMCM")
-    OPT_OUT_FROM_MCM("OptOutFromMCM");
+    OPT_OUT_FROM_MCM("OptOutFromMCM"),
+    @XmlEnumValue("NetflixTCAccepted")
+    NETFLIX_TC_ACCEPTED("NetflixTCAccepted"),
+    @XmlEnumValue("BlockedContentSegments")
+    BLOCKED_CONTENT_SEGMENTS("BlockedContentSegments"),
+    @XmlEnumValue("AssetAIEnhancementOptout")
+    ASSET_AI_ENHANCEMENT_OPTOUT("AssetAIEnhancementOptout"),
+    @XmlEnumValue("AcceptNielsenTermsAndConditions")
+    ACCEPT_NIELSEN_TERMS_AND_CONDITIONS("AcceptNielsenTermsAndConditions"),
+    @XmlEnumValue("ImageMissingWarningOptout")
+    IMAGE_MISSING_WARNING_OPTOUT("ImageMissingWarningOptout"),
+    @XmlEnumValue("OptOutFromSystemSourcedImagesInSWF")
+    OPT_OUT_FROM_SYSTEM_SOURCED_IMAGES_IN_SWF("OptOutFromSystemSourcedImagesInSWF"),
+    @XmlEnumValue("AIDetectedContentWatermarkPolicy")
+    AI_DETECTED_CONTENT_WATERMARK_POLICY("AIDetectedContentWatermarkPolicy");
     private final String value;
 
     AccountPropertyName(String v) {

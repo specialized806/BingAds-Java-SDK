@@ -102,6 +102,12 @@ import jakarta.xml.bind.annotation.XmlType;
  *     <enumeration value="TotalWatchTimeInMS"/>
  *     <enumeration value="AverageWatchTimePerVideoView"/>
  *     <enumeration value="AverageWatchTimePerImpression"/>
+ *     <enumeration value="AdStrength"/>
+ *     <enumeration value="AdStrengthActionItems"/>
+ *     <enumeration value="GoalId"/>
+ *     <enumeration value="MarketingObjective"/>
+ *     <enumeration value="Channel"/>
+ *     <enumeration value="SubChannel"/>
  *   </restriction>
  * </simpleType>
  * }</pre>
@@ -288,7 +294,19 @@ public enum AdPerformanceReportColumn {
     @XmlEnumValue("AverageWatchTimePerVideoView")
     AVERAGE_WATCH_TIME_PER_VIDEO_VIEW("AverageWatchTimePerVideoView"),
     @XmlEnumValue("AverageWatchTimePerImpression")
-    AVERAGE_WATCH_TIME_PER_IMPRESSION("AverageWatchTimePerImpression");
+    AVERAGE_WATCH_TIME_PER_IMPRESSION("AverageWatchTimePerImpression"),
+    @XmlEnumValue("AdStrength")
+    AD_STRENGTH("AdStrength"),
+    @XmlEnumValue("AdStrengthActionItems")
+    AD_STRENGTH_ACTION_ITEMS("AdStrengthActionItems"),
+    @XmlEnumValue("GoalId")
+    GOAL_ID("GoalId"),
+    @XmlEnumValue("MarketingObjective")
+    MARKETING_OBJECTIVE("MarketingObjective"),
+    @XmlEnumValue("Channel")
+    CHANNEL("Channel"),
+    @XmlEnumValue("SubChannel")
+    SUB_CHANNEL("SubChannel");
     private final String value;
 
     AdPerformanceReportColumn(String v) {

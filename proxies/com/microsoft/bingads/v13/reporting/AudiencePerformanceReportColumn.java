@@ -21,6 +21,8 @@ import jakarta.xml.bind.annotation.XmlType;
  *     <enumeration value="CampaignId"/>
  *     <enumeration value="AdGroupName"/>
  *     <enumeration value="AdGroupId"/>
+ *     <enumeration value="AssetGroupName"/>
+ *     <enumeration value="AssetGroupId"/>
  *     <enumeration value="AudienceId"/>
  *     <enumeration value="AudienceName"/>
  *     <enumeration value="AssociationStatus"/>
@@ -61,6 +63,20 @@ import jakarta.xml.bind.annotation.XmlType;
  *     <enumeration value="AllConversionsQualified"/>
  *     <enumeration value="ViewThroughConversionsQualified"/>
  *     <enumeration value="ViewThroughRevenue"/>
+ *     <enumeration value="VideoViews"/>
+ *     <enumeration value="ViewThroughRate"/>
+ *     <enumeration value="AverageCPV"/>
+ *     <enumeration value="VideoViewsAt25Percent"/>
+ *     <enumeration value="VideoViewsAt50Percent"/>
+ *     <enumeration value="VideoViewsAt75Percent"/>
+ *     <enumeration value="CompletedVideoViews"/>
+ *     <enumeration value="VideoCompletionRate"/>
+ *     <enumeration value="TotalWatchTimeInMS"/>
+ *     <enumeration value="AverageWatchTimePerVideoView"/>
+ *     <enumeration value="AverageWatchTimePerImpression"/>
+ *     <enumeration value="MarketingObjective"/>
+ *     <enumeration value="Channel"/>
+ *     <enumeration value="SubChannel"/>
  *   </restriction>
  * </simpleType>
  * }</pre>
@@ -86,6 +102,10 @@ public enum AudiencePerformanceReportColumn {
     AD_GROUP_NAME("AdGroupName"),
     @XmlEnumValue("AdGroupId")
     AD_GROUP_ID("AdGroupId"),
+    @XmlEnumValue("AssetGroupName")
+    ASSET_GROUP_NAME("AssetGroupName"),
+    @XmlEnumValue("AssetGroupId")
+    ASSET_GROUP_ID("AssetGroupId"),
     @XmlEnumValue("AudienceId")
     AUDIENCE_ID("AudienceId"),
     @XmlEnumValue("AudienceName")
@@ -165,7 +185,35 @@ public enum AudiencePerformanceReportColumn {
     @XmlEnumValue("ViewThroughConversionsQualified")
     VIEW_THROUGH_CONVERSIONS_QUALIFIED("ViewThroughConversionsQualified"),
     @XmlEnumValue("ViewThroughRevenue")
-    VIEW_THROUGH_REVENUE("ViewThroughRevenue");
+    VIEW_THROUGH_REVENUE("ViewThroughRevenue"),
+    @XmlEnumValue("VideoViews")
+    VIDEO_VIEWS("VideoViews"),
+    @XmlEnumValue("ViewThroughRate")
+    VIEW_THROUGH_RATE("ViewThroughRate"),
+    @XmlEnumValue("AverageCPV")
+    AVERAGE_CPV("AverageCPV"),
+    @XmlEnumValue("VideoViewsAt25Percent")
+    VIDEO_VIEWS_AT_25_PERCENT("VideoViewsAt25Percent"),
+    @XmlEnumValue("VideoViewsAt50Percent")
+    VIDEO_VIEWS_AT_50_PERCENT("VideoViewsAt50Percent"),
+    @XmlEnumValue("VideoViewsAt75Percent")
+    VIDEO_VIEWS_AT_75_PERCENT("VideoViewsAt75Percent"),
+    @XmlEnumValue("CompletedVideoViews")
+    COMPLETED_VIDEO_VIEWS("CompletedVideoViews"),
+    @XmlEnumValue("VideoCompletionRate")
+    VIDEO_COMPLETION_RATE("VideoCompletionRate"),
+    @XmlEnumValue("TotalWatchTimeInMS")
+    TOTAL_WATCH_TIME_IN_MS("TotalWatchTimeInMS"),
+    @XmlEnumValue("AverageWatchTimePerVideoView")
+    AVERAGE_WATCH_TIME_PER_VIDEO_VIEW("AverageWatchTimePerVideoView"),
+    @XmlEnumValue("AverageWatchTimePerImpression")
+    AVERAGE_WATCH_TIME_PER_IMPRESSION("AverageWatchTimePerImpression"),
+    @XmlEnumValue("MarketingObjective")
+    MARKETING_OBJECTIVE("MarketingObjective"),
+    @XmlEnumValue("Channel")
+    CHANNEL("Channel"),
+    @XmlEnumValue("SubChannel")
+    SUB_CHANNEL("SubChannel");
     private final String value;
 
     AudiencePerformanceReportColumn(String v) {

@@ -26,7 +26,13 @@ import jakarta.xml.bind.annotation.XmlType;
  *         <element name="AutoDeviceBidOptimization" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="DeleteRemovedEntities" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="EnableAutoCurrencyConversion" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="EnableCopilot" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="EnableParentLocationMapping" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="ImageAssetAutomationOptOut" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="ImportNCAGoalWithSystemGeneratedAudience" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="ImportNCASettings" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="NewAIMaxSettings" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="NewAccountNegativeKeywords" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewActiveAdsForExistingAdGroups" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewActiveCampaignsAndChildEntities" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewAdCustomizerFeeds" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
@@ -34,8 +40,12 @@ import jakarta.xml.bind.annotation.XmlType;
  *         <element name="NewAdSchedules" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewAppAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewAudienceTargets" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="NewBrandListAssociations" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="NewBrandSuitability" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewCallAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewCalloutAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="NewCarouselAd" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="NewConversionGoals" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewDemographicTargets" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewDeviceTargets" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewEntities" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
@@ -43,20 +53,25 @@ import jakarta.xml.bind.annotation.XmlType;
  *         <element name="NewKeywordUrls" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewKeywordsForExistingAdGroups" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewLabels" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="NewLeadFormAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewLocationAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewLocationTargets" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="NewLogoAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewNegativeKeywordLists" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewNegativeKeywordsForExistingParents" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewNegativeSites" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewPageFeeds" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewPausedAdsForExistingAdGroups" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewPausedCampaignsAndChildEntities" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="NewPortfolioBidStrategy" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewPriceAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewProductFilters" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewPromotionAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewReviewAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="NewSearchThemesForExistingAssetGroups" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewSitelinkAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewStructuredSnippetAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="NewTopicTargets" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="NewUrlOptions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="PauseAIMAdGroupIfAllAudienceCriterionNotImported" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="PauseCampaignsWithoutSupportedLocations" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
@@ -74,27 +89,39 @@ import jakarta.xml.bind.annotation.XmlType;
  *         <element name="SuffixForCampaignNames" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/>
  *         <element name="SuffixForTrackingTemplates" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/>
  *         <element name="SuffixForUrls" type="{http://www.w3.org/2001/XMLSchema}string" minOccurs="0"/>
+ *         <element name="UpdateAIMaxSettings" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="UpdateAccountNegativeKeywords" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="UpdateAdCustomizerAttributes" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateAdCustomizerFeeds" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateAdGroupNetwork" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateAdSchedules" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateAdUrls" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateAppAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="UpdateAssetAutomationCampaignSetting" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="UpdateAssetGroups" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="UpdateAssetGroupsAsset" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateAudienceTargets" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateBiddingStrategies" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateBids" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="UpdateBrandListAssociations" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="UpdateBrandSuitability" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateCallAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateCalloutAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateCampaignAdGroupLanguages" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateCampaignBudgets" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateCampaignNames" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="UpdateConversionGoals" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateDemographicTargets" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateDeviceTargets" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateEntities" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateImageAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateKeywordUrls" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateLabels" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="UpdateLeadFormAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateLocationAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateLocationTargets" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="UpdateLogoAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="UpdateNCASettings" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateNegativeKeywordLists" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateNegativeSites" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdatePageFeeds" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
@@ -102,12 +129,15 @@ import jakarta.xml.bind.annotation.XmlType;
  *         <element name="UpdateProductFilters" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdatePromotionAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateReviewAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="UpdateSearchThemesForExistingAssetGroups" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateSitelinkAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="UpdateSitelinkUrls" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateStatusForAdGroups" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateStatusForAds" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateStatusForCampaigns" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateStatusForKeywords" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateStructuredSnippetAdExtensions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
+ *         <element name="UpdateTopicTargets" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *         <element name="UpdateUrlOptions" type="{http://www.w3.org/2001/XMLSchema}boolean" minOccurs="0"/>
  *       </sequence>
  *     </extension>
@@ -128,7 +158,13 @@ import jakarta.xml.bind.annotation.XmlType;
     "autoDeviceBidOptimization",
     "deleteRemovedEntities",
     "enableAutoCurrencyConversion",
+    "enableCopilot",
     "enableParentLocationMapping",
+    "imageAssetAutomationOptOut",
+    "importNCAGoalWithSystemGeneratedAudience",
+    "importNCASettings",
+    "newAIMaxSettings",
+    "newAccountNegativeKeywords",
     "newActiveAdsForExistingAdGroups",
     "newActiveCampaignsAndChildEntities",
     "newAdCustomizerFeeds",
@@ -136,8 +172,12 @@ import jakarta.xml.bind.annotation.XmlType;
     "newAdSchedules",
     "newAppAdExtensions",
     "newAudienceTargets",
+    "newBrandListAssociations",
+    "newBrandSuitability",
     "newCallAdExtensions",
     "newCalloutAdExtensions",
+    "newCarouselAd",
+    "newConversionGoals",
     "newDemographicTargets",
     "newDeviceTargets",
     "newEntities",
@@ -145,20 +185,25 @@ import jakarta.xml.bind.annotation.XmlType;
     "newKeywordUrls",
     "newKeywordsForExistingAdGroups",
     "newLabels",
+    "newLeadFormAdExtensions",
     "newLocationAdExtensions",
     "newLocationTargets",
+    "newLogoAdExtensions",
     "newNegativeKeywordLists",
     "newNegativeKeywordsForExistingParents",
     "newNegativeSites",
     "newPageFeeds",
     "newPausedAdsForExistingAdGroups",
     "newPausedCampaignsAndChildEntities",
+    "newPortfolioBidStrategy",
     "newPriceAdExtensions",
     "newProductFilters",
     "newPromotionAdExtensions",
     "newReviewAdExtensions",
+    "newSearchThemesForExistingAssetGroups",
     "newSitelinkAdExtensions",
     "newStructuredSnippetAdExtensions",
+    "newTopicTargets",
     "newUrlOptions",
     "pauseAIMAdGroupIfAllAudienceCriterionNotImported",
     "pauseCampaignsWithoutSupportedLocations",
@@ -176,27 +221,39 @@ import jakarta.xml.bind.annotation.XmlType;
     "suffixForCampaignNames",
     "suffixForTrackingTemplates",
     "suffixForUrls",
+    "updateAIMaxSettings",
+    "updateAccountNegativeKeywords",
+    "updateAdCustomizerAttributes",
     "updateAdCustomizerFeeds",
     "updateAdGroupNetwork",
     "updateAdSchedules",
     "updateAdUrls",
     "updateAppAdExtensions",
+    "updateAssetAutomationCampaignSetting",
+    "updateAssetGroups",
+    "updateAssetGroupsAsset",
     "updateAudienceTargets",
     "updateBiddingStrategies",
     "updateBids",
+    "updateBrandListAssociations",
+    "updateBrandSuitability",
     "updateCallAdExtensions",
     "updateCalloutAdExtensions",
     "updateCampaignAdGroupLanguages",
     "updateCampaignBudgets",
     "updateCampaignNames",
+    "updateConversionGoals",
     "updateDemographicTargets",
     "updateDeviceTargets",
     "updateEntities",
     "updateImageAdExtensions",
     "updateKeywordUrls",
     "updateLabels",
+    "updateLeadFormAdExtensions",
     "updateLocationAdExtensions",
     "updateLocationTargets",
+    "updateLogoAdExtensions",
+    "updateNCASettings",
     "updateNegativeKeywordLists",
     "updateNegativeSites",
     "updatePageFeeds",
@@ -204,17 +261,23 @@ import jakarta.xml.bind.annotation.XmlType;
     "updateProductFilters",
     "updatePromotionAdExtensions",
     "updateReviewAdExtensions",
+    "updateSearchThemesForExistingAssetGroups",
     "updateSitelinkAdExtensions",
+    "updateSitelinkUrls",
     "updateStatusForAdGroups",
     "updateStatusForAds",
     "updateStatusForCampaigns",
     "updateStatusForKeywords",
     "updateStructuredSnippetAdExtensions",
+    "updateTopicTargets",
     "updateUrlOptions"
 })
 public class GoogleImportOption
     extends ImportOption
 {
+    public GoogleImportOption() {
+      this.type = "GoogleImportOption";
+    }
 
     @XmlElement(name = "AccountUrlOptions", nillable = true)
     protected Boolean accountUrlOptions;
@@ -234,8 +297,20 @@ public class GoogleImportOption
     protected Boolean deleteRemovedEntities;
     @XmlElement(name = "EnableAutoCurrencyConversion", nillable = true)
     protected Boolean enableAutoCurrencyConversion;
+    @XmlElement(name = "EnableCopilot", nillable = true)
+    protected Boolean enableCopilot;
     @XmlElement(name = "EnableParentLocationMapping", nillable = true)
     protected Boolean enableParentLocationMapping;
+    @XmlElement(name = "ImageAssetAutomationOptOut", nillable = true)
+    protected Boolean imageAssetAutomationOptOut;
+    @XmlElement(name = "ImportNCAGoalWithSystemGeneratedAudience", nillable = true)
+    protected Boolean importNCAGoalWithSystemGeneratedAudience;
+    @XmlElement(name = "ImportNCASettings", nillable = true)
+    protected Boolean importNCASettings;
+    @XmlElement(name = "NewAIMaxSettings", nillable = true)
+    protected Boolean newAIMaxSettings;
+    @XmlElement(name = "NewAccountNegativeKeywords", nillable = true)
+    protected Boolean newAccountNegativeKeywords;
     @XmlElement(name = "NewActiveAdsForExistingAdGroups", nillable = true)
     protected Boolean newActiveAdsForExistingAdGroups;
     @XmlElement(name = "NewActiveCampaignsAndChildEntities", nillable = true)
@@ -250,10 +325,18 @@ public class GoogleImportOption
     protected Boolean newAppAdExtensions;
     @XmlElement(name = "NewAudienceTargets", nillable = true)
     protected Boolean newAudienceTargets;
+    @XmlElement(name = "NewBrandListAssociations", nillable = true)
+    protected Boolean newBrandListAssociations;
+    @XmlElement(name = "NewBrandSuitability", nillable = true)
+    protected Boolean newBrandSuitability;
     @XmlElement(name = "NewCallAdExtensions", nillable = true)
     protected Boolean newCallAdExtensions;
     @XmlElement(name = "NewCalloutAdExtensions", nillable = true)
     protected Boolean newCalloutAdExtensions;
+    @XmlElement(name = "NewCarouselAd", nillable = true)
+    protected Boolean newCarouselAd;
+    @XmlElement(name = "NewConversionGoals", nillable = true)
+    protected Boolean newConversionGoals;
     @XmlElement(name = "NewDemographicTargets", nillable = true)
     protected Boolean newDemographicTargets;
     @XmlElement(name = "NewDeviceTargets", nillable = true)
@@ -268,10 +351,14 @@ public class GoogleImportOption
     protected Boolean newKeywordsForExistingAdGroups;
     @XmlElement(name = "NewLabels", nillable = true)
     protected Boolean newLabels;
+    @XmlElement(name = "NewLeadFormAdExtensions", nillable = true)
+    protected Boolean newLeadFormAdExtensions;
     @XmlElement(name = "NewLocationAdExtensions", nillable = true)
     protected Boolean newLocationAdExtensions;
     @XmlElement(name = "NewLocationTargets", nillable = true)
     protected Boolean newLocationTargets;
+    @XmlElement(name = "NewLogoAdExtensions", nillable = true)
+    protected Boolean newLogoAdExtensions;
     @XmlElement(name = "NewNegativeKeywordLists", nillable = true)
     protected Boolean newNegativeKeywordLists;
     @XmlElement(name = "NewNegativeKeywordsForExistingParents", nillable = true)
@@ -284,6 +371,8 @@ public class GoogleImportOption
     protected Boolean newPausedAdsForExistingAdGroups;
     @XmlElement(name = "NewPausedCampaignsAndChildEntities", nillable = true)
     protected Boolean newPausedCampaignsAndChildEntities;
+    @XmlElement(name = "NewPortfolioBidStrategy", nillable = true)
+    protected Boolean newPortfolioBidStrategy;
     @XmlElement(name = "NewPriceAdExtensions", nillable = true)
     protected Boolean newPriceAdExtensions;
     @XmlElement(name = "NewProductFilters", nillable = true)
@@ -292,10 +381,14 @@ public class GoogleImportOption
     protected Boolean newPromotionAdExtensions;
     @XmlElement(name = "NewReviewAdExtensions", nillable = true)
     protected Boolean newReviewAdExtensions;
+    @XmlElement(name = "NewSearchThemesForExistingAssetGroups", nillable = true)
+    protected Boolean newSearchThemesForExistingAssetGroups;
     @XmlElement(name = "NewSitelinkAdExtensions", nillable = true)
     protected Boolean newSitelinkAdExtensions;
     @XmlElement(name = "NewStructuredSnippetAdExtensions", nillable = true)
     protected Boolean newStructuredSnippetAdExtensions;
+    @XmlElement(name = "NewTopicTargets", nillable = true)
+    protected Boolean newTopicTargets;
     @XmlElement(name = "NewUrlOptions", nillable = true)
     protected Boolean newUrlOptions;
     @XmlElement(name = "PauseAIMAdGroupIfAllAudienceCriterionNotImported", nillable = true)
@@ -330,6 +423,12 @@ public class GoogleImportOption
     protected String suffixForTrackingTemplates;
     @XmlElement(name = "SuffixForUrls", nillable = true)
     protected String suffixForUrls;
+    @XmlElement(name = "UpdateAIMaxSettings", nillable = true)
+    protected Boolean updateAIMaxSettings;
+    @XmlElement(name = "UpdateAccountNegativeKeywords", nillable = true)
+    protected Boolean updateAccountNegativeKeywords;
+    @XmlElement(name = "UpdateAdCustomizerAttributes", nillable = true)
+    protected Boolean updateAdCustomizerAttributes;
     @XmlElement(name = "UpdateAdCustomizerFeeds", nillable = true)
     protected Boolean updateAdCustomizerFeeds;
     @XmlElement(name = "UpdateAdGroupNetwork", nillable = true)
@@ -340,12 +439,22 @@ public class GoogleImportOption
     protected Boolean updateAdUrls;
     @XmlElement(name = "UpdateAppAdExtensions", nillable = true)
     protected Boolean updateAppAdExtensions;
+    @XmlElement(name = "UpdateAssetAutomationCampaignSetting", nillable = true)
+    protected Boolean updateAssetAutomationCampaignSetting;
+    @XmlElement(name = "UpdateAssetGroups", nillable = true)
+    protected Boolean updateAssetGroups;
+    @XmlElement(name = "UpdateAssetGroupsAsset", nillable = true)
+    protected Boolean updateAssetGroupsAsset;
     @XmlElement(name = "UpdateAudienceTargets", nillable = true)
     protected Boolean updateAudienceTargets;
     @XmlElement(name = "UpdateBiddingStrategies", nillable = true)
     protected Boolean updateBiddingStrategies;
     @XmlElement(name = "UpdateBids", nillable = true)
     protected Boolean updateBids;
+    @XmlElement(name = "UpdateBrandListAssociations", nillable = true)
+    protected Boolean updateBrandListAssociations;
+    @XmlElement(name = "UpdateBrandSuitability", nillable = true)
+    protected Boolean updateBrandSuitability;
     @XmlElement(name = "UpdateCallAdExtensions", nillable = true)
     protected Boolean updateCallAdExtensions;
     @XmlElement(name = "UpdateCalloutAdExtensions", nillable = true)
@@ -356,6 +465,8 @@ public class GoogleImportOption
     protected Boolean updateCampaignBudgets;
     @XmlElement(name = "UpdateCampaignNames", nillable = true)
     protected Boolean updateCampaignNames;
+    @XmlElement(name = "UpdateConversionGoals", nillable = true)
+    protected Boolean updateConversionGoals;
     @XmlElement(name = "UpdateDemographicTargets", nillable = true)
     protected Boolean updateDemographicTargets;
     @XmlElement(name = "UpdateDeviceTargets", nillable = true)
@@ -368,10 +479,16 @@ public class GoogleImportOption
     protected Boolean updateKeywordUrls;
     @XmlElement(name = "UpdateLabels", nillable = true)
     protected Boolean updateLabels;
+    @XmlElement(name = "UpdateLeadFormAdExtensions", nillable = true)
+    protected Boolean updateLeadFormAdExtensions;
     @XmlElement(name = "UpdateLocationAdExtensions", nillable = true)
     protected Boolean updateLocationAdExtensions;
     @XmlElement(name = "UpdateLocationTargets", nillable = true)
     protected Boolean updateLocationTargets;
+    @XmlElement(name = "UpdateLogoAdExtensions", nillable = true)
+    protected Boolean updateLogoAdExtensions;
+    @XmlElement(name = "UpdateNCASettings", nillable = true)
+    protected Boolean updateNCASettings;
     @XmlElement(name = "UpdateNegativeKeywordLists", nillable = true)
     protected Boolean updateNegativeKeywordLists;
     @XmlElement(name = "UpdateNegativeSites", nillable = true)
@@ -386,8 +503,12 @@ public class GoogleImportOption
     protected Boolean updatePromotionAdExtensions;
     @XmlElement(name = "UpdateReviewAdExtensions", nillable = true)
     protected Boolean updateReviewAdExtensions;
+    @XmlElement(name = "UpdateSearchThemesForExistingAssetGroups", nillable = true)
+    protected Boolean updateSearchThemesForExistingAssetGroups;
     @XmlElement(name = "UpdateSitelinkAdExtensions", nillable = true)
     protected Boolean updateSitelinkAdExtensions;
+    @XmlElement(name = "UpdateSitelinkUrls", nillable = true)
+    protected Boolean updateSitelinkUrls;
     @XmlElement(name = "UpdateStatusForAdGroups", nillable = true)
     protected Boolean updateStatusForAdGroups;
     @XmlElement(name = "UpdateStatusForAds", nillable = true)
@@ -398,6 +519,8 @@ public class GoogleImportOption
     protected Boolean updateStatusForKeywords;
     @XmlElement(name = "UpdateStructuredSnippetAdExtensions", nillable = true)
     protected Boolean updateStructuredSnippetAdExtensions;
+    @XmlElement(name = "UpdateTopicTargets", nillable = true)
+    protected Boolean updateTopicTargets;
     @XmlElement(name = "UpdateUrlOptions", nillable = true)
     protected Boolean updateUrlOptions;
 
@@ -618,6 +741,30 @@ public class GoogleImportOption
     }
 
     /**
+     * Gets the value of the enableCopilot property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getEnableCopilot() {
+        return enableCopilot;
+    }
+
+    /**
+     * Sets the value of the enableCopilot property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setEnableCopilot(Boolean value) {
+        this.enableCopilot = value;
+    }
+
+    /**
      * Gets the value of the enableParentLocationMapping property.
      * 
      * @return
@@ -639,6 +786,126 @@ public class GoogleImportOption
      */
     public void setEnableParentLocationMapping(Boolean value) {
         this.enableParentLocationMapping = value;
+    }
+
+    /**
+     * Gets the value of the imageAssetAutomationOptOut property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getImageAssetAutomationOptOut() {
+        return imageAssetAutomationOptOut;
+    }
+
+    /**
+     * Sets the value of the imageAssetAutomationOptOut property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setImageAssetAutomationOptOut(Boolean value) {
+        this.imageAssetAutomationOptOut = value;
+    }
+
+    /**
+     * Gets the value of the importNCAGoalWithSystemGeneratedAudience property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getImportNCAGoalWithSystemGeneratedAudience() {
+        return importNCAGoalWithSystemGeneratedAudience;
+    }
+
+    /**
+     * Sets the value of the importNCAGoalWithSystemGeneratedAudience property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setImportNCAGoalWithSystemGeneratedAudience(Boolean value) {
+        this.importNCAGoalWithSystemGeneratedAudience = value;
+    }
+
+    /**
+     * Gets the value of the importNCASettings property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getImportNCASettings() {
+        return importNCASettings;
+    }
+
+    /**
+     * Sets the value of the importNCASettings property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setImportNCASettings(Boolean value) {
+        this.importNCASettings = value;
+    }
+
+    /**
+     * Gets the value of the newAIMaxSettings property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getNewAIMaxSettings() {
+        return newAIMaxSettings;
+    }
+
+    /**
+     * Sets the value of the newAIMaxSettings property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setNewAIMaxSettings(Boolean value) {
+        this.newAIMaxSettings = value;
+    }
+
+    /**
+     * Gets the value of the newAccountNegativeKeywords property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getNewAccountNegativeKeywords() {
+        return newAccountNegativeKeywords;
+    }
+
+    /**
+     * Sets the value of the newAccountNegativeKeywords property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setNewAccountNegativeKeywords(Boolean value) {
+        this.newAccountNegativeKeywords = value;
     }
 
     /**
@@ -810,6 +1077,54 @@ public class GoogleImportOption
     }
 
     /**
+     * Gets the value of the newBrandListAssociations property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getNewBrandListAssociations() {
+        return newBrandListAssociations;
+    }
+
+    /**
+     * Sets the value of the newBrandListAssociations property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setNewBrandListAssociations(Boolean value) {
+        this.newBrandListAssociations = value;
+    }
+
+    /**
+     * Gets the value of the newBrandSuitability property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getNewBrandSuitability() {
+        return newBrandSuitability;
+    }
+
+    /**
+     * Sets the value of the newBrandSuitability property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setNewBrandSuitability(Boolean value) {
+        this.newBrandSuitability = value;
+    }
+
+    /**
      * Gets the value of the newCallAdExtensions property.
      * 
      * @return
@@ -855,6 +1170,54 @@ public class GoogleImportOption
      */
     public void setNewCalloutAdExtensions(Boolean value) {
         this.newCalloutAdExtensions = value;
+    }
+
+    /**
+     * Gets the value of the newCarouselAd property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getNewCarouselAd() {
+        return newCarouselAd;
+    }
+
+    /**
+     * Sets the value of the newCarouselAd property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setNewCarouselAd(Boolean value) {
+        this.newCarouselAd = value;
+    }
+
+    /**
+     * Gets the value of the newConversionGoals property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getNewConversionGoals() {
+        return newConversionGoals;
+    }
+
+    /**
+     * Sets the value of the newConversionGoals property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setNewConversionGoals(Boolean value) {
+        this.newConversionGoals = value;
     }
 
     /**
@@ -1026,6 +1389,30 @@ public class GoogleImportOption
     }
 
     /**
+     * Gets the value of the newLeadFormAdExtensions property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getNewLeadFormAdExtensions() {
+        return newLeadFormAdExtensions;
+    }
+
+    /**
+     * Sets the value of the newLeadFormAdExtensions property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setNewLeadFormAdExtensions(Boolean value) {
+        this.newLeadFormAdExtensions = value;
+    }
+
+    /**
      * Gets the value of the newLocationAdExtensions property.
      * 
      * @return
@@ -1071,6 +1458,30 @@ public class GoogleImportOption
      */
     public void setNewLocationTargets(Boolean value) {
         this.newLocationTargets = value;
+    }
+
+    /**
+     * Gets the value of the newLogoAdExtensions property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getNewLogoAdExtensions() {
+        return newLogoAdExtensions;
+    }
+
+    /**
+     * Sets the value of the newLogoAdExtensions property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setNewLogoAdExtensions(Boolean value) {
+        this.newLogoAdExtensions = value;
     }
 
     /**
@@ -1218,6 +1629,30 @@ public class GoogleImportOption
     }
 
     /**
+     * Gets the value of the newPortfolioBidStrategy property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getNewPortfolioBidStrategy() {
+        return newPortfolioBidStrategy;
+    }
+
+    /**
+     * Sets the value of the newPortfolioBidStrategy property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setNewPortfolioBidStrategy(Boolean value) {
+        this.newPortfolioBidStrategy = value;
+    }
+
+    /**
      * Gets the value of the newPriceAdExtensions property.
      * 
      * @return
@@ -1314,6 +1749,30 @@ public class GoogleImportOption
     }
 
     /**
+     * Gets the value of the newSearchThemesForExistingAssetGroups property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getNewSearchThemesForExistingAssetGroups() {
+        return newSearchThemesForExistingAssetGroups;
+    }
+
+    /**
+     * Sets the value of the newSearchThemesForExistingAssetGroups property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setNewSearchThemesForExistingAssetGroups(Boolean value) {
+        this.newSearchThemesForExistingAssetGroups = value;
+    }
+
+    /**
      * Gets the value of the newSitelinkAdExtensions property.
      * 
      * @return
@@ -1359,6 +1818,30 @@ public class GoogleImportOption
      */
     public void setNewStructuredSnippetAdExtensions(Boolean value) {
         this.newStructuredSnippetAdExtensions = value;
+    }
+
+    /**
+     * Gets the value of the newTopicTargets property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getNewTopicTargets() {
+        return newTopicTargets;
+    }
+
+    /**
+     * Sets the value of the newTopicTargets property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setNewTopicTargets(Boolean value) {
+        this.newTopicTargets = value;
     }
 
     /**
@@ -1770,6 +2253,78 @@ public class GoogleImportOption
     }
 
     /**
+     * Gets the value of the updateAIMaxSettings property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getUpdateAIMaxSettings() {
+        return updateAIMaxSettings;
+    }
+
+    /**
+     * Sets the value of the updateAIMaxSettings property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setUpdateAIMaxSettings(Boolean value) {
+        this.updateAIMaxSettings = value;
+    }
+
+    /**
+     * Gets the value of the updateAccountNegativeKeywords property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getUpdateAccountNegativeKeywords() {
+        return updateAccountNegativeKeywords;
+    }
+
+    /**
+     * Sets the value of the updateAccountNegativeKeywords property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setUpdateAccountNegativeKeywords(Boolean value) {
+        this.updateAccountNegativeKeywords = value;
+    }
+
+    /**
+     * Gets the value of the updateAdCustomizerAttributes property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getUpdateAdCustomizerAttributes() {
+        return updateAdCustomizerAttributes;
+    }
+
+    /**
+     * Sets the value of the updateAdCustomizerAttributes property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setUpdateAdCustomizerAttributes(Boolean value) {
+        this.updateAdCustomizerAttributes = value;
+    }
+
+    /**
      * Gets the value of the updateAdCustomizerFeeds property.
      * 
      * @return
@@ -1890,6 +2445,78 @@ public class GoogleImportOption
     }
 
     /**
+     * Gets the value of the updateAssetAutomationCampaignSetting property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getUpdateAssetAutomationCampaignSetting() {
+        return updateAssetAutomationCampaignSetting;
+    }
+
+    /**
+     * Sets the value of the updateAssetAutomationCampaignSetting property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setUpdateAssetAutomationCampaignSetting(Boolean value) {
+        this.updateAssetAutomationCampaignSetting = value;
+    }
+
+    /**
+     * Gets the value of the updateAssetGroups property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getUpdateAssetGroups() {
+        return updateAssetGroups;
+    }
+
+    /**
+     * Sets the value of the updateAssetGroups property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setUpdateAssetGroups(Boolean value) {
+        this.updateAssetGroups = value;
+    }
+
+    /**
+     * Gets the value of the updateAssetGroupsAsset property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getUpdateAssetGroupsAsset() {
+        return updateAssetGroupsAsset;
+    }
+
+    /**
+     * Sets the value of the updateAssetGroupsAsset property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setUpdateAssetGroupsAsset(Boolean value) {
+        this.updateAssetGroupsAsset = value;
+    }
+
+    /**
      * Gets the value of the updateAudienceTargets property.
      * 
      * @return
@@ -1959,6 +2586,54 @@ public class GoogleImportOption
      */
     public void setUpdateBids(Boolean value) {
         this.updateBids = value;
+    }
+
+    /**
+     * Gets the value of the updateBrandListAssociations property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getUpdateBrandListAssociations() {
+        return updateBrandListAssociations;
+    }
+
+    /**
+     * Sets the value of the updateBrandListAssociations property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setUpdateBrandListAssociations(Boolean value) {
+        this.updateBrandListAssociations = value;
+    }
+
+    /**
+     * Gets the value of the updateBrandSuitability property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getUpdateBrandSuitability() {
+        return updateBrandSuitability;
+    }
+
+    /**
+     * Sets the value of the updateBrandSuitability property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setUpdateBrandSuitability(Boolean value) {
+        this.updateBrandSuitability = value;
     }
 
     /**
@@ -2079,6 +2754,30 @@ public class GoogleImportOption
      */
     public void setUpdateCampaignNames(Boolean value) {
         this.updateCampaignNames = value;
+    }
+
+    /**
+     * Gets the value of the updateConversionGoals property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getUpdateConversionGoals() {
+        return updateConversionGoals;
+    }
+
+    /**
+     * Sets the value of the updateConversionGoals property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setUpdateConversionGoals(Boolean value) {
+        this.updateConversionGoals = value;
     }
 
     /**
@@ -2226,6 +2925,30 @@ public class GoogleImportOption
     }
 
     /**
+     * Gets the value of the updateLeadFormAdExtensions property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getUpdateLeadFormAdExtensions() {
+        return updateLeadFormAdExtensions;
+    }
+
+    /**
+     * Sets the value of the updateLeadFormAdExtensions property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setUpdateLeadFormAdExtensions(Boolean value) {
+        this.updateLeadFormAdExtensions = value;
+    }
+
+    /**
      * Gets the value of the updateLocationAdExtensions property.
      * 
      * @return
@@ -2271,6 +2994,54 @@ public class GoogleImportOption
      */
     public void setUpdateLocationTargets(Boolean value) {
         this.updateLocationTargets = value;
+    }
+
+    /**
+     * Gets the value of the updateLogoAdExtensions property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getUpdateLogoAdExtensions() {
+        return updateLogoAdExtensions;
+    }
+
+    /**
+     * Sets the value of the updateLogoAdExtensions property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setUpdateLogoAdExtensions(Boolean value) {
+        this.updateLogoAdExtensions = value;
+    }
+
+    /**
+     * Gets the value of the updateNCASettings property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getUpdateNCASettings() {
+        return updateNCASettings;
+    }
+
+    /**
+     * Sets the value of the updateNCASettings property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setUpdateNCASettings(Boolean value) {
+        this.updateNCASettings = value;
     }
 
     /**
@@ -2442,6 +3213,30 @@ public class GoogleImportOption
     }
 
     /**
+     * Gets the value of the updateSearchThemesForExistingAssetGroups property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getUpdateSearchThemesForExistingAssetGroups() {
+        return updateSearchThemesForExistingAssetGroups;
+    }
+
+    /**
+     * Sets the value of the updateSearchThemesForExistingAssetGroups property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setUpdateSearchThemesForExistingAssetGroups(Boolean value) {
+        this.updateSearchThemesForExistingAssetGroups = value;
+    }
+
+    /**
      * Gets the value of the updateSitelinkAdExtensions property.
      * 
      * @return
@@ -2463,6 +3258,30 @@ public class GoogleImportOption
      */
     public void setUpdateSitelinkAdExtensions(Boolean value) {
         this.updateSitelinkAdExtensions = value;
+    }
+
+    /**
+     * Gets the value of the updateSitelinkUrls property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getUpdateSitelinkUrls() {
+        return updateSitelinkUrls;
+    }
+
+    /**
+     * Sets the value of the updateSitelinkUrls property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setUpdateSitelinkUrls(Boolean value) {
+        this.updateSitelinkUrls = value;
     }
 
     /**
@@ -2583,6 +3402,30 @@ public class GoogleImportOption
      */
     public void setUpdateStructuredSnippetAdExtensions(Boolean value) {
         this.updateStructuredSnippetAdExtensions = value;
+    }
+
+    /**
+     * Gets the value of the updateTopicTargets property.
+     * 
+     * @return
+     *     possible object is
+     *     {@link Boolean }
+     *     
+     */
+    public Boolean getUpdateTopicTargets() {
+        return updateTopicTargets;
+    }
+
+    /**
+     * Sets the value of the updateTopicTargets property.
+     * 
+     * @param value
+     *     allowed object is
+     *     {@link Boolean }
+     *     
+     */
+    public void setUpdateTopicTargets(Boolean value) {
+        this.updateTopicTargets = value;
     }
 
     /**

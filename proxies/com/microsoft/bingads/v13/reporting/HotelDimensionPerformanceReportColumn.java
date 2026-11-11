@@ -78,6 +78,9 @@ import jakarta.xml.bind.annotation.XmlType;
  *     <enumeration value="SiteType"/>
  *     <enumeration value="UserCountry"/>
  *     <enumeration value="ClickShare"/>
+ *     <enumeration value="MissedImpressionsInsufficientBid"/>
+ *     <enumeration value="AbsoluteTopImpressionSharePercent"/>
+ *     <enumeration value="TopImpressionSharePercent"/>
  *   </restriction>
  * </simpleType>
  * }</pre>
@@ -216,7 +219,13 @@ public enum HotelDimensionPerformanceReportColumn {
     @XmlEnumValue("UserCountry")
     USER_COUNTRY("UserCountry"),
     @XmlEnumValue("ClickShare")
-    CLICK_SHARE("ClickShare");
+    CLICK_SHARE("ClickShare"),
+    @XmlEnumValue("MissedImpressionsInsufficientBid")
+    MISSED_IMPRESSIONS_INSUFFICIENT_BID("MissedImpressionsInsufficientBid"),
+    @XmlEnumValue("AbsoluteTopImpressionSharePercent")
+    ABSOLUTE_TOP_IMPRESSION_SHARE_PERCENT("AbsoluteTopImpressionSharePercent"),
+    @XmlEnumValue("TopImpressionSharePercent")
+    TOP_IMPRESSION_SHARE_PERCENT("TopImpressionSharePercent");
     private final String value;
 
     HotelDimensionPerformanceReportColumn(String v) {

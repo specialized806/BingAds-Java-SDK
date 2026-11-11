@@ -1,5 +1,6 @@
 package com.microsoft.bingads.v13.bulk.entities;
 
+import java.math.BigDecimal;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Collections;
@@ -12,7 +13,8 @@ import com.microsoft.bingads.v13.bulk.BulkFileReader;
 import com.microsoft.bingads.v13.bulk.BulkFileWriter;
 import com.microsoft.bingads.v13.bulk.BulkOperation;
 import com.microsoft.bingads.v13.bulk.BulkServiceManager;
-import com.microsoft.bingads.v13.campaignmanagement.ArrayOfArrayOfKeyValuePairOfstringstring;
+import com.microsoft.bingads.v13.campaignmanagement.AppSetting;
+import com.microsoft.bingads.v13.campaignmanagement.AppStore;
 import com.microsoft.bingads.v13.campaignmanagement.ArrayOfSetting;
 import com.microsoft.bingads.v13.campaignmanagement.ArrayOfTargetSettingDetail;
 import com.microsoft.bingads.v13.campaignmanagement.ArrayOflong;
@@ -26,12 +28,14 @@ import com.microsoft.bingads.v13.campaignmanagement.DisclaimerSetting;
 import com.microsoft.bingads.v13.campaignmanagement.DynamicFeedSetting;
 import com.microsoft.bingads.v13.campaignmanagement.DynamicSearchAdsSetting;
 import com.microsoft.bingads.v13.campaignmanagement.DynamicSearchAdsSource;
+import com.microsoft.bingads.v13.campaignmanagement.NewCustomerAcquisitionGoalSetting;
 import com.microsoft.bingads.v13.campaignmanagement.PerformanceMaxSetting;
 import com.microsoft.bingads.v13.campaignmanagement.Setting;
 import com.microsoft.bingads.v13.campaignmanagement.ShoppingSetting;
 import com.microsoft.bingads.v13.campaignmanagement.TargetSetting;
 import com.microsoft.bingads.v13.campaignmanagement.TargetSettingDetail;
 import com.microsoft.bingads.v13.campaignmanagement.VerifiedTrackingSetting;
+import com.microsoft.bingads.v13.campaignmanagement.EntityScope;
 import com.microsoft.bingads.v13.internal.bulk.BulkMapping;
 import com.microsoft.bingads.v13.internal.bulk.ComplexBulkMapping;
 import com.microsoft.bingads.v13.internal.bulk.MappingHelpers;
@@ -40,6 +44,7 @@ import com.microsoft.bingads.v13.internal.bulk.SimpleBulkMapping;
 import com.microsoft.bingads.v13.internal.bulk.StringExtensions;
 import com.microsoft.bingads.v13.internal.bulk.StringTable;
 import com.microsoft.bingads.v13.internal.bulk.entities.SingleRecordBulkEntity;
+import com.microsoft.bingads.v13.campaignmanagement.AISearchSetting;
 
 /**
  * Represents a campaign that can be read or written in a bulk file.
@@ -67,6 +72,8 @@ public class BulkCampaign extends SingleRecordBulkEntity {
     private String BidStrategyName;
     private String DestinationChannel;
     private Boolean IsMultiChannelCampaign;
+    private Boolean ShouldServeOnMSAN;
+    private EntityScope Scope;
     private static final List<BulkMapping<BulkCampaign>> MAPPINGS;
     private static BiConsumer<BulkCampaign, RowValues> budgetToCsv;
     private static BiConsumer<RowValues, BulkCampaign> csvToBudget;
@@ -142,7 +149,15 @@ public class BulkCampaign extends SingleRecordBulkEntity {
         	setting = new ShoppingSetting();
             setting.setType(ShoppingSetting.class.getSimpleName());
             settings.add(setting);
+            
+            setting = new NewCustomerAcquisitionGoalSetting();
+            setting.setType(NewCustomerAcquisitionGoalSetting.class.getSimpleName());
+        	settings.add(setting);
         	break;
+        case APP:
+        	setting = new AppSetting();
+        	setting.setType(AppSetting.class.getSimpleName());
+        	settings.add(setting);
         }
         arrayOfSettings.getSettings().addAll(settings);
 
@@ -186,7 +201,7 @@ public class BulkCampaign extends SingleRecordBulkEntity {
                 BudgetLimitType budgetType = StringExtensions.parseOptional(budgetTypeRowValue, new Function<String, BudgetLimitType>() {
                     @Override
                     public BudgetLimitType apply(String value) {
-                        return BudgetLimitType.fromValue(value);
+                        return StringExtensions.fromValueOptional(value, BudgetLimitType.class);
                     }
                 });
 
@@ -235,7 +250,7 @@ public class BulkCampaign extends SingleRecordBulkEntity {
                         CampaignType campaignType = StringExtensions.parseOptional(v, new Function<String, CampaignType>() {
                             @Override
                             public CampaignType apply(String value) {
-                                return CampaignType.fromValue(value);
+                                return StringExtensions.fromValueOptional(value, CampaignType.class);
                             }
                         });
 
@@ -275,7 +290,7 @@ public class BulkCampaign extends SingleRecordBulkEntity {
                         c.getCampaign().setStatus(StringExtensions.parseOptional(v, new Function<String, CampaignStatus>() {
                             @Override
                             public CampaignStatus apply(String value) {
-                                return CampaignStatus.fromValue(value);
+                                return StringExtensions.fromValueOptional(value, CampaignStatus.class);
                             }
                         }));
                     }
@@ -363,7 +378,7 @@ public class BulkCampaign extends SingleRecordBulkEntity {
                         c.getCampaign().setBudgetType(StringExtensions.parseOptional(v, new Function<String, BudgetLimitType>() {
                             @Override
                             public BudgetLimitType apply(String value) {
-                                return BudgetLimitType.fromValue(value);
+                                return StringExtensions.fromValueOptional(value, BudgetLimitType.class);
                             }
                         }));
                     }
@@ -464,42 +479,7 @@ public class BulkCampaign extends SingleRecordBulkEntity {
                     }
                 }
         ));
-        
-        m.add(new SimpleBulkMapping<BulkCampaign, String>(StringTable.VerifiedTrackingData,
-                new Function<BulkCampaign, String>() {
-                    @Override
-                    public String apply(BulkCampaign c) {
-                        if (c.getCampaign().getCampaignType() == null) {
-                            return null;
-                        }
-
-                        Setting setting = c.getCampaignSetting(VerifiedTrackingSetting.class, false);
-                        return setting == null? null : StringExtensions.toVerifiedTrackingSettingBulkString(((VerifiedTrackingSetting)setting).getDetails(), c.getCampaign().getId());
-                    }
-                },
-                new BiConsumer<String, BulkCampaign>() {
-                    @Override
-                    public void accept(String v, BulkCampaign c) {
-                        if (c.getCampaign().getCampaignType() == null) {
-                            return;
-                        }
-
-                        Setting setting = c.getCampaignSetting(VerifiedTrackingSetting.class, true);
-
-                        if (setting == null) {
-                            return;
-                        }
-
-                        ((VerifiedTrackingSetting)setting).setDetails(StringExtensions.parseOptional(v, new Function<String, ArrayOfArrayOfKeyValuePairOfstringstring>() {
-                            @Override
-                            public ArrayOfArrayOfKeyValuePairOfstringstring apply(String s) {
-                            	return StringExtensions.parseVerifiedTrackingSetting(s);
-                            }
-                        }));
-                    }
-                }
-        ));
-        
+           
         m.add(new SimpleBulkMapping<BulkCampaign, Boolean>(StringTable.DisclaimerAdsEnabled,
                 new Function<BulkCampaign, Boolean>() {
                     @Override
@@ -541,10 +521,48 @@ public class BulkCampaign extends SingleRecordBulkEntity {
                 }
         ));
         
+        m.add(new SimpleBulkMapping<BulkCampaign, Boolean>(StringTable.AIMaxEnabled,
+                new Function<BulkCampaign, Boolean>() {
+                    @Override
+                    public Boolean apply(BulkCampaign t) {
+                        Setting setting = t.getCampaignSetting(AISearchSetting.class, false);
+                        if (setting == null) {
+                            return null;
+                        }
+                        return ((AISearchSetting)setting).getAISearchEnabled();
+                    }
+                },
+                new BiConsumer<String, BulkCampaign>() {
+                    @Override
+                    public void accept(String v, BulkCampaign c) {
+                        if (v == null || v.isEmpty()) {
+                            return;
+                        }
+                        AISearchSetting aiMaxSetting = (AISearchSetting) c.getCampaignSetting(AISearchSetting.class, false);
+                        if (aiMaxSetting == null) {
+                            aiMaxSetting = new AISearchSetting();
+                            if (c.getCampaign().getSettings() == null) {
+                                ArrayOfSetting settings = new ArrayOfSetting();
+                                settings.getSettings().add(aiMaxSetting);
+                                c.getCampaign().setSettings(settings);
+                            } else {
+                                c.getCampaign().getSettings().getSettings().add(aiMaxSetting);
+                            }
+                        }
+                        aiMaxSetting.setAISearchEnabled(Boolean.parseBoolean(v));
+                    }
+                }
+        ));
+
         m.add(new SimpleBulkMapping<BulkCampaign, Boolean>(StringTable.FinalUrlExpansionOptOut,
                 new Function<BulkCampaign, Boolean>() {
                     @Override
                     public Boolean apply(BulkCampaign c) {
+                        Setting aiMaxSetting = c.getCampaignSetting(AISearchSetting.class, false);
+                        if (aiMaxSetting != null) {
+                            return ((AISearchSetting)aiMaxSetting).getFinalUrlExpansionOptOut();
+                        }
+
                         if (c.getCampaign().getCampaignType() == null) {
                             return null;
                         }
@@ -562,6 +580,14 @@ public class BulkCampaign extends SingleRecordBulkEntity {
                 new BiConsumer<String, BulkCampaign>() {
                     @Override
                     public void accept(String v, BulkCampaign c) {
+                        Setting aiMaxSetting = c.getCampaignSetting(AISearchSetting.class, false);
+                        if (aiMaxSetting != null) {
+                            if (v != null && !v.isEmpty()) {
+                                ((AISearchSetting)aiMaxSetting).setFinalUrlExpansionOptOut(Boolean.parseBoolean(v));
+                            }
+                            return;
+                        }
+
                         if (c.getCampaign().getCampaignType() == null) {
                             return;
                         }
@@ -736,6 +762,84 @@ public class BulkCampaign extends SingleRecordBulkEntity {
                                 return Boolean.parseBoolean(value);
                             }
                         }));
+                    }
+                }
+        ));
+        
+        m.add(new SimpleBulkMapping<BulkCampaign, String>(StringTable.ShoppableAdsEnabled,
+                new Function<BulkCampaign, String>() {
+                    @Override
+                    public String apply(BulkCampaign c) {
+                        if (c.getCampaign().getCampaignType() == null) {
+                            return null;
+                        }
+
+                        Setting setting = c.getCampaignSetting(ShoppingSetting.class, false);
+
+                        if (setting == null) {
+                            return null;
+                        }
+
+                        return StringExtensions.toBooleanBulkString(((ShoppingSetting)setting).getShoppableAdsEnabled());
+
+                    }
+                },
+                new BiConsumer<String, BulkCampaign>() {
+                    @Override
+                    public void accept(String v, BulkCampaign c) {
+                        if (c.getCampaign().getCampaignType() == null) {
+                            return;
+                        }
+
+                        Setting setting = c.getCampaignSetting(ShoppingSetting.class, true);
+
+                        if (setting == null) {
+                            return;
+                        }
+
+                        ((ShoppingSetting)setting).setShoppableAdsEnabled(StringExtensions.<Boolean>parseOptional(v, new Function<String, Boolean>() {
+                            @Override
+                            public Boolean apply(String value) {
+                                return Boolean.parseBoolean(value);
+                            }
+                        }));
+                    }
+                }
+        ));
+        
+        m.add(new SimpleBulkMapping<BulkCampaign, String>(StringTable.FeedLabel,
+                new Function<BulkCampaign, String>() {
+                    @Override
+                    public String apply(BulkCampaign c) {
+                        if (c.getCampaign().getCampaignType() == null) {
+                            return null;
+                        }
+
+                        Setting setting = c.getCampaignSetting(ShoppingSetting.class, false);
+
+                        if (setting == null) {
+                            return null;
+                        }
+
+                        return ((ShoppingSetting)setting).getFeedLabel();
+
+                    }
+                },
+                new BiConsumer<String, BulkCampaign>() {
+                    @Override
+                    public void accept(String v, BulkCampaign c) {
+                        if (c.getCampaign().getCampaignType() == null) {
+                            return;
+                        }
+
+                        Setting setting = c.getCampaignSetting(ShoppingSetting.class, true);
+
+                        if (setting == null) {
+                            return;
+                        }
+
+                        ((ShoppingSetting)setting).setFeedLabel(v);
+
                     }
                 }
         ));
@@ -984,7 +1088,7 @@ public class BulkCampaign extends SingleRecordBulkEntity {
                                 new Function<String, DynamicSearchAdsSource>() {
                                     @Override
                                     public DynamicSearchAdsSource apply(String value) {
-                                        return DynamicSearchAdsSource.fromValue(value);
+                                        return StringExtensions.fromValueOptional(value, DynamicSearchAdsSource.class);
                                     }
                                 }
                             )
@@ -1044,35 +1148,43 @@ public class BulkCampaign extends SingleRecordBulkEntity {
                     @Override
                     public String apply(BulkCampaign c) {
                         Setting setting = c.getCampaignSetting(DynamicSearchAdsSetting.class, false);
-
-                        if (setting == null) {
-                            return null;
-                        }
-                        DynamicSearchAdsSetting dsaSetting = (DynamicSearchAdsSetting)setting;
-                        if (dsaSetting.getPageFeedIds() == null 
-                                || dsaSetting.getPageFeedIds().getLongs() == null 
-                                ||dsaSetting.getPageFeedIds().getLongs().size() == 0)
-                        {
-                            return null;
-                        }
                         
-                        
-
-                        return StringExtensions.toIdListBulkString(";", dsaSetting.getPageFeedIds());
+                        if (setting != null) {
+                        	DynamicSearchAdsSetting dsaSetting = (DynamicSearchAdsSetting)setting;
+                            if (dsaSetting.getPageFeedIds() == null 
+                                    || dsaSetting.getPageFeedIds().getLongs() == null 
+                                    ||dsaSetting.getPageFeedIds().getLongs().size() == 0)
+                            {
+                                return null;
+                            }
+                            
+                            return StringExtensions.toIdListBulkString(";", dsaSetting.getPageFeedIds());
+                        } else {
+                        	setting = c.getCampaignSetting(PerformanceMaxSetting.class, false);
+                        	
+                        	if (setting == null) {
+                                return null;
+                            }
+                        	PerformanceMaxSetting performMaxSetting = (PerformanceMaxSetting)setting;
+                            if (performMaxSetting.getPageFeedIds() == null 
+                                    || performMaxSetting.getPageFeedIds().getLongs() == null 
+                                    ||performMaxSetting.getPageFeedIds().getLongs().size() == 0)
+                            {
+                                return null;
+                            }
+                           
+                            return StringExtensions.toIdListBulkString(";", performMaxSetting.getPageFeedIds());
+                        }     
                     }
                 },
                 new BiConsumer<String, BulkCampaign>() {
                     @Override
                     public void accept(String v, BulkCampaign c) {
-                        if (c.getCampaign().getCampaignType() == null) {
+                        if (c.getCampaign().getCampaignType() == null || v == null) {
                             return;
                         }
                         
                         Setting setting = c.getCampaignSetting(DynamicSearchAdsSetting.class, true);
-
-                        if (setting == null || v == null) {
-                            return;
-                        }
                         
                         ArrayOflong ids = new ArrayOflong();
                         List<Long> idArray = StringExtensions.parseIdList(v);
@@ -1083,7 +1195,17 @@ public class BulkCampaign extends SingleRecordBulkEntity {
                             ids.getLongs().addAll(idArray);
                         }
 
-                        ((DynamicSearchAdsSetting)setting).setPageFeedIds(ids);
+                        if (setting != null) {
+                        	((DynamicSearchAdsSetting)setting).setPageFeedIds(ids);
+                        } else {
+                        	setting = c.getCampaignSetting(PerformanceMaxSetting.class, true);
+                        	
+                        	if (setting == null) {
+                        		return;
+                        	} else {
+                        		((PerformanceMaxSetting)setting).setPageFeedIds(ids);
+                        	}
+                        }   
                     }
                 }
         ));
@@ -1149,6 +1271,343 @@ public class BulkCampaign extends SingleRecordBulkEntity {
                     @Override
                     public void accept(String v, BulkCampaign c) {
                         c.setIsMultiChannelCampaign(v == null ? null : Boolean.parseBoolean(v));
+                    }
+                }
+        ));
+        
+        m.add(new SimpleBulkMapping<BulkCampaign, Boolean>(StringTable.AutoGeneratedImageOptOut,
+                new Function<BulkCampaign, Boolean>() {
+                    @Override
+                    public Boolean apply(BulkCampaign t) {
+                        Setting aiMaxSetting = t.getCampaignSetting(AISearchSetting.class, false);
+                        if (aiMaxSetting != null) {
+                            return ((AISearchSetting)aiMaxSetting).getAutoGeneratedImageOptOut();
+                        }
+
+                    	 Setting setting = t.getCampaignSetting(PerformanceMaxSetting.class, false);
+
+                         if (setting == null) {
+                             return null;
+                         }
+                         PerformanceMaxSetting performMaxSetting = (PerformanceMaxSetting)setting;
+                         return performMaxSetting.getAutoGeneratedImageOptOut();
+                    }
+                },
+                new BiConsumer<String, BulkCampaign>() {
+                    @Override
+                    public void accept(String v, BulkCampaign c) {
+                        Setting aiMaxSetting = c.getCampaignSetting(AISearchSetting.class, false);
+                        if (aiMaxSetting != null) {
+                            if (v != null && !v.isEmpty()) {
+                                ((AISearchSetting)aiMaxSetting).setAutoGeneratedImageOptOut(Boolean.parseBoolean(v));
+                            }
+                            return;
+                        }
+
+                    	Setting setting = c.getCampaignSetting(PerformanceMaxSetting.class, false);
+
+                        if (setting == null) {
+                            return;
+                        }
+                        ((PerformanceMaxSetting)setting).setAutoGeneratedImageOptOut(v == null ? null : Boolean.parseBoolean(v));
+                    }
+                }
+        ));
+
+        m.add(new SimpleBulkMapping<BulkCampaign, Boolean>(StringTable.AutoGeneratedTextOptOut,
+                new Function<BulkCampaign, Boolean>() {
+                    @Override
+                    public Boolean apply(BulkCampaign t) {
+                        Setting aiMaxSetting = t.getCampaignSetting(AISearchSetting.class, false);
+                        if (aiMaxSetting != null) {
+                            return ((AISearchSetting)aiMaxSetting).getAutoGeneratedTextOptOut();
+                        }
+
+                    	 Setting setting = t.getCampaignSetting(PerformanceMaxSetting.class, false);
+
+                         if (setting == null) {
+                             return null;
+                         }
+                         PerformanceMaxSetting performMaxSetting = (PerformanceMaxSetting)setting;
+                         return performMaxSetting.getAutoGeneratedTextOptOut();
+                    }
+                },
+                new BiConsumer<String, BulkCampaign>() {
+                    @Override
+                    public void accept(String v, BulkCampaign c) {
+                        Setting aiMaxSetting = c.getCampaignSetting(AISearchSetting.class, false);
+                        if (aiMaxSetting != null) {
+                            if (v != null && !v.isEmpty()) {
+                                ((AISearchSetting)aiMaxSetting).setAutoGeneratedTextOptOut(Boolean.parseBoolean(v));
+                            }
+                            return;
+                        }
+
+                    	Setting setting = c.getCampaignSetting(PerformanceMaxSetting.class, false);
+
+                        if (setting == null) {
+                            return;
+                        }
+                        ((PerformanceMaxSetting)setting).setAutoGeneratedTextOptOut(v == null ? null : Boolean.parseBoolean(v));
+                    }
+                }
+        ));
+        
+        m.add(new SimpleBulkMapping<BulkCampaign, Boolean>(StringTable.CostPerSaleOptOut,
+                new Function<BulkCampaign, Boolean>() {
+                    @Override
+                    public Boolean apply(BulkCampaign t) {
+                    	 Setting setting = t.getCampaignSetting(PerformanceMaxSetting.class, false);
+
+                         if (setting == null) {
+                             return null;
+                         }
+                         PerformanceMaxSetting performMaxSetting = (PerformanceMaxSetting)setting;
+                         return performMaxSetting.getCostPerSaleOptOut();
+                    }
+                },
+                new BiConsumer<String, BulkCampaign>() {
+                    @Override
+                    public void accept(String v, BulkCampaign c) {
+                    	Setting setting = c.getCampaignSetting(PerformanceMaxSetting.class, false);
+
+                        if (setting == null) {
+                            return;
+                        }
+                        ((PerformanceMaxSetting)setting).setCostPerSaleOptOut(v == null ? null : Boolean.parseBoolean(v));
+                    }
+                }
+        ));
+        
+        m.add(new SimpleBulkMapping<BulkCampaign, Boolean>(StringTable.ShouldServeOnMSAN,
+                new Function<BulkCampaign, Boolean>() {
+                    @Override
+                    public Boolean apply(BulkCampaign t) {
+                        return t.getShouldServeOnMSAN();
+                    }
+                },
+                new BiConsumer<String, BulkCampaign>() {
+                    @Override
+                    public void accept(String v, BulkCampaign c) {
+                        c.setShouldServeOnMSAN(v == null ? null : Boolean.parseBoolean(v));
+                    }
+                }
+        ));
+        
+        m.add(new SimpleBulkMapping<BulkCampaign, String>(StringTable.AppStoreId,
+                new Function<BulkCampaign, String>() {
+                    @Override
+                    public String apply(BulkCampaign c) {
+                        if (c.getCampaign().getCampaignType() == null) {
+                            return null;
+                        }
+
+                        Setting setting = c.getCampaignSetting(AppSetting.class, false);
+
+                        if (setting == null) {
+                            return null;
+                        }
+
+                        return ((AppSetting)setting).getAppId();
+
+                    }
+                },
+                new BiConsumer<String, BulkCampaign>() {
+                    @Override
+                    public void accept(String v, BulkCampaign c) {
+                        if (c.getCampaign().getCampaignType() == null) {
+                            return;
+                        }
+
+                        Setting setting = c.getCampaignSetting(AppSetting.class, true);
+
+                        if (setting == null) {
+                            return;
+                        }
+
+                        ((AppSetting)setting).setAppId(v);
+                    }
+                }
+        ));
+        
+        m.add(new SimpleBulkMapping<BulkCampaign, String>(StringTable.AppStore,
+                new Function<BulkCampaign, String>() {
+                    @Override
+                    public String apply(BulkCampaign c) {
+                        if (c.getCampaign().getCampaignType() == null) {
+                            return null;
+                        }
+
+                        Setting setting = c.getCampaignSetting(AppSetting.class, false);
+
+                        if (setting == null) {
+                            return null;
+                        }
+                        
+                        if (((AppSetting)setting).getAppStore().size() != 1) {
+                            throw new IllegalArgumentException("Only 1 App Store can be set in App Campaign");
+                        }
+
+                        Collection<AppStore> appStore = ((AppSetting)setting).getAppStore();
+                        
+                        return (appStore.toArray(new AppStore[appStore.size()])[0]).value();
+                    }
+                },
+                new BiConsumer<String, BulkCampaign>() {
+                    @Override
+                    public void accept(String v, BulkCampaign c) {
+                        if (c.getCampaign().getCampaignType() == null) {
+                            return;
+                        }
+
+                        Setting setting = c.getCampaignSetting(AppSetting.class, true);
+
+                        if (setting == null) {
+                            return;
+                        }
+
+                        ((AppSetting)setting).setAppStore(StringExtensions.parseOptional(v, new Function<String, Collection<AppStore>>() {
+                            @Override
+                            public Collection<AppStore> apply(String value) {
+                                return Collections.singletonList(StringExtensions.fromValueOptional(v, AppStore.class));
+                            }
+                        }));
+                    }
+                }
+        ));
+        
+        m.add(new SimpleBulkMapping<BulkCampaign, Long>(StringTable.NewCustomerAcquisitionGoalId,
+                new Function<BulkCampaign, Long>() {
+                    @Override
+                    public Long apply(BulkCampaign t) {
+                    	 Setting setting = t.getCampaignSetting(NewCustomerAcquisitionGoalSetting.class, false);
+
+                         if (setting == null) {
+                             return null;
+                         }
+                         NewCustomerAcquisitionGoalSetting newCustomerAcquisitionGoalSetting = (NewCustomerAcquisitionGoalSetting)setting;
+                         return newCustomerAcquisitionGoalSetting.getNewCustomerAcquisitionGoalId();
+                    }
+                },
+                new BiConsumer<String, BulkCampaign>() {
+                    @Override
+                    public void accept(String v, BulkCampaign c) {
+                    	Setting setting = c.getCampaignSetting(NewCustomerAcquisitionGoalSetting.class, false);
+
+                        if (setting == null) {
+                            return;
+                        }
+                        ((NewCustomerAcquisitionGoalSetting)setting).setNewCustomerAcquisitionGoalId(v == null || v.isEmpty() ? null : Long.parseLong(v));
+                    }
+                }
+        ));
+        
+        m.add(new SimpleBulkMapping<BulkCampaign, Boolean>(StringTable.NewCustomerAcquisitionBidOnlyMode,
+                new Function<BulkCampaign, Boolean>() {
+                    @Override
+                    public Boolean apply(BulkCampaign t) {
+                    	 Setting setting = t.getCampaignSetting(NewCustomerAcquisitionGoalSetting.class, false);
+
+                         if (setting == null) {
+                             return null;
+                         }
+                         NewCustomerAcquisitionGoalSetting newCustomerAcquisitionGoalSetting = (NewCustomerAcquisitionGoalSetting)setting;
+                         return newCustomerAcquisitionGoalSetting.getNewCustomerAcquisitionBidOnlyMode();
+                    }
+                },
+                new BiConsumer<String, BulkCampaign>() {
+                    @Override
+                    public void accept(String v, BulkCampaign c) {
+                    	Setting setting = c.getCampaignSetting(NewCustomerAcquisitionGoalSetting.class, false);
+
+                        if (setting == null) {
+                            return;
+                        }
+                        ((NewCustomerAcquisitionGoalSetting)setting).setNewCustomerAcquisitionBidOnlyMode(v == null ? null : Boolean.parseBoolean(v));
+                    }
+                }
+        ));
+        
+        m.add(new SimpleBulkMapping<BulkCampaign, BigDecimal>(StringTable.AdditionalConversionValue,
+                new Function<BulkCampaign, BigDecimal>() {
+                    @Override
+                    public BigDecimal apply(BulkCampaign t) {
+                    	 Setting setting = t.getCampaignSetting(NewCustomerAcquisitionGoalSetting.class, false);
+
+                         if (setting == null) {
+                             return null;
+                         }
+                         NewCustomerAcquisitionGoalSetting newCustomerAcquisitionGoalSetting = (NewCustomerAcquisitionGoalSetting)setting;
+                         return newCustomerAcquisitionGoalSetting.getAdditionalConversionValue();
+                    }
+                },
+                new BiConsumer<String, BulkCampaign>() {
+                    @Override
+                    public void accept(String v, BulkCampaign c) {
+                    	Setting setting = c.getCampaignSetting(NewCustomerAcquisitionGoalSetting.class, false);
+
+                        if (setting == null) {
+                            return;
+                        }
+                        ((NewCustomerAcquisitionGoalSetting)setting).setAdditionalConversionValue(StringExtensions.nullOrBigDecimal(v));
+                    }
+                }
+        ));
+        
+        m.add(new SimpleBulkMapping<BulkCampaign, Boolean>(StringTable.IsPolitical,
+                new Function<BulkCampaign, Boolean>() {
+                    @Override
+                    public Boolean apply(BulkCampaign t) {
+                        return t.getCampaign().getIsPolitical();
+                    }
+                },
+                new BiConsumer<String, BulkCampaign>() {
+                    @Override
+                    public void accept(String v, BulkCampaign c) {
+                        c.getCampaign().setIsPolitical(v == null ? null : Boolean.parseBoolean(v));
+                    }
+                }
+        ));
+
+        m.add(new SimpleBulkMapping<BulkCampaign, Boolean>(StringTable.SearchTermMatchingOptOut,
+                new Function<BulkCampaign, Boolean>() {
+                    @Override
+                    public Boolean apply(BulkCampaign t) {
+                        Setting setting = t.getCampaignSetting(AISearchSetting.class, false);
+                        if (setting == null) {
+                            return null;
+                        }
+                        return ((AISearchSetting)setting).getSearchTermMatchingOptOut();
+                    }
+                },
+                new BiConsumer<String, BulkCampaign>() {
+                    @Override
+                    public void accept(String v, BulkCampaign c) {
+                        Setting setting = c.getCampaignSetting(AISearchSetting.class, false);
+                        if (setting == null || v == null || v.isEmpty()) {
+                            return;
+                        }
+                        ((AISearchSetting)setting).setSearchTermMatchingOptOut(Boolean.parseBoolean(v));
+                    }
+                }
+        ));
+
+        m.add(new SimpleBulkMapping<BulkCampaign, String>(StringTable.BidStrategyScope,
+                new Function<BulkCampaign, String>() {
+                    @Override
+                    public String apply(BulkCampaign c) {
+                        return c.getScope() != null ? c.getScope().value() : null;
+                    }
+                },
+                new BiConsumer<String, BulkCampaign>() {
+                    @Override
+                    public void accept(String v, BulkCampaign c) {
+                        c.setScope(StringExtensions.parseOptional(v, new Function<String, EntityScope>() {
+                            @Override
+                            public EntityScope apply(String value) {
+                                return StringExtensions.fromValueOptional(value, EntityScope.class);
+                            }
+                        }));
                     }
                 }
         ));
@@ -1242,6 +1701,22 @@ public class BulkCampaign extends SingleRecordBulkEntity {
     
     public void setIsMultiChannelCampaign(Boolean isMultiChannelCampaign) {
     	IsMultiChannelCampaign = isMultiChannelCampaign;
+    }
+    
+    public Boolean getShouldServeOnMSAN() {
+    	return ShouldServeOnMSAN;
+    }
+    
+    public void setShouldServeOnMSAN(Boolean ShouldServeOnMSAN) {
+    	ShouldServeOnMSAN = ShouldServeOnMSAN;
+    }
+
+    public EntityScope getScope() {
+        return Scope;
+    }
+
+    public void setScope(EntityScope scope) {
+        Scope = scope;
     }
 
     @Override

@@ -83,6 +83,11 @@ public class ObjectFactory {
     private static final QName _DayMonthAndYear_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "DayMonthAndYear");
     private static final QName _ArrayOfBidLandscapePoint_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ArrayOfBidLandscapePoint");
     private static final QName _BidLandscapePoint_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "BidLandscapePoint");
+    private static final QName _ArrayOfCampaignBidLandscape_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ArrayOfCampaignBidLandscape");
+    private static final QName _CampaignBidLandscape_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "CampaignBidLandscape");
+    private static final QName _CampaignBidLandscapeType_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "CampaignBidLandscapeType");
+    private static final QName _ArrayOfCampaignBidLandscapePoint_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ArrayOfCampaignBidLandscapePoint");
+    private static final QName _CampaignBidLandscapePoint_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "CampaignBidLandscapePoint");
     private static final QName _ArrayOfKeywordBidLandscape_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ArrayOfKeywordBidLandscape");
     private static final QName _KeywordBidLandscape_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "KeywordBidLandscape");
     private static final QName _TimeInterval_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "TimeInterval");
@@ -206,6 +211,50 @@ public class ObjectFactory {
     private static final QName _RSARecommendationInfo_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "RSARecommendationInfo");
     private static final QName _ArrayOfTextAssetSuggestions_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ArrayOfTextAssetSuggestions");
     private static final QName _TextAssetSuggestions_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "TextAssetSuggestions");
+    private static final QName _ArrayOfApplyRecommendationEntity_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ArrayOfApplyRecommendationEntity");
+    private static final QName _ApplyRecommendationEntity_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ApplyRecommendationEntity");
+    private static final QName _ArrayOfDismissRecommendationEntity_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ArrayOfDismissRecommendationEntity");
+    private static final QName _DismissRecommendationEntity_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "DismissRecommendationEntity");
+    private static final QName _ArrayOfRecommendationBase_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ArrayOfRecommendationBase");
+    private static final QName _RecommendationBase_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "RecommendationBase");
+    private static final QName _RecommendationType_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "RecommendationType");
+    private static final QName _CampaignBudgetRecommendation_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "CampaignBudgetRecommendation");
+    private static final QName _KeywordRecommendation_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "KeywordRecommendation");
+    private static final QName _ResponsiveSearchAdRecommendation_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ResponsiveSearchAdRecommendation");
+    private static final QName _RemoveConflictingNegativeKeywordRecommendation_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "RemoveConflictingNegativeKeywordRecommendation");
+    private static final QName _UseBroadMatchKeywordRecommendation_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "UseBroadMatchKeywordRecommendation");
+    private static final QName _ResponsiveSearchAdAssetRecommendation_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ResponsiveSearchAdAssetRecommendation");
+    private static final QName _SelectionOfAgeEnum_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "SelectionOfAgeEnum");
+    private static final QName _ArrayOfAgeEnum_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ArrayOfAgeEnum");
+    private static final QName _AgeEnum_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "AgeEnum");
+    private static final QName _SelectionOfGenderEnum_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "SelectionOfGenderEnum");
+    private static final QName _ArrayOfGenderEnum_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ArrayOfGenderEnum");
+    private static final QName _GenderEnum_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "GenderEnum");
+    private static final QName _SelectionOflong_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "SelectionOflong");
+    private static final QName _SelectionOfDeviceEnum_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "SelectionOfDeviceEnum");
+    private static final QName _ArrayOfDeviceEnum_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ArrayOfDeviceEnum");
+    private static final QName _DeviceEnum_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "DeviceEnum");
+    private static final QName _ArrayOfRadiusTarget_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ArrayOfRadiusTarget");
+    private static final QName _RadiusTarget_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "RadiusTarget");
+    private static final QName _RadiusUnit_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "RadiusUnit");
+    private static final QName _Feed_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "Feed");
+    private static final QName _Currency_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "Currency");
+    private static final QName _RangeResultOfDecimalRoundedResult_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "RangeResultOfDecimalRoundedResult");
+    private static final QName _DecimalRoundedResult_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "DecimalRoundedResult");
+    private static final QName _ScaleUnit_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ScaleUnit");
+    private static final QName _RangeResultOfdouble_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "RangeResultOfdouble");
+    private static final QName _ArrayOfDecimalRoundedRangeResultByType_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ArrayOfDecimalRoundedRangeResultByType");
+    private static final QName _DecimalRoundedRangeResultByType_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "DecimalRoundedRangeResultByType");
+    private static final QName _ArrayOfRangeResultByTypeOfdouble_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ArrayOfRangeResultByTypeOfdouble");
+    private static final QName _RangeResultByTypeOfdouble_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "RangeResultByTypeOfdouble");
+    private static final QName _ArrayOfDecimalRoundedByType_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ArrayOfDecimalRoundedByType");
+    private static final QName _DecimalRoundedByType_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "DecimalRoundedByType");
+    private static final QName _BreakdownCategory_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "BreakdownCategory");
+    private static final QName _Breakdowns_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "Breakdowns");
+    private static final QName _Breakdown_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "Breakdown");
+    private static final QName _LocationBreakdown_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "LocationBreakdown");
+    private static final QName _ArrayOfLocationInfo_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "ArrayOfLocationInfo");
+    private static final QName _LocationInfo_QNAME = new QName("https://bingads.microsoft.com/AdInsight/v13", "LocationInfo");
     private static final QName _AdApiFaultDetail_QNAME = new QName("https://adapi.microsoft.com", "AdApiFaultDetail");
     private static final QName _ApplicationFault_QNAME = new QName("https://adapi.microsoft.com", "ApplicationFault");
     private static final QName _ArrayOfAdApiError_QNAME = new QName("https://adapi.microsoft.com", "ArrayOfAdApiError");
@@ -233,6 +282,7 @@ public class ObjectFactory {
     private static final QName _Guid_QNAME = new QName("http://schemas.microsoft.com/2003/10/Serialization/", "guid");
     private static final QName _ArrayOflong_QNAME = new QName("http://schemas.microsoft.com/2003/10/Serialization/Arrays", "ArrayOflong");
     private static final QName _ArrayOfstring_QNAME = new QName("http://schemas.microsoft.com/2003/10/Serialization/Arrays", "ArrayOfstring");
+    private static final QName _ArrayOfint_QNAME = new QName("http://schemas.microsoft.com/2003/10/Serialization/Arrays", "ArrayOfint");
 
     /**
      * Create a new ObjectFactory that can be used to create new instances of schema derived classes for package: com.microsoft.bingads.v13.adinsight
@@ -939,6 +989,66 @@ public class ObjectFactory {
      */
     public BidLandscapePoint createBidLandscapePoint() {
         return new BidLandscapePoint();
+    }
+
+    /**
+     * Create an instance of {@link GetBidLandscapeByCampaignIdsRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetBidLandscapeByCampaignIdsRequest }
+     */
+    public GetBidLandscapeByCampaignIdsRequest createGetBidLandscapeByCampaignIdsRequest() {
+        return new GetBidLandscapeByCampaignIdsRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetBidLandscapeByCampaignIdsResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetBidLandscapeByCampaignIdsResponse }
+     */
+    public GetBidLandscapeByCampaignIdsResponse createGetBidLandscapeByCampaignIdsResponse() {
+        return new GetBidLandscapeByCampaignIdsResponse();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfCampaignBidLandscape }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfCampaignBidLandscape }
+     */
+    public ArrayOfCampaignBidLandscape createArrayOfCampaignBidLandscape() {
+        return new ArrayOfCampaignBidLandscape();
+    }
+
+    /**
+     * Create an instance of {@link CampaignBidLandscape }
+     * 
+     * @return
+     *     the new instance of {@link CampaignBidLandscape }
+     */
+    public CampaignBidLandscape createCampaignBidLandscape() {
+        return new CampaignBidLandscape();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfCampaignBidLandscapePoint }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfCampaignBidLandscapePoint }
+     */
+    public ArrayOfCampaignBidLandscapePoint createArrayOfCampaignBidLandscapePoint() {
+        return new ArrayOfCampaignBidLandscapePoint();
+    }
+
+    /**
+     * Create an instance of {@link CampaignBidLandscapePoint }
+     * 
+     * @return
+     *     the new instance of {@link CampaignBidLandscapePoint }
+     */
+    public CampaignBidLandscapePoint createCampaignBidLandscapePoint() {
+        return new CampaignBidLandscapePoint();
     }
 
     /**
@@ -2422,6 +2532,466 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link ApplyRecommendationsRequest }
+     * 
+     * @return
+     *     the new instance of {@link ApplyRecommendationsRequest }
+     */
+    public ApplyRecommendationsRequest createApplyRecommendationsRequest() {
+        return new ApplyRecommendationsRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfApplyRecommendationEntity }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfApplyRecommendationEntity }
+     */
+    public ArrayOfApplyRecommendationEntity createArrayOfApplyRecommendationEntity() {
+        return new ArrayOfApplyRecommendationEntity();
+    }
+
+    /**
+     * Create an instance of {@link ApplyRecommendationEntity }
+     * 
+     * @return
+     *     the new instance of {@link ApplyRecommendationEntity }
+     */
+    public ApplyRecommendationEntity createApplyRecommendationEntity() {
+        return new ApplyRecommendationEntity();
+    }
+
+    /**
+     * Create an instance of {@link ApplyRecommendationsResponse }
+     * 
+     * @return
+     *     the new instance of {@link ApplyRecommendationsResponse }
+     */
+    public ApplyRecommendationsResponse createApplyRecommendationsResponse() {
+        return new ApplyRecommendationsResponse();
+    }
+
+    /**
+     * Create an instance of {@link DismissRecommendationsRequest }
+     * 
+     * @return
+     *     the new instance of {@link DismissRecommendationsRequest }
+     */
+    public DismissRecommendationsRequest createDismissRecommendationsRequest() {
+        return new DismissRecommendationsRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfDismissRecommendationEntity }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfDismissRecommendationEntity }
+     */
+    public ArrayOfDismissRecommendationEntity createArrayOfDismissRecommendationEntity() {
+        return new ArrayOfDismissRecommendationEntity();
+    }
+
+    /**
+     * Create an instance of {@link DismissRecommendationEntity }
+     * 
+     * @return
+     *     the new instance of {@link DismissRecommendationEntity }
+     */
+    public DismissRecommendationEntity createDismissRecommendationEntity() {
+        return new DismissRecommendationEntity();
+    }
+
+    /**
+     * Create an instance of {@link DismissRecommendationsResponse }
+     * 
+     * @return
+     *     the new instance of {@link DismissRecommendationsResponse }
+     */
+    public DismissRecommendationsResponse createDismissRecommendationsResponse() {
+        return new DismissRecommendationsResponse();
+    }
+
+    /**
+     * Create an instance of {@link RetrieveRecommendationsRequest }
+     * 
+     * @return
+     *     the new instance of {@link RetrieveRecommendationsRequest }
+     */
+    public RetrieveRecommendationsRequest createRetrieveRecommendationsRequest() {
+        return new RetrieveRecommendationsRequest();
+    }
+
+    /**
+     * Create an instance of {@link RetrieveRecommendationsResponse }
+     * 
+     * @return
+     *     the new instance of {@link RetrieveRecommendationsResponse }
+     */
+    public RetrieveRecommendationsResponse createRetrieveRecommendationsResponse() {
+        return new RetrieveRecommendationsResponse();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfRecommendationBase }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfRecommendationBase }
+     */
+    public ArrayOfRecommendationBase createArrayOfRecommendationBase() {
+        return new ArrayOfRecommendationBase();
+    }
+
+    /**
+     * Create an instance of {@link RecommendationBase }
+     * 
+     * @return
+     *     the new instance of {@link RecommendationBase }
+     */
+    public RecommendationBase createRecommendationBase() {
+        return new RecommendationBase();
+    }
+
+    /**
+     * Create an instance of {@link CampaignBudgetRecommendation }
+     * 
+     * @return
+     *     the new instance of {@link CampaignBudgetRecommendation }
+     */
+    public CampaignBudgetRecommendation createCampaignBudgetRecommendation() {
+        return new CampaignBudgetRecommendation();
+    }
+
+    /**
+     * Create an instance of {@link KeywordRecommendation }
+     * 
+     * @return
+     *     the new instance of {@link KeywordRecommendation }
+     */
+    public KeywordRecommendation createKeywordRecommendation() {
+        return new KeywordRecommendation();
+    }
+
+    /**
+     * Create an instance of {@link ResponsiveSearchAdRecommendation }
+     * 
+     * @return
+     *     the new instance of {@link ResponsiveSearchAdRecommendation }
+     */
+    public ResponsiveSearchAdRecommendation createResponsiveSearchAdRecommendation() {
+        return new ResponsiveSearchAdRecommendation();
+    }
+
+    /**
+     * Create an instance of {@link RemoveConflictingNegativeKeywordRecommendation }
+     * 
+     * @return
+     *     the new instance of {@link RemoveConflictingNegativeKeywordRecommendation }
+     */
+    public RemoveConflictingNegativeKeywordRecommendation createRemoveConflictingNegativeKeywordRecommendation() {
+        return new RemoveConflictingNegativeKeywordRecommendation();
+    }
+
+    /**
+     * Create an instance of {@link UseBroadMatchKeywordRecommendation }
+     * 
+     * @return
+     *     the new instance of {@link UseBroadMatchKeywordRecommendation }
+     */
+    public UseBroadMatchKeywordRecommendation createUseBroadMatchKeywordRecommendation() {
+        return new UseBroadMatchKeywordRecommendation();
+    }
+
+    /**
+     * Create an instance of {@link ResponsiveSearchAdAssetRecommendation }
+     * 
+     * @return
+     *     the new instance of {@link ResponsiveSearchAdAssetRecommendation }
+     */
+    public ResponsiveSearchAdAssetRecommendation createResponsiveSearchAdAssetRecommendation() {
+        return new ResponsiveSearchAdAssetRecommendation();
+    }
+
+    /**
+     * Create an instance of {@link GetAudienceFullEstimationRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetAudienceFullEstimationRequest }
+     */
+    public GetAudienceFullEstimationRequest createGetAudienceFullEstimationRequest() {
+        return new GetAudienceFullEstimationRequest();
+    }
+
+    /**
+     * Create an instance of {@link SelectionOfAgeEnum }
+     * 
+     * @return
+     *     the new instance of {@link SelectionOfAgeEnum }
+     */
+    public SelectionOfAgeEnum createSelectionOfAgeEnum() {
+        return new SelectionOfAgeEnum();
+    }
+
+    /**
+     * Create an instance of {@link SelectionOfGenderEnum }
+     * 
+     * @return
+     *     the new instance of {@link SelectionOfGenderEnum }
+     */
+    public SelectionOfGenderEnum createSelectionOfGenderEnum() {
+        return new SelectionOfGenderEnum();
+    }
+
+    /**
+     * Create an instance of {@link SelectionOflong }
+     * 
+     * @return
+     *     the new instance of {@link SelectionOflong }
+     */
+    public SelectionOflong createSelectionOflong() {
+        return new SelectionOflong();
+    }
+
+    /**
+     * Create an instance of {@link SelectionOfDeviceEnum }
+     * 
+     * @return
+     *     the new instance of {@link SelectionOfDeviceEnum }
+     */
+    public SelectionOfDeviceEnum createSelectionOfDeviceEnum() {
+        return new SelectionOfDeviceEnum();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfRadiusTarget }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfRadiusTarget }
+     */
+    public ArrayOfRadiusTarget createArrayOfRadiusTarget() {
+        return new ArrayOfRadiusTarget();
+    }
+
+    /**
+     * Create an instance of {@link Feed }
+     * 
+     * @return
+     *     the new instance of {@link Feed }
+     */
+    public Feed createFeed() {
+        return new Feed();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAgeEnum }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAgeEnum }
+     */
+    public ArrayOfAgeEnum createArrayOfAgeEnum() {
+        return new ArrayOfAgeEnum();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfGenderEnum }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfGenderEnum }
+     */
+    public ArrayOfGenderEnum createArrayOfGenderEnum() {
+        return new ArrayOfGenderEnum();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfDeviceEnum }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfDeviceEnum }
+     */
+    public ArrayOfDeviceEnum createArrayOfDeviceEnum() {
+        return new ArrayOfDeviceEnum();
+    }
+
+    /**
+     * Create an instance of {@link RadiusTarget }
+     * 
+     * @return
+     *     the new instance of {@link RadiusTarget }
+     */
+    public RadiusTarget createRadiusTarget() {
+        return new RadiusTarget();
+    }
+
+    /**
+     * Create an instance of {@link GetAudienceFullEstimationResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetAudienceFullEstimationResponse }
+     */
+    public GetAudienceFullEstimationResponse createGetAudienceFullEstimationResponse() {
+        return new GetAudienceFullEstimationResponse();
+    }
+
+    /**
+     * Create an instance of {@link RangeResultOfDecimalRoundedResult }
+     * 
+     * @return
+     *     the new instance of {@link RangeResultOfDecimalRoundedResult }
+     */
+    public RangeResultOfDecimalRoundedResult createRangeResultOfDecimalRoundedResult() {
+        return new RangeResultOfDecimalRoundedResult();
+    }
+
+    /**
+     * Create an instance of {@link RangeResultOfdouble }
+     * 
+     * @return
+     *     the new instance of {@link RangeResultOfdouble }
+     */
+    public RangeResultOfdouble createRangeResultOfdouble() {
+        return new RangeResultOfdouble();
+    }
+
+    /**
+     * Create an instance of {@link DecimalRoundedResult }
+     * 
+     * @return
+     *     the new instance of {@link DecimalRoundedResult }
+     */
+    public DecimalRoundedResult createDecimalRoundedResult() {
+        return new DecimalRoundedResult();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfDecimalRoundedRangeResultByType }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfDecimalRoundedRangeResultByType }
+     */
+    public ArrayOfDecimalRoundedRangeResultByType createArrayOfDecimalRoundedRangeResultByType() {
+        return new ArrayOfDecimalRoundedRangeResultByType();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfRangeResultByTypeOfdouble }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfRangeResultByTypeOfdouble }
+     */
+    public ArrayOfRangeResultByTypeOfdouble createArrayOfRangeResultByTypeOfdouble() {
+        return new ArrayOfRangeResultByTypeOfdouble();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfDecimalRoundedByType }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfDecimalRoundedByType }
+     */
+    public ArrayOfDecimalRoundedByType createArrayOfDecimalRoundedByType() {
+        return new ArrayOfDecimalRoundedByType();
+    }
+
+    /**
+     * Create an instance of {@link DecimalRoundedRangeResultByType }
+     * 
+     * @return
+     *     the new instance of {@link DecimalRoundedRangeResultByType }
+     */
+    public DecimalRoundedRangeResultByType createDecimalRoundedRangeResultByType() {
+        return new DecimalRoundedRangeResultByType();
+    }
+
+    /**
+     * Create an instance of {@link RangeResultByTypeOfdouble }
+     * 
+     * @return
+     *     the new instance of {@link RangeResultByTypeOfdouble }
+     */
+    public RangeResultByTypeOfdouble createRangeResultByTypeOfdouble() {
+        return new RangeResultByTypeOfdouble();
+    }
+
+    /**
+     * Create an instance of {@link DecimalRoundedByType }
+     * 
+     * @return
+     *     the new instance of {@link DecimalRoundedByType }
+     */
+    public DecimalRoundedByType createDecimalRoundedByType() {
+        return new DecimalRoundedByType();
+    }
+
+    /**
+     * Create an instance of {@link GetAudienceBreakdownRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetAudienceBreakdownRequest }
+     */
+    public GetAudienceBreakdownRequest createGetAudienceBreakdownRequest() {
+        return new GetAudienceBreakdownRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetAudienceBreakdownResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetAudienceBreakdownResponse }
+     */
+    public GetAudienceBreakdownResponse createGetAudienceBreakdownResponse() {
+        return new GetAudienceBreakdownResponse();
+    }
+
+    /**
+     * Create an instance of {@link Breakdowns }
+     * 
+     * @return
+     *     the new instance of {@link Breakdowns }
+     */
+    public Breakdowns createBreakdowns() {
+        return new Breakdowns();
+    }
+
+    /**
+     * Create an instance of {@link Breakdown }
+     * 
+     * @return
+     *     the new instance of {@link Breakdown }
+     */
+    public Breakdown createBreakdown() {
+        return new Breakdown();
+    }
+
+    /**
+     * Create an instance of {@link LocationBreakdown }
+     * 
+     * @return
+     *     the new instance of {@link LocationBreakdown }
+     */
+    public LocationBreakdown createLocationBreakdown() {
+        return new LocationBreakdown();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfLocationInfo }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfLocationInfo }
+     */
+    public ArrayOfLocationInfo createArrayOfLocationInfo() {
+        return new ArrayOfLocationInfo();
+    }
+
+    /**
+     * Create an instance of {@link LocationInfo }
+     * 
+     * @return
+     *     the new instance of {@link LocationInfo }
+     */
+    public LocationInfo createLocationInfo() {
+        return new LocationInfo();
+    }
+
+    /**
      * Create an instance of {@link AdApiFaultDetail }
      * 
      * @return
@@ -2489,6 +3059,36 @@ public class ObjectFactory {
      */
     public Guid createGuid() {
         return new Guid();
+    }
+
+    /**
+     * Create an instance of {@link DateOnly }
+     * 
+     * @return
+     *     the new instance of {@link DateOnly }
+     */
+    public DateOnly createDateOnly() {
+        return new DateOnly();
+    }
+
+    /**
+     * Create an instance of {@link TimeOnly }
+     * 
+     * @return
+     *     the new instance of {@link TimeOnly }
+     */
+    public TimeOnly createTimeOnly() {
+        return new TimeOnly();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfint }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfint }
+     */
+    public ArrayOfint createArrayOfint() {
+        return new ArrayOfint();
     }
 
     /**
@@ -3206,6 +3806,71 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "BidLandscapePoint")
     public JAXBElement<BidLandscapePoint> createBidLandscapePoint(BidLandscapePoint value) {
         return new JAXBElement<>(_BidLandscapePoint_QNAME, BidLandscapePoint.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfCampaignBidLandscape }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfCampaignBidLandscape }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ArrayOfCampaignBidLandscape")
+    public JAXBElement<ArrayOfCampaignBidLandscape> createArrayOfCampaignBidLandscape(ArrayOfCampaignBidLandscape value) {
+        return new JAXBElement<>(_ArrayOfCampaignBidLandscape_QNAME, ArrayOfCampaignBidLandscape.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CampaignBidLandscape }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CampaignBidLandscape }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "CampaignBidLandscape")
+    public JAXBElement<CampaignBidLandscape> createCampaignBidLandscape(CampaignBidLandscape value) {
+        return new JAXBElement<>(_CampaignBidLandscape_QNAME, CampaignBidLandscape.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CampaignBidLandscapeType }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CampaignBidLandscapeType }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "CampaignBidLandscapeType")
+    public JAXBElement<CampaignBidLandscapeType> createCampaignBidLandscapeType(CampaignBidLandscapeType value) {
+        return new JAXBElement<>(_CampaignBidLandscapeType_QNAME, CampaignBidLandscapeType.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfCampaignBidLandscapePoint }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfCampaignBidLandscapePoint }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ArrayOfCampaignBidLandscapePoint")
+    public JAXBElement<ArrayOfCampaignBidLandscapePoint> createArrayOfCampaignBidLandscapePoint(ArrayOfCampaignBidLandscapePoint value) {
+        return new JAXBElement<>(_ArrayOfCampaignBidLandscapePoint_QNAME, ArrayOfCampaignBidLandscapePoint.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CampaignBidLandscapePoint }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CampaignBidLandscapePoint }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "CampaignBidLandscapePoint")
+    public JAXBElement<CampaignBidLandscapePoint> createCampaignBidLandscapePoint(CampaignBidLandscapePoint value) {
+        return new JAXBElement<>(_CampaignBidLandscapePoint_QNAME, CampaignBidLandscapePoint.class, null, value);
     }
 
     /**
@@ -4809,6 +5474,578 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfApplyRecommendationEntity }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfApplyRecommendationEntity }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ArrayOfApplyRecommendationEntity")
+    public JAXBElement<ArrayOfApplyRecommendationEntity> createArrayOfApplyRecommendationEntity(ArrayOfApplyRecommendationEntity value) {
+        return new JAXBElement<>(_ArrayOfApplyRecommendationEntity_QNAME, ArrayOfApplyRecommendationEntity.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ApplyRecommendationEntity }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ApplyRecommendationEntity }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ApplyRecommendationEntity")
+    public JAXBElement<ApplyRecommendationEntity> createApplyRecommendationEntity(ApplyRecommendationEntity value) {
+        return new JAXBElement<>(_ApplyRecommendationEntity_QNAME, ApplyRecommendationEntity.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfDismissRecommendationEntity }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfDismissRecommendationEntity }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ArrayOfDismissRecommendationEntity")
+    public JAXBElement<ArrayOfDismissRecommendationEntity> createArrayOfDismissRecommendationEntity(ArrayOfDismissRecommendationEntity value) {
+        return new JAXBElement<>(_ArrayOfDismissRecommendationEntity_QNAME, ArrayOfDismissRecommendationEntity.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link DismissRecommendationEntity }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link DismissRecommendationEntity }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "DismissRecommendationEntity")
+    public JAXBElement<DismissRecommendationEntity> createDismissRecommendationEntity(DismissRecommendationEntity value) {
+        return new JAXBElement<>(_DismissRecommendationEntity_QNAME, DismissRecommendationEntity.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfRecommendationBase }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfRecommendationBase }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ArrayOfRecommendationBase")
+    public JAXBElement<ArrayOfRecommendationBase> createArrayOfRecommendationBase(ArrayOfRecommendationBase value) {
+        return new JAXBElement<>(_ArrayOfRecommendationBase_QNAME, ArrayOfRecommendationBase.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link RecommendationBase }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link RecommendationBase }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "RecommendationBase")
+    public JAXBElement<RecommendationBase> createRecommendationBase(RecommendationBase value) {
+        return new JAXBElement<>(_RecommendationBase_QNAME, RecommendationBase.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link RecommendationType }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link RecommendationType }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "RecommendationType")
+    public JAXBElement<RecommendationType> createRecommendationType(RecommendationType value) {
+        return new JAXBElement<>(_RecommendationType_QNAME, RecommendationType.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CampaignBudgetRecommendation }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CampaignBudgetRecommendation }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "CampaignBudgetRecommendation")
+    public JAXBElement<CampaignBudgetRecommendation> createCampaignBudgetRecommendation(CampaignBudgetRecommendation value) {
+        return new JAXBElement<>(_CampaignBudgetRecommendation_QNAME, CampaignBudgetRecommendation.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link KeywordRecommendation }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link KeywordRecommendation }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "KeywordRecommendation")
+    public JAXBElement<KeywordRecommendation> createKeywordRecommendation(KeywordRecommendation value) {
+        return new JAXBElement<>(_KeywordRecommendation_QNAME, KeywordRecommendation.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ResponsiveSearchAdRecommendation }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ResponsiveSearchAdRecommendation }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ResponsiveSearchAdRecommendation")
+    public JAXBElement<ResponsiveSearchAdRecommendation> createResponsiveSearchAdRecommendation(ResponsiveSearchAdRecommendation value) {
+        return new JAXBElement<>(_ResponsiveSearchAdRecommendation_QNAME, ResponsiveSearchAdRecommendation.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link RemoveConflictingNegativeKeywordRecommendation }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link RemoveConflictingNegativeKeywordRecommendation }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "RemoveConflictingNegativeKeywordRecommendation")
+    public JAXBElement<RemoveConflictingNegativeKeywordRecommendation> createRemoveConflictingNegativeKeywordRecommendation(RemoveConflictingNegativeKeywordRecommendation value) {
+        return new JAXBElement<>(_RemoveConflictingNegativeKeywordRecommendation_QNAME, RemoveConflictingNegativeKeywordRecommendation.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link UseBroadMatchKeywordRecommendation }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link UseBroadMatchKeywordRecommendation }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "UseBroadMatchKeywordRecommendation")
+    public JAXBElement<UseBroadMatchKeywordRecommendation> createUseBroadMatchKeywordRecommendation(UseBroadMatchKeywordRecommendation value) {
+        return new JAXBElement<>(_UseBroadMatchKeywordRecommendation_QNAME, UseBroadMatchKeywordRecommendation.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ResponsiveSearchAdAssetRecommendation }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ResponsiveSearchAdAssetRecommendation }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ResponsiveSearchAdAssetRecommendation")
+    public JAXBElement<ResponsiveSearchAdAssetRecommendation> createResponsiveSearchAdAssetRecommendation(ResponsiveSearchAdAssetRecommendation value) {
+        return new JAXBElement<>(_ResponsiveSearchAdAssetRecommendation_QNAME, ResponsiveSearchAdAssetRecommendation.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link SelectionOfAgeEnum }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link SelectionOfAgeEnum }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "SelectionOfAgeEnum")
+    public JAXBElement<SelectionOfAgeEnum> createSelectionOfAgeEnum(SelectionOfAgeEnum value) {
+        return new JAXBElement<>(_SelectionOfAgeEnum_QNAME, SelectionOfAgeEnum.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAgeEnum }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAgeEnum }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ArrayOfAgeEnum")
+    public JAXBElement<ArrayOfAgeEnum> createArrayOfAgeEnum(ArrayOfAgeEnum value) {
+        return new JAXBElement<>(_ArrayOfAgeEnum_QNAME, ArrayOfAgeEnum.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AgeEnum }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AgeEnum }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "AgeEnum")
+    public JAXBElement<AgeEnum> createAgeEnum(AgeEnum value) {
+        return new JAXBElement<>(_AgeEnum_QNAME, AgeEnum.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link SelectionOfGenderEnum }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link SelectionOfGenderEnum }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "SelectionOfGenderEnum")
+    public JAXBElement<SelectionOfGenderEnum> createSelectionOfGenderEnum(SelectionOfGenderEnum value) {
+        return new JAXBElement<>(_SelectionOfGenderEnum_QNAME, SelectionOfGenderEnum.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfGenderEnum }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfGenderEnum }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ArrayOfGenderEnum")
+    public JAXBElement<ArrayOfGenderEnum> createArrayOfGenderEnum(ArrayOfGenderEnum value) {
+        return new JAXBElement<>(_ArrayOfGenderEnum_QNAME, ArrayOfGenderEnum.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link GenderEnum }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link GenderEnum }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "GenderEnum")
+    public JAXBElement<GenderEnum> createGenderEnum(GenderEnum value) {
+        return new JAXBElement<>(_GenderEnum_QNAME, GenderEnum.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link SelectionOflong }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link SelectionOflong }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "SelectionOflong")
+    public JAXBElement<SelectionOflong> createSelectionOflong(SelectionOflong value) {
+        return new JAXBElement<>(_SelectionOflong_QNAME, SelectionOflong.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link SelectionOfDeviceEnum }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link SelectionOfDeviceEnum }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "SelectionOfDeviceEnum")
+    public JAXBElement<SelectionOfDeviceEnum> createSelectionOfDeviceEnum(SelectionOfDeviceEnum value) {
+        return new JAXBElement<>(_SelectionOfDeviceEnum_QNAME, SelectionOfDeviceEnum.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfDeviceEnum }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfDeviceEnum }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ArrayOfDeviceEnum")
+    public JAXBElement<ArrayOfDeviceEnum> createArrayOfDeviceEnum(ArrayOfDeviceEnum value) {
+        return new JAXBElement<>(_ArrayOfDeviceEnum_QNAME, ArrayOfDeviceEnum.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link DeviceEnum }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link DeviceEnum }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "DeviceEnum")
+    public JAXBElement<DeviceEnum> createDeviceEnum(DeviceEnum value) {
+        return new JAXBElement<>(_DeviceEnum_QNAME, DeviceEnum.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfRadiusTarget }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfRadiusTarget }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ArrayOfRadiusTarget")
+    public JAXBElement<ArrayOfRadiusTarget> createArrayOfRadiusTarget(ArrayOfRadiusTarget value) {
+        return new JAXBElement<>(_ArrayOfRadiusTarget_QNAME, ArrayOfRadiusTarget.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link RadiusTarget }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link RadiusTarget }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "RadiusTarget")
+    public JAXBElement<RadiusTarget> createRadiusTarget(RadiusTarget value) {
+        return new JAXBElement<>(_RadiusTarget_QNAME, RadiusTarget.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link RadiusUnit }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link RadiusUnit }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "RadiusUnit")
+    public JAXBElement<RadiusUnit> createRadiusUnit(RadiusUnit value) {
+        return new JAXBElement<>(_RadiusUnit_QNAME, RadiusUnit.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Feed }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Feed }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "Feed")
+    public JAXBElement<Feed> createFeed(Feed value) {
+        return new JAXBElement<>(_Feed_QNAME, Feed.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Currency }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Currency }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "Currency")
+    public JAXBElement<Currency> createCurrency(Currency value) {
+        return new JAXBElement<>(_Currency_QNAME, Currency.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link RangeResultOfDecimalRoundedResult }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link RangeResultOfDecimalRoundedResult }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "RangeResultOfDecimalRoundedResult")
+    public JAXBElement<RangeResultOfDecimalRoundedResult> createRangeResultOfDecimalRoundedResult(RangeResultOfDecimalRoundedResult value) {
+        return new JAXBElement<>(_RangeResultOfDecimalRoundedResult_QNAME, RangeResultOfDecimalRoundedResult.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link DecimalRoundedResult }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link DecimalRoundedResult }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "DecimalRoundedResult")
+    public JAXBElement<DecimalRoundedResult> createDecimalRoundedResult(DecimalRoundedResult value) {
+        return new JAXBElement<>(_DecimalRoundedResult_QNAME, DecimalRoundedResult.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ScaleUnit }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ScaleUnit }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ScaleUnit")
+    public JAXBElement<ScaleUnit> createScaleUnit(ScaleUnit value) {
+        return new JAXBElement<>(_ScaleUnit_QNAME, ScaleUnit.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link RangeResultOfdouble }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link RangeResultOfdouble }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "RangeResultOfdouble")
+    public JAXBElement<RangeResultOfdouble> createRangeResultOfdouble(RangeResultOfdouble value) {
+        return new JAXBElement<>(_RangeResultOfdouble_QNAME, RangeResultOfdouble.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfDecimalRoundedRangeResultByType }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfDecimalRoundedRangeResultByType }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ArrayOfDecimalRoundedRangeResultByType")
+    public JAXBElement<ArrayOfDecimalRoundedRangeResultByType> createArrayOfDecimalRoundedRangeResultByType(ArrayOfDecimalRoundedRangeResultByType value) {
+        return new JAXBElement<>(_ArrayOfDecimalRoundedRangeResultByType_QNAME, ArrayOfDecimalRoundedRangeResultByType.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link DecimalRoundedRangeResultByType }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link DecimalRoundedRangeResultByType }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "DecimalRoundedRangeResultByType")
+    public JAXBElement<DecimalRoundedRangeResultByType> createDecimalRoundedRangeResultByType(DecimalRoundedRangeResultByType value) {
+        return new JAXBElement<>(_DecimalRoundedRangeResultByType_QNAME, DecimalRoundedRangeResultByType.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfRangeResultByTypeOfdouble }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfRangeResultByTypeOfdouble }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ArrayOfRangeResultByTypeOfdouble")
+    public JAXBElement<ArrayOfRangeResultByTypeOfdouble> createArrayOfRangeResultByTypeOfdouble(ArrayOfRangeResultByTypeOfdouble value) {
+        return new JAXBElement<>(_ArrayOfRangeResultByTypeOfdouble_QNAME, ArrayOfRangeResultByTypeOfdouble.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link RangeResultByTypeOfdouble }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link RangeResultByTypeOfdouble }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "RangeResultByTypeOfdouble")
+    public JAXBElement<RangeResultByTypeOfdouble> createRangeResultByTypeOfdouble(RangeResultByTypeOfdouble value) {
+        return new JAXBElement<>(_RangeResultByTypeOfdouble_QNAME, RangeResultByTypeOfdouble.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfDecimalRoundedByType }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfDecimalRoundedByType }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ArrayOfDecimalRoundedByType")
+    public JAXBElement<ArrayOfDecimalRoundedByType> createArrayOfDecimalRoundedByType(ArrayOfDecimalRoundedByType value) {
+        return new JAXBElement<>(_ArrayOfDecimalRoundedByType_QNAME, ArrayOfDecimalRoundedByType.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link DecimalRoundedByType }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link DecimalRoundedByType }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "DecimalRoundedByType")
+    public JAXBElement<DecimalRoundedByType> createDecimalRoundedByType(DecimalRoundedByType value) {
+        return new JAXBElement<>(_DecimalRoundedByType_QNAME, DecimalRoundedByType.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link BreakdownCategory }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link BreakdownCategory }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "BreakdownCategory")
+    public JAXBElement<BreakdownCategory> createBreakdownCategory(BreakdownCategory value) {
+        return new JAXBElement<>(_BreakdownCategory_QNAME, BreakdownCategory.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Breakdowns }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Breakdowns }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "Breakdowns")
+    public JAXBElement<Breakdowns> createBreakdowns(Breakdowns value) {
+        return new JAXBElement<>(_Breakdowns_QNAME, Breakdowns.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Breakdown }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Breakdown }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "Breakdown")
+    public JAXBElement<Breakdown> createBreakdown(Breakdown value) {
+        return new JAXBElement<>(_Breakdown_QNAME, Breakdown.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link LocationBreakdown }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link LocationBreakdown }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "LocationBreakdown")
+    public JAXBElement<LocationBreakdown> createLocationBreakdown(LocationBreakdown value) {
+        return new JAXBElement<>(_LocationBreakdown_QNAME, LocationBreakdown.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfLocationInfo }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfLocationInfo }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "ArrayOfLocationInfo")
+    public JAXBElement<ArrayOfLocationInfo> createArrayOfLocationInfo(ArrayOfLocationInfo value) {
+        return new JAXBElement<>(_ArrayOfLocationInfo_QNAME, ArrayOfLocationInfo.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link LocationInfo }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link LocationInfo }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/AdInsight/v13", name = "LocationInfo")
+    public JAXBElement<LocationInfo> createLocationInfo(LocationInfo value) {
+        return new JAXBElement<>(_LocationInfo_QNAME, LocationInfo.class, null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link AdApiFaultDetail }{@code >}
      * 
      * @param value
@@ -5158,6 +6395,19 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "http://schemas.microsoft.com/2003/10/Serialization/Arrays", name = "ArrayOfstring")
     public JAXBElement<ArrayOfstring> createArrayOfstring(ArrayOfstring value) {
         return new JAXBElement<>(_ArrayOfstring_QNAME, ArrayOfstring.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfint }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfint }{@code >}
+     */
+    @XmlElementDecl(namespace = "http://schemas.microsoft.com/2003/10/Serialization/Arrays", name = "ArrayOfint")
+    public JAXBElement<ArrayOfint> createArrayOfint(ArrayOfint value) {
+        return new JAXBElement<>(_ArrayOfint_QNAME, ArrayOfint.class, null, value);
     }
 
 }

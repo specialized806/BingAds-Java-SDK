@@ -86,7 +86,7 @@ public class BulkAssetGroup extends SingleRecordBulkEntity {
                         c.getAssetGroup().setStatus(StringExtensions.parseOptional(v, new Function<String, AssetGroupStatus>() {
                             @Override
                             public AssetGroupStatus apply(String value) {
-                                return AssetGroupStatus.fromValue(value);
+                                return StringExtensions.fromValueOptional(value, AssetGroupStatus.class);
                             }
                         }));
                     }
@@ -209,7 +209,7 @@ public class BulkAssetGroup extends SingleRecordBulkEntity {
                         c.getAssetGroup().setCallToAction(StringExtensions.parseOptional(v, new Function<String, CallToAction>() {
                             @Override
                             public CallToAction apply(String value) {
-                                return CallToAction.fromValue(value);
+                                return StringExtensions.fromValueOptional(value, CallToAction.class);
                             }
                         }));
                     }
@@ -244,7 +244,7 @@ public class BulkAssetGroup extends SingleRecordBulkEntity {
                         c.getAssetGroup().setEditorialStatus(StringExtensions.<AssetGroupEditorialStatus>parseOptional(v, new Function<String, AssetGroupEditorialStatus>() {
                             @Override
                             public AssetGroupEditorialStatus apply(String value) {
-                                return AssetGroupEditorialStatus.fromValue(value);
+                                return StringExtensions.fromValueOptional(value, AssetGroupEditorialStatus.class);
                             }
                         }));
                     }
@@ -366,6 +366,57 @@ public class BulkAssetGroup extends SingleRecordBulkEntity {
                     @Override
                     public void accept(String v, BulkAssetGroup c) {
                         c.getAssetGroup().setPath2(StringExtensions.getValueOrEmptyString(v));
+                    }
+                }
+        ));
+
+        m.add(new SimpleBulkMapping<BulkAssetGroup, String>(StringTable.TrackingTemplate,
+                new Function<BulkAssetGroup, String>() {
+                    @Override
+                    public String apply(BulkAssetGroup c) {
+                        return StringExtensions.toOptionalBulkString(c.getAssetGroup().getTrackingUrlTemplate(), c.getAssetGroup().getId());
+                    }
+                },
+                new BiConsumer<String, BulkAssetGroup>() {
+                    @Override
+                    public void accept(String v, BulkAssetGroup c) {
+                        c.getAssetGroup().setTrackingUrlTemplate(StringExtensions.getValueOrEmptyString(v));
+                    }
+                },
+                true
+        ));
+
+        m.add(new SimpleBulkMapping<BulkAssetGroup, String>(StringTable.FinalUrlSuffix,
+                new Function<BulkAssetGroup, String>() {
+                    @Override
+                    public String apply(BulkAssetGroup c) {
+                        return StringExtensions.toOptionalBulkString(c.getAssetGroup().getFinalUrlSuffix(), c.getAssetGroup().getId());
+                    }
+                },
+                new BiConsumer<String, BulkAssetGroup>() {
+                    @Override
+                    public void accept(String v, BulkAssetGroup c) {
+                        c.getAssetGroup().setFinalUrlSuffix(StringExtensions.getValueOrEmptyString(v));
+                    }
+                },
+                true
+        ));
+
+        m.add(new SimpleBulkMapping<BulkAssetGroup, String>(StringTable.CustomParameter,
+                new Function<BulkAssetGroup, String>() {
+                    @Override
+                    public String apply(BulkAssetGroup c) {
+                        return StringExtensions.toCustomParaBulkString(c.getAssetGroup().getUrlCustomParameters(), c.getAssetGroup().getId());
+                    }
+                },
+                new BiConsumer<String, BulkAssetGroup>() {
+                    @Override
+                    public void accept(String v, BulkAssetGroup c) {
+                        try {
+                            c.getAssetGroup().setUrlCustomParameters(StringExtensions.parseCustomParameters(v));
+                        } catch (Exception e) {
+                            e.printStackTrace();
+                        }
                     }
                 }
         ));

@@ -5,16 +5,16 @@ import java.util.Collection;
 import jakarta.xml.bind.annotation.adapters.XmlAdapter;
 
 public class Adapter10
-    extends XmlAdapter<String, Collection<AdGroupCriterionType>>
+    extends XmlAdapter<String, Collection<AdExtensionsTypeFilter>>
 {
 
 
-    public Collection<AdGroupCriterionType> unmarshal(String value) {
-        return (com.microsoft.bingads.v13.campaignmanagement.AdGroupCriterionTypeConverter.convertToList(value));
+    public Collection<AdExtensionsTypeFilter> unmarshal(String value) {
+        return (com.microsoft.bingads.v13.campaignmanagement.AdExtensionsTypeFilterConverter.convertToList(value));
     }
 
-    public String marshal(Collection<AdGroupCriterionType> value) {
-        return (com.microsoft.bingads.v13.campaignmanagement.AdGroupCriterionTypeConverter.convertToString(value));
+    public String marshal(Collection<AdExtensionsTypeFilter> value) {
+        return (com.microsoft.bingads.v13.campaignmanagement.AdExtensionsTypeFilterConverter.convertToString(value));
     }
 
 }

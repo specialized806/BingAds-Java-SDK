@@ -31,6 +31,8 @@ public class StringTable {
     public static final String Id = "Id";
 
     public static final String BusinessId = "Business Id";
+    
+    public static final String CampaignId = "Campaign Id";
 
     public static final String ParentId = "Parent Id";
 
@@ -143,6 +145,7 @@ public class StringTable {
     public static final String CpmBid = "Cpm Bid";
     public static final String FrequencyCapSettings = "Frequency Cap Settings";
     public static final String FinalUrlExpansionOptOut = "Url Expansion Opt Out";
+    public static final String IsPolitical = "Is Political";
 
     // entity types
     public static final String SemanticVersion = "Format Version";
@@ -330,6 +333,11 @@ public class StringTable {
     public static final String CampaignType = "Campaign Type";
     public static final String CampaignPriority = "Priority";
     public static final String LocalInventoryAdsEnabled = "LocalInventoryAdsEnabled";
+    public static final String FeedLabel = "FeedLabel";
+    public static final String ShoppableAdsEnabled = "ShoppableAdsEnabled";
+    
+    // App Campaign
+    public static final String AppStore = "App Store";
     
     // SPA
     public static final String CampaignNegativeStoreCriterion = "Campaign Negative Store Criterion";
@@ -496,6 +504,8 @@ public class StringTable {
     public static final String BidStrategyTargetImpressionShare = "Bid Strategy TargetImpressionShare";
     public static final String BidStrategyPercentMaxCpc = "Bid Strategy PercentMaxCpc";
     public static final String BidStrategyCommissionRate = "Bid Strategy CommissionRate";
+    public static final String BidStrategyTargetCostPerSale = "Bid Strategy TargetCostPerSale";
+    public static final String BidStrategyScope = "Bid Strategy Scope";
 
     // Audience
     public static final String RemarketingList = "Remarketing List";
@@ -509,6 +519,7 @@ public class StringTable {
     public static final String CampaignCustomAudienceAssociation = "Campaign Custom Audience Association";
     public static final String CampaignNegativeCustomAudienceAssociation = "Campaign Negative Custom Audience Association";
     public static final String InMarketAudience = "In Market Audience";
+    public static final String AdGroupAIPromptAssociation = "Ad Group AI Prompt Association";
     public static final String AdGroupInMarketAudienceAssociation = "Ad Group In Market Audience Association";
     public static final String AdGroupNegativeInMarketAudienceAssociation = "Ad Group Negative In Market Audience Association";
     public static final String CampaignInMarketAudienceAssociation = "Campaign In Market Audience Association";
@@ -520,6 +531,7 @@ public class StringTable {
     public static final String CampaignNegativeSimilarRemarketingListAssociation = "Campaign Negative Similar Remarketing List Association";
     public static final String Audience = "Audience";
     public static final String ProductAudience = "Product Audience";
+    public static final String AIPromptAudience = "AI Prompt Audience";
     public static final String AdGroupProductAudienceAssociation = "Ad Group Product Audience Association";
     public static final String AdGroupNegativeProductAudienceAssociation = "Ad Group Negative Product Audience Association";
     public static final String CampaignProductAudienceAssociation = "Campaign Product Audience Association";
@@ -544,10 +556,22 @@ public class StringTable {
     public static final String CombinationRule = "Combination Rule";        
     public static final String CustomerList = "Customer List";
     public static final String CustomerListItem = "Customer List Item";
+    public static final String CompanyList = "Company List";
+    public static final String CompanyItem = "Company Item";
+    public static final String CompanyName = "Company Name";
+    public static final String AudienceSize = "Audience Size";
     public static final String AdGroupCustomerListAssociation = "Ad Group Customer List Association";
     public static final String AdGroupNegativeCustomerListAssociation = "Ad Group Negative Customer List Association";
     public static final String CampaignCustomerListAssociation = "Campaign Customer List Association";
     public static final String CampaignNegativeCustomerListAssociation = "Campaign Negative Customer List Association";
+    public static final String ImpressionBasedRemarketingList = "Impression Based Remarketing List";
+    public static final String AdGroupImpressionBasedRemarketingListAssociation = "Ad Group Impression Based Remarketing List Association";
+    public static final String AdGroupNegativeImpressionBasedRemarketingListAssociation = "Ad Group Negative Impression Based Remarketing List Association";
+    public static final String CampaignImpressionBasedRemarketingListAssociation = "Campaign Impression Based Remarketing List Association";
+    public static final String CampaignNegativeImpressionBasedRemarketingListAssociation = "Campaign Negative Impression Based Remarketing List Association";
+    public static final String EntityType = "Entity Type";
+    public static final String ImpressionCampaignId = "Impression Campaign Id";
+    public static final String ImpressionAdGroupId = "Impression Ad Group Id";
 
     
     // Structured Snippet Ad Extension
@@ -599,12 +623,15 @@ public class StringTable {
     public static final String Image = "Image";
     public static final String Height = "Height";
     public static final String Width = "Width";
+    public static final String AdvertiserAILabel = "Advertiser AI Label";
+    public static final String SystemAIDetectionSignal = "System AI Detection Signal";
     
     // Video
     public static final String Video = "Video";
     public static final String SourceUrl = "Source Url";
     public static final String AspectRatio = "Aspect Ratio";
     public static final String DurationInMillionSeconds = "Duration In Milliseconds";
+    public static final String AIDetectedContentWatermarkPolicy = "AI Detected Content Watermark Policy";
     
     // Dynamic Search Ad   
     public static final String DynamicSearchAd = "Dynamic Search Ad";
@@ -626,6 +653,18 @@ public class StringTable {
     public static final String DynamicAdTargetConditionOperator1 = "Dynamic Ad Target Condition Operator 1";
     public static final String DynamicAdTargetConditionOperator2 = "Dynamic Ad Target Condition Operator 2";
     public static final String DynamicAdTargetConditionOperator3 = "Dynamic Ad Target Condition Operator 3";
+
+    // AIMax URL Inclusions (Ad Group Url Target)
+    public static final String AdGroupUrlTarget = "Ad Group Url Target";
+    public static final String AdGroupUrlTargetCondition1 = "Ad Group Url Target Condition 1";
+    public static final String AdGroupUrlTargetCondition2 = "Ad Group Url Target Condition 2";
+    public static final String AdGroupUrlTargetCondition3 = "Ad Group Url Target Condition 3";
+    public static final String AdGroupUrlTargetValue1 = "Ad Group Url Target Value 1";
+    public static final String AdGroupUrlTargetValue2 = "Ad Group Url Target Value 2";
+    public static final String AdGroupUrlTargetValue3 = "Ad Group Url Target Value 3";
+    public static final String AdGroupUrlTargetOperator1 = "Ad Group Url Target Operator 1";
+    public static final String AdGroupUrlTargetOperator2 = "Ad Group Url Target Operator 2";
+    public static final String AdGroupUrlTargetOperator3 = "Ad Group Url Target Operator 3";
     
     // AdGroup Criterion
     public static final String AdGroupAgeCriterion = "Ad Group Age Criterion";
@@ -645,6 +684,7 @@ public class StringTable {
     public static final String AdGroupNegativeIndustryCriterion = "Ad Group Negative Industry Criterion";
     public static final String AdGroupNegativeJobFunctionCriterion = "Ad Group Negative Job Function Criterion";
     public static final String AdGroupGenreCriterion = "Ad Group Genre Criterion";
+    public static final String AdGroupTopicCriterion = "Ad Group Topic Criterion";
 
     // Campaign Criterion
     public static final String CampaignAgeCriterion = "Campaign Age Criterion";
@@ -657,6 +697,9 @@ public class StringTable {
     public static final String CampaignRadiusCriterion = "Campaign Radius Criterion";
     public static final String CampaignLocationCriterion = "Campaign Location Criterion";
     public static final String CampaignLocationIntentCriterion = "Campaign Location Intent Criterion";
+    public static final String CampaignNegativeAgeCriterion = "Campaign Negative Age Criterion";
+    public static final String CampaignNegativeDeviceCriterion = "Campaign Negative Device Criterion";
+    public static final String CampaignNegativeGenderCriterion = "Campaign Negative Gender Criterion";
     public static final String CampaignNegativeLocationCriterion = "Campaign Negative Location Criterion";
     public static final String CampaignDealCriterion = "Campaign Deal Criterion";
 
@@ -687,8 +730,9 @@ public class StringTable {
     public static final String AdjustmentType = "Adjustment Type";
     public static final String ExternalAttributionModel = "External Attribution Model";
     public static final String ExternalAttributionCredit = "External Attribution Credit";
+    public static final String HashedEmailAddress = "Hashed Email Address";
+    public static final String HashedPhoneNumber = "Hashed Phone Number";
 
-    
     // Account
     public static final String MSCLKIDAutoTaggingEnabled = "MSCLKID Auto Tagging Enabled";
     public static final String IncludeViewThroughConversions = "Include View Through Conversions";
@@ -748,10 +792,115 @@ public class StringTable {
     public static final String AgeRanges = "Age Ranges";
     public static final String GenderTypes = "Gender Types";
     public static final String ParentListingGroupId = "Parent Listing Group Id";
+    public static final String AutoGeneratedTextOptOut = "Auto Generated Text Assets Opt Out";
+    public static final String AutoGeneratedImageOptOut = "Auto Generated Image Assets Opt Out";
+    public static final String CostPerSaleOptOut = "Cost Per Sale Opt Out";
+    public static final String AssetGroupSearchTheme = "Asset Group Search Theme";
+    public static final String SearchTheme = "Search Theme";
     
     // MultiChannel Campaign
     public static final String DestinationChannel = "Destination Channel";
     public static final String IsMultiChannelCampaign = "Is Multi Channel Campaign";
+    
+    // Seasonality Adjustment
+    public static final String SeasonalityAdjustment = "Seasonality Adjustment";
+    public static final String DataExclusion = "Data Exclusion";
+    public static final String DeviceType = "Device Type";
+    public static final String CampaignAssociations = "Campaign Associations";
+    
+    // DNV Serving on MSAN
+    public static final String ShouldServeOnMSAN = "Should Serve On MSAN";
+    
+    // Conversion Goal
+    public static final String AttributionModelType = "Attribution Model Type";
+    public static final String ConversionWindowInMinutes = "Conversion Window In Minutes";
+    public static final String CountType = "Count Type";
+    public static final String ExcludeFromBidding = "Exclude From Bidding";
+    public static final String GoalCategory = "Goal Category";
+    public static final String IsEnhancedConversionsEnabled = "Is Enhanced Conversions Enabled";
+    public static final String RevenueType = "Revenue Type";
+    public static final String RevenueValue = "Revenue Value";
+    public static final String TrackingStatus = "Tracking Status";
+    public static final String ViewThroughConversionWindowInMinutes = "View Through Conversion Window In Minutes";
+    public static final String MinimumDurationInSecond = "Minimum Duration In Second";
+    public static final String ActionExpression = "Action Expression";
+    public static final String ActionOperator = "Action Operator";
+    public static final String CategoryExpression = "Category Expression";
+    public static final String CategoryOperator = "Category Operator";
+    public static final String LabelExpression = "Label Expression";
+    public static final String LabelOperator = "Label Operator";
+    public static final String EventValue = "Event Value";
+    public static final String EventValueOperator = "Event Value Operator";
+    public static final String IsExternallyAttributed = "Is Externally Attributed";
+    public static final String MinimumPagesViewed = "Minimum Pages Viewed";
+    public static final String UrlExpression = "URL Expression";
+    public static final String UrlOperator = "URL Operator";
+    public static final String ConversionGoal = "Conversion Goal";
+    public static final String EventGoal = "Event Goal";
+    public static final String AppInstallGoal = "AppInstall Goal";
+    public static final String AppDownloadGoal = "AppDownload Goal";
+    public static final String MultiStageGoal = "MultiStage Goal";
+    public static final String DurationGoal = "Duration Goal";
+    public static final String OfflineConversionGoal = "OfflineConversion Goal";
+    public static final String UrlGoal = "URL Goal";
+    public static final String InStoreTransactionGoal = "InStoreTransaction Goal";
+    public static final String PagesViewedPerVisitGoal = "PagesViewedPerVisit Goal";
+    public static final String SmartGoal = "Smart Goal";
+    public static final String InStoreVisitGoal = "InStoreVisit Goal";
+    public static final String ProductGoal = "Product Goal";
+    
+    // Brand List
+    public static final String BrandList = "Brand List";
+    public static final String BrandItem = "Brand Item";
+    public static final String CampaignBrandList = "Campaign Brand List Association";
+    public static final String BrandId = "Brand Id";
+    public static final String BrandUrl = "Brand Url";
+    public static final String BrandName = "Brand Name";
+    public static final String StatusDateTime = "Editorial Status Date";
+    
+    // Asset Group Url Target
+    public static final String AssetGroupUrlTarget = "Asset Group Url Target";
+    public static final String AssetGroupTargetCondition1 = "Asset Group Target Condition 1";
+    public static final String AssetGroupTargetCondition2 = "Asset Group Target Condition 2";
+    public static final String AssetGroupTargetCondition3 = "Asset Group Target Condition 3";
+    public static final String AssetGroupTargetConditionOperator1 = "Asset Group Target Condition Operator 1";
+    public static final String AssetGroupTargetConditionOperator2 = "Asset Group Target Condition Operator 2";
+    public static final String AssetGroupTargetConditionOperator3 = "Asset Group Target Condition Operator 3";
+    public static final String AssetGroupTargetValue1 = "Asset Group Target Value 1";
+    public static final String AssetGroupTargetValue2 = "Asset Group Target Value 2";
+    public static final String AssetGroupTargetValue3 = "Asset Group Target Value 3";
+    
+    // New Customer Acquisition Goal
+    public static final String NewCustomerAcquisitionGoal = "New Customer Acquisition Goal";
+    public static final String AdditionalConversionValue = "Additional Conversion Value";
+    public static final String NewCustomerAcquisitionGoalId = "New Customer Acquisition Goal Id";
+    public static final String NewCustomerAcquisitionBidOnlyMode = "New Customer Acquisition Bid Only Mode";
+    
+    public static final String AccountPlacementExclusionList = "Account Placement Exclusion List";
+    public static final String AccountPlacementExclusionListItem = "Account Placement Exclusion List Item";
+    public static final String AccountPlacementListItemUrl = "Site List Item Url";
+    public static final String CampaignAccountPlacementListAssociation = "Campaign Account Placement Exclusion List Association";
+    public static final String AccountPlacementExclusionListId = "Account Placement Exclusion List Id";
+    public static final String AccountPlacementExclusionListItemId = "Account Placement Exclusion List Item Id";
+    public static final String AccountPlacementInclusionList = "Account Placement Inclusion List";
+    public static final String AccountPlacementInclusionListItem = "Account Placement Inclusion List Item";
+    public static final String CampaignAccountPlacementInclusionListAssociation = "Campaign Account Placement Inclusion List Association";
+    public static final String AccountPlacementInclusionListId = "Account Placement Inclusion List Id";
+    public static final String AccountPlacementInclusionListItemId = "Account Placement Inclusion List Item Id";
+
+    // AIMax
+    public static final String AIMaxEnabled = "AI Search Enabled";
+    public static final String SearchTermMatchingOptOut = "Search Term Matching Opt Out";
+
+    public static final String BaseDomain = "Base Domain";
+
+    public static final String AccountContentNegativeKeywordList = "Account Content Negative Keyword List";
+    public static final String AccountContentNegativeKeywordListAssociation = "Account Content Negative Keyword List Association";
+    public static final String AccountContentSharedNegativeKeyword = "Account Content Shared Negative Keyword";
+
+    public static final String Topic = "Topic";
+    public static final String ContentPlacement = "Content Placement";
+    public static final String TopicParentId = "Topic Parent Id";
     
     static {
         Map<String, String> m = new HashMap<String, String>();

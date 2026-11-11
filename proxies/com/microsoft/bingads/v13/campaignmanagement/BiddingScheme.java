@@ -39,6 +39,7 @@ import jakarta.xml.bind.annotation.XmlType;
     EnhancedCpcBiddingScheme.class,
     ManualCpvBiddingScheme.class,
     ManualCpmBiddingScheme.class,
+    TargetCpmBiddingScheme.class,
     InheritFromParentBiddingScheme.class,
     TargetRoasBiddingScheme.class,
     MaxRoasBiddingScheme.class,
@@ -53,6 +54,10 @@ public class BiddingScheme {
 
     @XmlElement(name = "Type", nillable = true)
     protected String type;
+
+    public BiddingScheme() {
+        this.type = "BiddingScheme";
+    }
 
     /**
      * Gets the value of the type property.
@@ -75,7 +80,7 @@ public class BiddingScheme {
      *     
      */
     public void setType(String value) {
-        this.type = value;
+
     }
 
 }

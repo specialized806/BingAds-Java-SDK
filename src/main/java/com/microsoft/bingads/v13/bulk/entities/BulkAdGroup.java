@@ -4,6 +4,7 @@ import java.text.ParseException;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
+import java.util.Locale;
 
 import com.microsoft.bingads.internal.UncheckedParseException;
 import com.microsoft.bingads.internal.functionalinterfaces.BiConsumer;
@@ -17,6 +18,7 @@ import com.microsoft.bingads.v13.campaignmanagement.AdGroupPrivacyStatus;
 import com.microsoft.bingads.v13.campaignmanagement.AdGroupStatus;
 import com.microsoft.bingads.v13.campaignmanagement.ArrayOfSetting;
 import com.microsoft.bingads.v13.campaignmanagement.ArrayOfTargetSettingDetail;
+import com.microsoft.bingads.v13.campaignmanagement.BaseDomainSetting;
 import com.microsoft.bingads.v13.campaignmanagement.BidOption;
 import com.microsoft.bingads.v13.campaignmanagement.BiddingScheme;
 import com.microsoft.bingads.v13.campaignmanagement.CoOpSetting;
@@ -98,7 +100,7 @@ public class BulkAdGroup extends SingleRecordBulkEntity {
                         c.getAdGroup().setStatus(StringExtensions.parseOptional(v, new Function<String, AdGroupStatus>() {
                             @Override
                             public AdGroupStatus apply(String value) {
-                                return AdGroupStatus.fromValue(value);
+                                return StringExtensions.fromValueOptional(value, AdGroupStatus.class);
                             }
                         }));
                     }
@@ -206,7 +208,7 @@ public class BulkAdGroup extends SingleRecordBulkEntity {
                         c.getAdGroup().setNetwork(StringExtensions.parseOptional(v, new Function<String, Network>() {
                             @Override
                             public Network apply(String value) {
-                                return Network.fromValue(value);
+                                return StringExtensions.fromValueOptional(value, Network.class);
                             }
                         }));
                     }
@@ -376,7 +378,7 @@ public class BulkAdGroup extends SingleRecordBulkEntity {
                         c.getAdGroup().setPrivacyStatus(StringExtensions.parseOptional(v, new Function<String, AdGroupPrivacyStatus>() {
                             @Override
                             public AdGroupPrivacyStatus apply(String value) {
-                                return AdGroupPrivacyStatus.fromValue(value);
+                                return StringExtensions.fromValueOptional(value, AdGroupPrivacyStatus.class);
                             }
                         }));
                     }
@@ -494,6 +496,27 @@ public class BulkAdGroup extends SingleRecordBulkEntity {
                                 return Boolean.parseBoolean(value);
                             }
                         }));
+                    }
+                }
+        ));
+
+        m.add(new SimpleBulkMapping<BulkAdGroup, String>(StringTable.BaseDomain,
+                new Function<BulkAdGroup, String>() {
+                    @Override
+                    public String apply(BulkAdGroup c) {
+                        BaseDomainSetting setting = (BaseDomainSetting)c.getSetting(BaseDomainSetting.class);
+                        return setting != null ? setting.getBaseDomain() : null;
+                    }
+                },
+                new BiConsumer<String, BulkAdGroup>() {
+                    @Override
+                    public void accept(String v, BulkAdGroup c) {
+                        if (v != null && !v.isEmpty()) {
+                            BaseDomainSetting setting = new BaseDomainSetting();
+                            setting.setType(BaseDomainSetting.class.getSimpleName());
+                            setting.setBaseDomain(v.trim().toLowerCase(Locale.ROOT));
+                            c.addAdGroupSetting(setting);
+                        }
                     }
                 }
         ));
@@ -670,7 +693,7 @@ public class BulkAdGroup extends SingleRecordBulkEntity {
         BidOption bo = StringExtensions.parseOptional(values.tryGet(StringTable.BidOption), new Function<String, BidOption>() {
             @Override
             public BidOption apply(String value) {
-                return BidOption.fromValue(value);
+                return StringExtensions.fromValueOptional(value, BidOption.class);
             }
         });
         Double boostValue = StringExtensions.parseOptional(values.tryGet(StringTable.BidBoostValue), new Function<String, Double>() {

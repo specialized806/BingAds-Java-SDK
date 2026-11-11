@@ -44,6 +44,7 @@ public class ObjectFactory {
     private static final QName _ExpandedTextAd_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ExpandedTextAd");
     private static final QName _DynamicSearchAd_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "DynamicSearchAd");
     private static final QName _ResponsiveAd_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ResponsiveAd");
+    private static final QName _AdSubType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdSubType");
     private static final QName _CallToAction_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CallToAction");
     private static final QName _LanguageName_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "LanguageName");
     private static final QName _ArrayOfAssetLink_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAssetLink");
@@ -51,6 +52,7 @@ public class ObjectFactory {
     private static final QName _Asset_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "Asset");
     private static final QName _TextAsset_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "TextAsset");
     private static final QName _ImageAsset_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ImageAsset");
+    private static final QName _CropType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CropType");
     private static final QName _VideoAsset_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "VideoAsset");
     private static final QName _AssetLinkEditorialStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AssetLinkEditorialStatus");
     private static final QName _VerifiedTrackingSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "VerifiedTrackingSetting");
@@ -71,9 +73,29 @@ public class ObjectFactory {
     private static final QName _ResponsiveSearchAdsSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ResponsiveSearchAdsSetting");
     private static final QName _PerformanceMaxSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "PerformanceMaxSetting");
     private static final QName _CallToActionSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CallToActionSetting");
+    private static final QName _VanityPharmaSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "VanityPharmaSetting");
+    private static final QName _VanityPharmaDisplayUrlMode_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "VanityPharmaDisplayUrlMode");
+    private static final QName _VanityPharmaWebsiteDescription_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "VanityPharmaWebsiteDescription");
+    private static final QName _AppSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AppSetting");
+    private static final QName _AppStore_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AppStore");
+    private static final QName _ThirdPartyMeasurementSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ThirdPartyMeasurementSetting");
+    private static final QName _NewCustomerAcquisitionGoalSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "NewCustomerAcquisitionGoalSetting");
+    private static final QName _BaseDomainSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "BaseDomainSetting");
+    private static final QName _AISearchSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AISearchSetting");
+    private static final QName _NetworkDistributionSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "NetworkDistributionSetting");
+    private static final QName _Network_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "Network");
+    private static final QName _BrandExclusionSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "BrandExclusionSetting");
+    private static final QName _ImpressionTrackingSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ImpressionTrackingSetting");
+    private static final QName _ReachOptimizationGoalSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ReachOptimizationGoalSetting");
+    private static final QName _ReachOptimizationGoal_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ReachOptimizationGoal");
+    private static final QName _CampaignFrequencyCapSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CampaignFrequencyCapSetting");
+    private static final QName _FrequencyCapTimeGranularity_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "FrequencyCapTimeGranularity");
+    private static final QName _UnifiedAutomationSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "UnifiedAutomationSetting");
+    private static final QName _CampaignPageFeedSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CampaignPageFeedSetting");
     private static final QName _ResponsiveSearchAd_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ResponsiveSearchAd");
     private static final QName _ArrayOfCampaign_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfCampaign");
     private static final QName _Campaign_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "Campaign");
+    private static final QName _EntityScope_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "EntityScope");
     private static final QName _BiddingScheme_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "BiddingScheme");
     private static final QName _MaxClicksBiddingScheme_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "MaxClicksBiddingScheme");
     private static final QName _Bid_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "Bid");
@@ -83,6 +105,7 @@ public class ObjectFactory {
     private static final QName _EnhancedCpcBiddingScheme_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "EnhancedCpcBiddingScheme");
     private static final QName _ManualCpvBiddingScheme_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ManualCpvBiddingScheme");
     private static final QName _ManualCpmBiddingScheme_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ManualCpmBiddingScheme");
+    private static final QName _TargetCpmBiddingScheme_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "TargetCpmBiddingScheme");
     private static final QName _InheritFromParentBiddingScheme_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "InheritFromParentBiddingScheme");
     private static final QName _TargetRoasBiddingScheme_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "TargetRoasBiddingScheme");
     private static final QName _MaxRoasBiddingScheme_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "MaxRoasBiddingScheme");
@@ -93,6 +116,7 @@ public class ObjectFactory {
     private static final QName _ManualCpaBiddingScheme_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ManualCpaBiddingScheme");
     private static final QName _CostPerSaleBiddingScheme_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CostPerSaleBiddingScheme");
     private static final QName _BudgetLimitType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "BudgetLimitType");
+    private static final QName _CampaignPrivacyStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CampaignPrivacyStatus");
     private static final QName _CampaignStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CampaignStatus");
     private static final QName _CampaignType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CampaignType");
     private static final QName _ArrayOfSetting_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfSetting");
@@ -125,8 +149,6 @@ public class ObjectFactory {
     private static final QName _Date_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "Date");
     private static final QName _ArrayOfFrequencyCapSettings_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfFrequencyCapSettings");
     private static final QName _FrequencyCapSettings_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "FrequencyCapSettings");
-    private static final QName _FrequencyCapTimeGranularity_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "FrequencyCapTimeGranularity");
-    private static final QName _Network_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "Network");
     private static final QName _AdGroupPrivacyStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdGroupPrivacyStatus");
     private static final QName _AdGroupStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdGroupStatus");
     private static final QName _AdGroupAdditionalField_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdGroupAdditionalField");
@@ -143,6 +165,7 @@ public class ObjectFactory {
     private static final QName _KeywordEditorialStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "KeywordEditorialStatus");
     private static final QName _MatchType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "MatchType");
     private static final QName _KeywordStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "KeywordStatus");
+    private static final QName _KeywordAdditionalField_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "KeywordAdditionalField");
     private static final QName _ArrayOfEntityIdToParentIdAssociation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfEntityIdToParentIdAssociation");
     private static final QName _EntityIdToParentIdAssociation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "EntityIdToParentIdAssociation");
     private static final QName _EntityType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "EntityType");
@@ -195,6 +218,7 @@ public class ObjectFactory {
     private static final QName _FlyerAdExtension_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "FlyerAdExtension");
     private static final QName _VideoAdExtension_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "VideoAdExtension");
     private static final QName _DisclaimerAdExtension_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "DisclaimerAdExtension");
+    private static final QName _LogoAdExtension_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "LogoAdExtension");
     private static final QName _ArrayOfAdExtensionIdentity_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAdExtensionIdentity");
     private static final QName _AdExtensionIdentity_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdExtensionIdentity");
     private static final QName _ArrayOfBatchErrorCollection_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfBatchErrorCollection");
@@ -216,14 +240,17 @@ public class ObjectFactory {
     private static final QName _AdExtensionEditorialStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdExtensionEditorialStatus");
     private static final QName _ArrayOfMedia_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfMedia");
     private static final QName _Media_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "Media");
+    private static final QName _AdvertiserAILabel_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdvertiserAILabel");
     private static final QName _Image_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "Image");
     private static final QName _MediaEnabledEntityFilter_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "MediaEnabledEntityFilter");
     private static final QName _Paging_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "Paging");
+    private static final QName _MediaAdditionalField_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "MediaAdditionalField");
     private static final QName _ArrayOfMediaMetaData_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfMediaMetaData");
     private static final QName _MediaMetaData_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "MediaMetaData");
     private static final QName _ArrayOfMediaRepresentation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfMediaRepresentation");
     private static final QName _MediaRepresentation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "MediaRepresentation");
     private static final QName _ImageMediaRepresentation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ImageMediaRepresentation");
+    private static final QName _SystemAIDetectionSignal_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "SystemAIDetectionSignal");
     private static final QName _ArrayOfArrayOfMediaAssociation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfArrayOfMediaAssociation");
     private static final QName _ArrayOfMediaAssociation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfMediaAssociation");
     private static final QName _MediaAssociation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "MediaAssociation");
@@ -267,9 +294,13 @@ public class ObjectFactory {
     private static final QName _AudienceType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AudienceType");
     private static final QName _ProfileCriterion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ProfileCriterion");
     private static final QName _ProfileType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ProfileType");
+    private static final QName _CustomLinkedInCriterion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CustomLinkedInCriterion");
     private static final QName _StoreCriterion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "StoreCriterion");
     private static final QName _DealCriterion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "DealCriterion");
     private static final QName _GenreCriterion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "GenreCriterion");
+    private static final QName _PlacementCriterion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "PlacementCriterion");
+    private static final QName _TopicCriterion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "TopicCriterion");
+    private static final QName _ChannelPlacementCriterion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ChannelPlacementCriterion");
     private static final QName _AdGroupCriterionStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdGroupCriterionStatus");
     private static final QName _BiddableAdGroupCriterion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "BiddableAdGroupCriterion");
     private static final QName _AdGroupCriterionEditorialStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdGroupCriterionEditorialStatus");
@@ -283,6 +314,7 @@ public class ObjectFactory {
     private static final QName _AssetGroupListingGroupAction_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AssetGroupListingGroupAction");
     private static final QName _AssetGroupListingGroup_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AssetGroupListingGroup");
     private static final QName _AssetGroupListingType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AssetGroupListingType");
+    private static final QName _AssetGroupListingGroupAdditionalField_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AssetGroupListingGroupAdditionalField");
     private static final QName _ArrayOfAssetGroupListingGroup_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAssetGroupListingGroup");
     private static final QName _BMCStoreAdditionalField_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "BMCStoreAdditionalField");
     private static final QName _ArrayOfBMCStore_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfBMCStore");
@@ -294,6 +326,8 @@ public class ObjectFactory {
     private static final QName _NegativeKeyword_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "NegativeKeyword");
     private static final QName _SharedListItem_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "SharedListItem");
     private static final QName _NegativeSite_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "NegativeSite");
+    private static final QName _BrandItem_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "BrandItem");
+    private static final QName _Site_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "Site");
     private static final QName _ArrayOfIdCollection_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfIdCollection");
     private static final QName _IdCollection_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "IdCollection");
     private static final QName _ArrayOfSharedEntity_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfSharedEntity");
@@ -301,22 +335,28 @@ public class ObjectFactory {
     private static final QName _SharedList_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "SharedList");
     private static final QName _NegativeKeywordList_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "NegativeKeywordList");
     private static final QName _PlacementExclusionList_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "PlacementExclusionList");
-    private static final QName _EntityScope_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "EntityScope");
+    private static final QName _AccountNegativeKeywordList_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AccountNegativeKeywordList");
+    private static final QName _AccountContentNegativeKeywordList_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AccountContentNegativeKeywordList");
+    private static final QName _BrandList_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "BrandList");
+    private static final QName _AccountPlacementExclusionList_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AccountPlacementExclusionList");
+    private static final QName _AccountPlacementInclusionList_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AccountPlacementInclusionList");
     private static final QName _ArrayOfSharedListItem_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfSharedListItem");
     private static final QName _ArrayOfSharedEntityAssociation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfSharedEntityAssociation");
     private static final QName _SharedEntityAssociation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "SharedEntityAssociation");
+    private static final QName _SharedEntityAssociationAdditionalField_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "SharedEntityAssociationAdditionalField");
     private static final QName _ArrayOfCampaignSize_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfCampaignSize");
     private static final QName _CampaignSize_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CampaignSize");
     private static final QName _ArrayOfCampaignCriterion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfCampaignCriterion");
     private static final QName _CampaignCriterion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CampaignCriterion");
     private static final QName _CampaignCriterionStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CampaignCriterionStatus");
-    private static final QName _NegativeCampaignCriterion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "NegativeCampaignCriterion");
     private static final QName _BiddableCampaignCriterion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "BiddableCampaignCriterion");
+    private static final QName _NegativeCampaignCriterion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "NegativeCampaignCriterion");
     private static final QName _CampaignCriterionType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CampaignCriterionType");
     private static final QName _ArrayOfBudget_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfBudget");
     private static final QName _Budget_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "Budget");
     private static final QName _ArrayOfBidStrategy_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfBidStrategy");
     private static final QName _BidStrategy_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "BidStrategy");
+    private static final QName _PortfolioBidStrategyAdditionalField_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "PortfolioBidStrategyAdditionalField");
     private static final QName _ArrayOfAudienceGroup_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAudienceGroup");
     private static final QName _AudienceGroup_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AudienceGroup");
     private static final QName _ArrayOfAudienceGroupDimension_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAudienceGroupDimension");
@@ -329,10 +369,20 @@ public class ObjectFactory {
     private static final QName _AudienceDimension_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AudienceDimension");
     private static final QName _ArrayOfAudienceInfo_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAudienceInfo");
     private static final QName _AudienceInfo_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AudienceInfo");
+    private static final QName _ProfileDimension_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ProfileDimension");
+    private static final QName _ArrayOfProfileInfo_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfProfileInfo");
+    private static final QName _ProfileInfo_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ProfileInfo");
+    private static final QName _AudienceGroupAdditionalField_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AudienceGroupAdditionalField");
     private static final QName _ArrayOfAssetGroup_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAssetGroup");
     private static final QName _AssetGroup_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AssetGroup");
+    private static final QName _ArrayOfAssetGroupSearchTheme_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAssetGroupSearchTheme");
+    private static final QName _AssetGroupSearchTheme_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AssetGroupSearchTheme");
+    private static final QName _GenericEntityStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "GenericEntityStatus");
+    private static final QName _ArrayOfAssetGroupUrlTarget_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAssetGroupUrlTarget");
+    private static final QName _AssetGroupUrlTarget_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AssetGroupUrlTarget");
     private static final QName _AssetGroupEditorialStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AssetGroupEditorialStatus");
     private static final QName _AssetGroupStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AssetGroupStatus");
+    private static final QName _AssetGroupAdditionalField_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AssetGroupAdditionalField");
     private static final QName _ArrayOfAssetGroupEditorialReasonCollection_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAssetGroupEditorialReasonCollection");
     private static final QName _AssetGroupEditorialReasonCollection_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AssetGroupEditorialReasonCollection");
     private static final QName _ArrayOfAssetGroupEditorialReason_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAssetGroupEditorialReason");
@@ -366,18 +416,27 @@ public class ObjectFactory {
     private static final QName _ProductAudience_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ProductAudience");
     private static final QName _ProductAudienceType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ProductAudienceType");
     private static final QName _SimilarRemarketingList_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "SimilarRemarketingList");
+    private static final QName _CustomerList_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CustomerList");
     private static final QName _CombinedList_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CombinedList");
     private static final QName _ArrayOfCombinationRule_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfCombinationRule");
     private static final QName _CombinationRule_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CombinationRule");
     private static final QName _LogicalOperator_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "LogicalOperator");
-    private static final QName _CustomerList_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CustomerList");
-    private static final QName _CustomerListActionType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CustomerListActionType");
-    private static final QName _ArrayOfCustomerListItem_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfCustomerListItem");
-    private static final QName _CustomerListItem_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CustomerListItem");
-    private static final QName _CustomerListItemSubType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CustomerListItemSubType");
+    private static final QName _CustomSegment_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CustomSegment");
+    private static final QName _ArrayOfCustomSegmentCatalog_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfCustomSegmentCatalog");
+    private static final QName _CustomSegmentCatalog_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CustomSegmentCatalog");
+    private static final QName _EffectiveEditorialStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "EffectiveEditorialStatus");
+    private static final QName _CustomSegmentEditorialStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CustomSegmentEditorialStatus");
+    private static final QName _ImpressionBasedRemarketingList_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ImpressionBasedRemarketingList");
+    private static final QName _ImpressionBasedEntityType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ImpressionBasedEntityType");
+    private static final QName _AIPromptAudience_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AIPromptAudience");
     private static final QName _AudienceAdditionalField_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AudienceAdditionalField");
+    private static final QName _CustomerListUserData_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CustomerListUserData");
+    private static final QName _CustomerListActionType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CustomerListActionType");
+    private static final QName _CustomerListItemSubType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CustomerListItemSubType");
+    private static final QName _UetTagAdditionalField_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "UetTagAdditionalField");
     private static final QName _ArrayOfUetTag_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfUetTag");
     private static final QName _UetTag_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "UetTag");
+    private static final QName _UetTagIndustry_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "UetTagIndustry");
     private static final QName _UetTagTrackingStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "UetTagTrackingStatus");
     private static final QName _ConversionGoalType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ConversionGoalType");
     private static final QName _ConversionGoalAdditionalField_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ConversionGoalAdditionalField");
@@ -397,6 +456,7 @@ public class ObjectFactory {
     private static final QName _EventGoal_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "EventGoal");
     private static final QName _ValueOperator_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ValueOperator");
     private static final QName _AppInstallGoal_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AppInstallGoal");
+    private static final QName _AppDownloadGoal_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AppDownloadGoal");
     private static final QName _OfflineConversionGoal_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "OfflineConversionGoal");
     private static final QName _InStoreTransactionGoal_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "InStoreTransactionGoal");
     private static final QName _ArrayOfOfflineConversion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfOfflineConversion");
@@ -405,12 +465,25 @@ public class ObjectFactory {
     private static final QName _OfflineConversionAdjustment_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "OfflineConversionAdjustment");
     private static final QName _ArrayOfOnlineConversionAdjustment_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfOnlineConversionAdjustment");
     private static final QName _OnlineConversionAdjustment_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "OnlineConversionAdjustment");
+    private static final QName _ArrayOfDailySummary_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfDailySummary");
+    private static final QName _DailySummary_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "DailySummary");
+    private static final QName _OfflineConversionUploadChannel_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "OfflineConversionUploadChannel");
+    private static final QName _ArrayOfOfflineGoalConversionSummary_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfOfflineGoalConversionSummary");
+    private static final QName _OfflineGoalConversionSummary_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "OfflineGoalConversionSummary");
+    private static final QName _ArrayOfOfflineConversionAlert_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfOfflineConversionAlert");
+    private static final QName _OfflineConversionAlert_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "OfflineConversionAlert");
+    private static final QName _OfflineConversionUnattributedReason_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "OfflineConversionUnattributedReason");
+    private static final QName _ArrayOfOfflineGoalDailySummary_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfOfflineGoalDailySummary");
+    private static final QName _OfflineGoalDailySummary_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "OfflineGoalDailySummary");
     private static final QName _ArrayOfLabel_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfLabel");
     private static final QName _Label_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "Label");
     private static final QName _ArrayOfLabelAssociation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfLabelAssociation");
     private static final QName _LabelAssociation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "LabelAssociation");
     private static final QName _ArrayOfExperiment_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfExperiment");
     private static final QName _Experiment_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "Experiment");
+    private static final QName _ArrayOfExperimentArm_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfExperimentArm");
+    private static final QName _ExperimentArm_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ExperimentArm");
+    private static final QName _ExperimentAdditionalField_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ExperimentAdditionalField");
     private static final QName _ArrayOfCompany_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfCompany");
     private static final QName _Company_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "Company");
     private static final QName _ArrayOfImportJob_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfImportJob");
@@ -432,11 +505,123 @@ public class ObjectFactory {
     private static final QName _ImportEntityType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ImportEntityType");
     private static final QName _ArrayOfVideo_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfVideo");
     private static final QName _Video_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "Video");
+    private static final QName _ArrayOfHTML5_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfHTML5");
+    private static final QName _HTML5_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "HTML5");
     private static final QName _ArrayOfCampaignConversionGoal_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfCampaignConversionGoal");
     private static final QName _CampaignConversionGoal_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CampaignConversionGoal");
+    private static final QName _ArrayOfDataExclusion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfDataExclusion");
+    private static final QName _DataExclusion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "DataExclusion");
+    private static final QName _ArrayOfCampaignAssociation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfCampaignAssociation");
+    private static final QName _CampaignAssociation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CampaignAssociation");
+    private static final QName _DeviceType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "DeviceType");
+    private static final QName _ArrayOfSeasonalityAdjustment_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfSeasonalityAdjustment");
+    private static final QName _SeasonalityAdjustment_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "SeasonalityAdjustment");
+    private static final QName _AdRecommendationTextTone_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationTextTone");
+    private static final QName _AdRecommendationAdditionalField_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationAdditionalField");
+    private static final QName _ArrayOfAdRecommendationImageSuggestion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAdRecommendationImageSuggestion");
+    private static final QName _AdRecommendationImageSuggestion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationImageSuggestion");
+    private static final QName _AdRecommendationImageSuggestionMetadata_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationImageSuggestionMetadata");
+    private static final QName _ArrayOfAdRecommendationCustomizedProperty_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAdRecommendationCustomizedProperty");
+    private static final QName _AdRecommendationCustomizedProperty_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationCustomizedProperty");
+    private static final QName _ArrayOfAdRecommendationImageAssetProperty_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAdRecommendationImageAssetProperty");
+    private static final QName _AdRecommendationImageAssetProperty_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationImageAssetProperty");
+    private static final QName _AdRecommendationImageField_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationImageField");
+    private static final QName _ArrayOfAdRecommendationTextAssetProperty_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAdRecommendationTextAssetProperty");
+    private static final QName _AdRecommendationTextAssetProperty_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationTextAssetProperty");
+    private static final QName _AdRecommendationTextField_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationTextField");
+    private static final QName _AdRecommendationVideoType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationVideoType");
+    private static final QName _ArrayOfAdRecommendationVideoSuggestion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAdRecommendationVideoSuggestion");
+    private static final QName _AdRecommendationVideoSuggestion_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationVideoSuggestion");
+    private static final QName _AdRecommendationJobInfo_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationJobInfo");
+    private static final QName _ArrayOfAdRecommendationTextRefineOperation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAdRecommendationTextRefineOperation");
+    private static final QName _AdRecommendationTextRefineOperation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationTextRefineOperation");
+    private static final QName _ArrayOfAdRecommendationImageRefineOperation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAdRecommendationImageRefineOperation");
+    private static final QName _AdRecommendationImageRefineOperation_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationImageRefineOperation");
+    private static final QName _AdRecommendationImageRefineType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationImageRefineType");
+    private static final QName _ArrayOfAdRecommendationTextRefineResult_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAdRecommendationTextRefineResult");
+    private static final QName _AdRecommendationTextRefineResult_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationTextRefineResult");
+    private static final QName _ArrayOfAdRecommendationMediaRefineResult_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAdRecommendationMediaRefineResult");
+    private static final QName _AdRecommendationMediaRefineResult_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationMediaRefineResult");
+    private static final QName _ArrayOfAdRecommendationRefinedMedia_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAdRecommendationRefinedMedia");
+    private static final QName _AdRecommendationRefinedMedia_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AdRecommendationRefinedMedia");
+    private static final QName _ArrayOfConversionValueRule_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfConversionValueRule");
+    private static final QName _ConversionValueRule_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ConversionValueRule");
+    private static final QName _AudienceCondition_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AudienceCondition");
+    private static final QName _ArrayOfAudienceConditionItem_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAudienceConditionItem");
+    private static final QName _AudienceConditionItem_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AudienceConditionItem");
+    private static final QName _DeviceCondition_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "DeviceCondition");
+    private static final QName _LocationCondition_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "LocationCondition");
+    private static final QName _ArrayOfLocationConditionItem_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfLocationConditionItem");
+    private static final QName _LocationConditionItem_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "LocationConditionItem");
+    private static final QName _LocationType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "LocationType");
+    private static final QName _ConversionValueRuleOperator_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ConversionValueRuleOperator");
+    private static final QName _ConversionValueRuleStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ConversionValueRuleStatus");
+    private static final QName _ArrayOfBrandKit_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfBrandKit");
+    private static final QName _BrandKit_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "BrandKit");
+    private static final QName _BrandVoice_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "BrandVoice");
+    private static final QName _ArrayOfBrandKitFont_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfBrandKitFont");
+    private static final QName _BrandKitFont_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "BrandKitFont");
+    private static final QName _ArrayOfBrandKitImage_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfBrandKitImage");
+    private static final QName _BrandKitImage_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "BrandKitImage");
+    private static final QName _ArrayOfBrandKitPalette_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfBrandKitPalette");
+    private static final QName _BrandKitPalette_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "BrandKitPalette");
+    private static final QName _ArrayOfBrandKitColor_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfBrandKitColor");
+    private static final QName _BrandKitColor_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "BrandKitColor");
+    private static final QName _ArrayOfNewCustomerAcquisitionGoal_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfNewCustomerAcquisitionGoal");
+    private static final QName _NewCustomerAcquisitionGoal_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "NewCustomerAcquisitionGoal");
+    private static final QName _ArrayOfAudienceIdName_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAudienceIdName");
+    private static final QName _AudienceIdName_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AudienceIdName");
+    private static final QName _VideoTemplateFilter_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "VideoTemplateFilter");
+    private static final QName _ArrayOfClipchampTemplateInfo_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfClipchampTemplateInfo");
+    private static final QName _ClipchampTemplateInfo_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ClipchampTemplateInfo");
+    private static final QName _AudioFilter_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AudioFilter");
+    private static final QName _SupportedClipchampAudioData_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "SupportedClipchampAudioData");
+    private static final QName _ArrayOfSupportedClipchampAudio_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfSupportedClipchampAudio");
+    private static final QName _SupportedClipchampAudio_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "SupportedClipchampAudio");
+    private static final QName _SupportedFontsData_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "SupportedFontsData");
+    private static final QName _ArrayOfSupportedFont_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfSupportedFont");
+    private static final QName _SupportedFont_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "SupportedFont");
+    private static final QName _ArrayOfHealthCheckEntity_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfHealthCheckEntity");
+    private static final QName _HealthCheckEntity_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "HealthCheckEntity");
+    private static final QName _ArrayOfHealthCheckMetadata_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfHealthCheckMetadata");
+    private static final QName _HealthCheckMetadata_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "HealthCheckMetadata");
+    private static final QName _ArrayOfHealthCheckColumnMetadata_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfHealthCheckColumnMetadata");
+    private static final QName _HealthCheckColumnMetadata_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "HealthCheckColumnMetadata");
+    private static final QName _ArrayOfHealthCheckActionLinkMetadata_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfHealthCheckActionLinkMetadata");
+    private static final QName _HealthCheckActionLinkMetadata_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "HealthCheckActionLinkMetadata");
+    private static final QName _ArrayOfHealthCheckData_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfHealthCheckData");
+    private static final QName _HealthCheckData_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "HealthCheckData");
+    private static final QName _HealthCheckSubEntityData_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "HealthCheckSubEntityData");
+    private static final QName _ArrayOfHealthCheckError_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfHealthCheckError");
+    private static final QName _HealthCheckError_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "HealthCheckError");
+    private static final QName _ArrayOfDiagnosticsEntity_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfDiagnosticsEntity");
+    private static final QName _DiagnosticsEntity_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "DiagnosticsEntity");
+    private static final QName _ArrayOfDiagnosticsFilter_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfDiagnosticsFilter");
+    private static final QName _DiagnosticsFilter_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "DiagnosticsFilter");
+    private static final QName _DiagnosticsSettings_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "DiagnosticsSettings");
+    private static final QName _DiagnosticsRequestStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "DiagnosticsRequestStatus");
+    private static final QName _ArrayOfEntityResult_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfEntityResult");
+    private static final QName _EntityResult_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "EntityResult");
+    private static final QName _ArrayOfCategoryResult_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfCategoryResult");
+    private static final QName _CategoryResult_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CategoryResult");
+    private static final QName _ArrayOfAuditPointResult_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAuditPointResult");
+    private static final QName _AuditPointResult_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AuditPointResult");
+    private static final QName _ArrayOfAnnotationOptOut_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfAnnotationOptOut");
+    private static final QName _AnnotationOptOut_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "AnnotationOptOut");
+    private static final QName _ArrayOfLinkedInSegment_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfLinkedInSegment");
+    private static final QName _LinkedInSegment_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "LinkedInSegment");
+    private static final QName _LinkedInSegmentStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "LinkedInSegmentStatus");
+    private static final QName _CompanyList_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CompanyList");
+    private static final QName _ArrayOfCompanyName_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "ArrayOfCompanyName");
+    private static final QName _CompanyName_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CompanyName");
+    private static final QName _LinkedInCompanyData_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "LinkedInCompanyData");
+    private static final QName _CompanySizeCategory_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CompanySizeCategory");
+    private static final QName _CompanyNameStatus_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "CompanyNameStatus");
+    private static final QName _LinkedInSegmentType_QNAME = new QName("https://bingads.microsoft.com/CampaignManagement/v13", "LinkedInSegmentType");
     private static final QName _ArrayOfstring_QNAME = new QName("http://schemas.microsoft.com/2003/10/Serialization/Arrays", "ArrayOfstring");
     private static final QName _ArrayOflong_QNAME = new QName("http://schemas.microsoft.com/2003/10/Serialization/Arrays", "ArrayOflong");
     private static final QName _ArrayOfKeyValueOfstringstring_QNAME = new QName("http://schemas.microsoft.com/2003/10/Serialization/Arrays", "ArrayOfKeyValueOfstringstring");
+    private static final QName _ArrayOfint_QNAME = new QName("http://schemas.microsoft.com/2003/10/Serialization/Arrays", "ArrayOfint");
     private static final QName _ArrayOfKeyValuePairOfstringstring_QNAME = new QName("http://schemas.datacontract.org/2004/07/System.Collections.Generic", "ArrayOfKeyValuePairOfstringstring");
     private static final QName _KeyValuePairOfstringstring_QNAME = new QName("http://schemas.datacontract.org/2004/07/System.Collections.Generic", "KeyValuePairOfstringstring");
     private static final QName _ArrayOfArrayOfKeyValuePairOfstringstring_QNAME = new QName("http://schemas.datacontract.org/2004/07/System.Collections.Generic", "ArrayOfArrayOfKeyValuePairOfstringstring");
@@ -947,6 +1132,136 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link VanityPharmaSetting }
+     * 
+     * @return
+     *     the new instance of {@link VanityPharmaSetting }
+     */
+    public VanityPharmaSetting createVanityPharmaSetting() {
+        return new VanityPharmaSetting();
+    }
+
+    /**
+     * Create an instance of {@link AppSetting }
+     * 
+     * @return
+     *     the new instance of {@link AppSetting }
+     */
+    public AppSetting createAppSetting() {
+        return new AppSetting();
+    }
+
+    /**
+     * Create an instance of {@link ThirdPartyMeasurementSetting }
+     * 
+     * @return
+     *     the new instance of {@link ThirdPartyMeasurementSetting }
+     */
+    public ThirdPartyMeasurementSetting createThirdPartyMeasurementSetting() {
+        return new ThirdPartyMeasurementSetting();
+    }
+
+    /**
+     * Create an instance of {@link NewCustomerAcquisitionGoalSetting }
+     * 
+     * @return
+     *     the new instance of {@link NewCustomerAcquisitionGoalSetting }
+     */
+    public NewCustomerAcquisitionGoalSetting createNewCustomerAcquisitionGoalSetting() {
+        return new NewCustomerAcquisitionGoalSetting();
+    }
+
+    /**
+     * Create an instance of {@link BaseDomainSetting }
+     * 
+     * @return
+     *     the new instance of {@link BaseDomainSetting }
+     */
+    public BaseDomainSetting createBaseDomainSetting() {
+        return new BaseDomainSetting();
+    }
+
+    /**
+     * Create an instance of {@link AISearchSetting }
+     * 
+     * @return
+     *     the new instance of {@link AISearchSetting }
+     */
+    public AISearchSetting createAISearchSetting() {
+        return new AISearchSetting();
+    }
+
+    /**
+     * Create an instance of {@link NetworkDistributionSetting }
+     * 
+     * @return
+     *     the new instance of {@link NetworkDistributionSetting }
+     */
+    public NetworkDistributionSetting createNetworkDistributionSetting() {
+        return new NetworkDistributionSetting();
+    }
+
+    /**
+     * Create an instance of {@link BrandExclusionSetting }
+     * 
+     * @return
+     *     the new instance of {@link BrandExclusionSetting }
+     */
+    public BrandExclusionSetting createBrandExclusionSetting() {
+        return new BrandExclusionSetting();
+    }
+
+    /**
+     * Create an instance of {@link ImpressionTrackingSetting }
+     * 
+     * @return
+     *     the new instance of {@link ImpressionTrackingSetting }
+     */
+    public ImpressionTrackingSetting createImpressionTrackingSetting() {
+        return new ImpressionTrackingSetting();
+    }
+
+    /**
+     * Create an instance of {@link ReachOptimizationGoalSetting }
+     * 
+     * @return
+     *     the new instance of {@link ReachOptimizationGoalSetting }
+     */
+    public ReachOptimizationGoalSetting createReachOptimizationGoalSetting() {
+        return new ReachOptimizationGoalSetting();
+    }
+
+    /**
+     * Create an instance of {@link CampaignFrequencyCapSetting }
+     * 
+     * @return
+     *     the new instance of {@link CampaignFrequencyCapSetting }
+     */
+    public CampaignFrequencyCapSetting createCampaignFrequencyCapSetting() {
+        return new CampaignFrequencyCapSetting();
+    }
+
+    /**
+     * Create an instance of {@link UnifiedAutomationSetting }
+     * 
+     * @return
+     *     the new instance of {@link UnifiedAutomationSetting }
+     */
+    public UnifiedAutomationSetting createUnifiedAutomationSetting() {
+        return new UnifiedAutomationSetting();
+    }
+
+    /**
+     * Create an instance of {@link CampaignPageFeedSetting }
+     * 
+     * @return
+     *     the new instance of {@link CampaignPageFeedSetting }
+     */
+    public CampaignPageFeedSetting createCampaignPageFeedSetting() {
+        return new CampaignPageFeedSetting();
+    }
+
+    /**
      * Create an instance of {@link ResponsiveSearchAd }
      * 
      * @return
@@ -1074,6 +1389,16 @@ public class ObjectFactory {
      */
     public ManualCpmBiddingScheme createManualCpmBiddingScheme() {
         return new ManualCpmBiddingScheme();
+    }
+
+    /**
+     * Create an instance of {@link TargetCpmBiddingScheme }
+     * 
+     * @return
+     *     the new instance of {@link TargetCpmBiddingScheme }
+     */
+    public TargetCpmBiddingScheme createTargetCpmBiddingScheme() {
+        return new TargetCpmBiddingScheme();
     }
 
     /**
@@ -2027,6 +2352,26 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link GetKeywordsByAssetGroupIdRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetKeywordsByAssetGroupIdRequest }
+     */
+    public GetKeywordsByAssetGroupIdRequest createGetKeywordsByAssetGroupIdRequest() {
+        return new GetKeywordsByAssetGroupIdRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetKeywordsByAssetGroupIdResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetKeywordsByAssetGroupIdResponse }
+     */
+    public GetKeywordsByAssetGroupIdResponse createGetKeywordsByAssetGroupIdResponse() {
+        return new GetKeywordsByAssetGroupIdResponse();
+    }
+
+    /**
      * Create an instance of {@link UpdateKeywordsRequest }
      * 
      * @return
@@ -2527,6 +2872,16 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link LogoAdExtension }
+     * 
+     * @return
+     *     the new instance of {@link LogoAdExtension }
+     */
+    public LogoAdExtension createLogoAdExtension() {
+        return new LogoAdExtension();
+    }
+
+    /**
      * Create an instance of {@link AddAdExtensionsResponse }
      * 
      * @return
@@ -2894,6 +3249,26 @@ public class ObjectFactory {
      */
     public AddMediaResponse createAddMediaResponse() {
         return new AddMediaResponse();
+    }
+
+    /**
+     * Create an instance of {@link UpdateMediaRequest }
+     * 
+     * @return
+     *     the new instance of {@link UpdateMediaRequest }
+     */
+    public UpdateMediaRequest createUpdateMediaRequest() {
+        return new UpdateMediaRequest();
+    }
+
+    /**
+     * Create an instance of {@link UpdateMediaResponse }
+     * 
+     * @return
+     *     the new instance of {@link UpdateMediaResponse }
+     */
+    public UpdateMediaResponse createUpdateMediaResponse() {
+        return new UpdateMediaResponse();
     }
 
     /**
@@ -3357,6 +3732,16 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link CustomLinkedInCriterion }
+     * 
+     * @return
+     *     the new instance of {@link CustomLinkedInCriterion }
+     */
+    public CustomLinkedInCriterion createCustomLinkedInCriterion() {
+        return new CustomLinkedInCriterion();
+    }
+
+    /**
      * Create an instance of {@link StoreCriterion }
      * 
      * @return
@@ -3384,6 +3769,36 @@ public class ObjectFactory {
      */
     public GenreCriterion createGenreCriterion() {
         return new GenreCriterion();
+    }
+
+    /**
+     * Create an instance of {@link PlacementCriterion }
+     * 
+     * @return
+     *     the new instance of {@link PlacementCriterion }
+     */
+    public PlacementCriterion createPlacementCriterion() {
+        return new PlacementCriterion();
+    }
+
+    /**
+     * Create an instance of {@link TopicCriterion }
+     * 
+     * @return
+     *     the new instance of {@link TopicCriterion }
+     */
+    public TopicCriterion createTopicCriterion() {
+        return new TopicCriterion();
+    }
+
+    /**
+     * Create an instance of {@link ChannelPlacementCriterion }
+     * 
+     * @return
+     *     the new instance of {@link ChannelPlacementCriterion }
+     */
+    public ChannelPlacementCriterion createChannelPlacementCriterion() {
+        return new ChannelPlacementCriterion();
     }
 
     /**
@@ -3737,6 +4152,26 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link BrandItem }
+     * 
+     * @return
+     *     the new instance of {@link BrandItem }
+     */
+    public BrandItem createBrandItem() {
+        return new BrandItem();
+    }
+
+    /**
+     * Create an instance of {@link Site }
+     * 
+     * @return
+     *     the new instance of {@link Site }
+     */
+    public Site createSite() {
+        return new Site();
+    }
+
+    /**
      * Create an instance of {@link AddNegativeKeywordsToEntitiesResponse }
      * 
      * @return
@@ -3874,6 +4309,56 @@ public class ObjectFactory {
      */
     public PlacementExclusionList createPlacementExclusionList() {
         return new PlacementExclusionList();
+    }
+
+    /**
+     * Create an instance of {@link AccountNegativeKeywordList }
+     * 
+     * @return
+     *     the new instance of {@link AccountNegativeKeywordList }
+     */
+    public AccountNegativeKeywordList createAccountNegativeKeywordList() {
+        return new AccountNegativeKeywordList();
+    }
+
+    /**
+     * Create an instance of {@link AccountContentNegativeKeywordList }
+     * 
+     * @return
+     *     the new instance of {@link AccountContentNegativeKeywordList }
+     */
+    public AccountContentNegativeKeywordList createAccountContentNegativeKeywordList() {
+        return new AccountContentNegativeKeywordList();
+    }
+
+    /**
+     * Create an instance of {@link BrandList }
+     * 
+     * @return
+     *     the new instance of {@link BrandList }
+     */
+    public BrandList createBrandList() {
+        return new BrandList();
+    }
+
+    /**
+     * Create an instance of {@link AccountPlacementExclusionList }
+     * 
+     * @return
+     *     the new instance of {@link AccountPlacementExclusionList }
+     */
+    public AccountPlacementExclusionList createAccountPlacementExclusionList() {
+        return new AccountPlacementExclusionList();
+    }
+
+    /**
+     * Create an instance of {@link AccountPlacementInclusionList }
+     * 
+     * @return
+     *     the new instance of {@link AccountPlacementInclusionList }
+     */
+    public AccountPlacementInclusionList createAccountPlacementInclusionList() {
+        return new AccountPlacementInclusionList();
     }
 
     /**
@@ -4197,16 +4682,6 @@ public class ObjectFactory {
     }
 
     /**
-     * Create an instance of {@link NegativeCampaignCriterion }
-     * 
-     * @return
-     *     the new instance of {@link NegativeCampaignCriterion }
-     */
-    public NegativeCampaignCriterion createNegativeCampaignCriterion() {
-        return new NegativeCampaignCriterion();
-    }
-
-    /**
      * Create an instance of {@link BiddableCampaignCriterion }
      * 
      * @return
@@ -4214,6 +4689,16 @@ public class ObjectFactory {
      */
     public BiddableCampaignCriterion createBiddableCampaignCriterion() {
         return new BiddableCampaignCriterion();
+    }
+
+    /**
+     * Create an instance of {@link NegativeCampaignCriterion }
+     * 
+     * @return
+     *     the new instance of {@link NegativeCampaignCriterion }
+     */
+    public NegativeCampaignCriterion createNegativeCampaignCriterion() {
+        return new NegativeCampaignCriterion();
     }
 
     /**
@@ -4647,6 +5132,36 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link ProfileDimension }
+     * 
+     * @return
+     *     the new instance of {@link ProfileDimension }
+     */
+    public ProfileDimension createProfileDimension() {
+        return new ProfileDimension();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfProfileInfo }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfProfileInfo }
+     */
+    public ArrayOfProfileInfo createArrayOfProfileInfo() {
+        return new ArrayOfProfileInfo();
+    }
+
+    /**
+     * Create an instance of {@link ProfileInfo }
+     * 
+     * @return
+     *     the new instance of {@link ProfileInfo }
+     */
+    public ProfileInfo createProfileInfo() {
+        return new ProfileInfo();
+    }
+
+    /**
      * Create an instance of {@link AddAudienceGroupsResponse }
      * 
      * @return
@@ -4744,6 +5259,46 @@ public class ObjectFactory {
      */
     public AssetGroup createAssetGroup() {
         return new AssetGroup();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAssetGroupSearchTheme }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAssetGroupSearchTheme }
+     */
+    public ArrayOfAssetGroupSearchTheme createArrayOfAssetGroupSearchTheme() {
+        return new ArrayOfAssetGroupSearchTheme();
+    }
+
+    /**
+     * Create an instance of {@link AssetGroupSearchTheme }
+     * 
+     * @return
+     *     the new instance of {@link AssetGroupSearchTheme }
+     */
+    public AssetGroupSearchTheme createAssetGroupSearchTheme() {
+        return new AssetGroupSearchTheme();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAssetGroupUrlTarget }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAssetGroupUrlTarget }
+     */
+    public ArrayOfAssetGroupUrlTarget createArrayOfAssetGroupUrlTarget() {
+        return new ArrayOfAssetGroupUrlTarget();
+    }
+
+    /**
+     * Create an instance of {@link AssetGroupUrlTarget }
+     * 
+     * @return
+     *     the new instance of {@link AssetGroupUrlTarget }
+     */
+    public AssetGroupUrlTarget createAssetGroupUrlTarget() {
+        return new AssetGroupUrlTarget();
     }
 
     /**
@@ -5237,6 +5792,16 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link CustomerList }
+     * 
+     * @return
+     *     the new instance of {@link CustomerList }
+     */
+    public CustomerList createCustomerList() {
+        return new CustomerList();
+    }
+
+    /**
      * Create an instance of {@link CombinedList }
      * 
      * @return
@@ -5267,33 +5832,53 @@ public class ObjectFactory {
     }
 
     /**
-     * Create an instance of {@link CustomerList }
+     * Create an instance of {@link CustomSegment }
      * 
      * @return
-     *     the new instance of {@link CustomerList }
+     *     the new instance of {@link CustomSegment }
      */
-    public CustomerList createCustomerList() {
-        return new CustomerList();
+    public CustomSegment createCustomSegment() {
+        return new CustomSegment();
     }
 
     /**
-     * Create an instance of {@link ArrayOfCustomerListItem }
+     * Create an instance of {@link ArrayOfCustomSegmentCatalog }
      * 
      * @return
-     *     the new instance of {@link ArrayOfCustomerListItem }
+     *     the new instance of {@link ArrayOfCustomSegmentCatalog }
      */
-    public ArrayOfCustomerListItem createArrayOfCustomerListItem() {
-        return new ArrayOfCustomerListItem();
+    public ArrayOfCustomSegmentCatalog createArrayOfCustomSegmentCatalog() {
+        return new ArrayOfCustomSegmentCatalog();
     }
 
     /**
-     * Create an instance of {@link CustomerListItem }
+     * Create an instance of {@link CustomSegmentCatalog }
      * 
      * @return
-     *     the new instance of {@link CustomerListItem }
+     *     the new instance of {@link CustomSegmentCatalog }
      */
-    public CustomerListItem createCustomerListItem() {
-        return new CustomerListItem();
+    public CustomSegmentCatalog createCustomSegmentCatalog() {
+        return new CustomSegmentCatalog();
+    }
+
+    /**
+     * Create an instance of {@link ImpressionBasedRemarketingList }
+     * 
+     * @return
+     *     the new instance of {@link ImpressionBasedRemarketingList }
+     */
+    public ImpressionBasedRemarketingList createImpressionBasedRemarketingList() {
+        return new ImpressionBasedRemarketingList();
+    }
+
+    /**
+     * Create an instance of {@link AIPromptAudience }
+     * 
+     * @return
+     *     the new instance of {@link AIPromptAudience }
+     */
+    public AIPromptAudience createAIPromptAudience() {
+        return new AIPromptAudience();
     }
 
     /**
@@ -5384,6 +5969,36 @@ public class ObjectFactory {
      */
     public ApplyCustomerListItemsResponse createApplyCustomerListItemsResponse() {
         return new ApplyCustomerListItemsResponse();
+    }
+
+    /**
+     * Create an instance of {@link ApplyCustomerListUserDataRequest }
+     * 
+     * @return
+     *     the new instance of {@link ApplyCustomerListUserDataRequest }
+     */
+    public ApplyCustomerListUserDataRequest createApplyCustomerListUserDataRequest() {
+        return new ApplyCustomerListUserDataRequest();
+    }
+
+    /**
+     * Create an instance of {@link CustomerListUserData }
+     * 
+     * @return
+     *     the new instance of {@link CustomerListUserData }
+     */
+    public CustomerListUserData createCustomerListUserData() {
+        return new CustomerListUserData();
+    }
+
+    /**
+     * Create an instance of {@link ApplyCustomerListUserDataResponse }
+     * 
+     * @return
+     *     the new instance of {@link ApplyCustomerListUserDataResponse }
+     */
+    public ApplyCustomerListUserDataResponse createApplyCustomerListUserDataResponse() {
+        return new ApplyCustomerListUserDataResponse();
     }
 
     /**
@@ -5564,6 +6179,16 @@ public class ObjectFactory {
      */
     public AppInstallGoal createAppInstallGoal() {
         return new AppInstallGoal();
+    }
+
+    /**
+     * Create an instance of {@link AppDownloadGoal }
+     * 
+     * @return
+     *     the new instance of {@link AppDownloadGoal }
+     */
+    public AppDownloadGoal createAppDownloadGoal() {
+        return new AppDownloadGoal();
     }
 
     /**
@@ -5764,6 +6389,126 @@ public class ObjectFactory {
      */
     public ApplyOnlineConversionAdjustmentsResponse createApplyOnlineConversionAdjustmentsResponse() {
         return new ApplyOnlineConversionAdjustmentsResponse();
+    }
+
+    /**
+     * Create an instance of {@link GetOfflineConversionReportsRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetOfflineConversionReportsRequest }
+     */
+    public GetOfflineConversionReportsRequest createGetOfflineConversionReportsRequest() {
+        return new GetOfflineConversionReportsRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetOfflineConversionReportsResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetOfflineConversionReportsResponse }
+     */
+    public GetOfflineConversionReportsResponse createGetOfflineConversionReportsResponse() {
+        return new GetOfflineConversionReportsResponse();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfDailySummary }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfDailySummary }
+     */
+    public ArrayOfDailySummary createArrayOfDailySummary() {
+        return new ArrayOfDailySummary();
+    }
+
+    /**
+     * Create an instance of {@link DailySummary }
+     * 
+     * @return
+     *     the new instance of {@link DailySummary }
+     */
+    public DailySummary createDailySummary() {
+        return new DailySummary();
+    }
+
+    /**
+     * Create an instance of {@link GetOfflineConversionReportByGoalIdsRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetOfflineConversionReportByGoalIdsRequest }
+     */
+    public GetOfflineConversionReportByGoalIdsRequest createGetOfflineConversionReportByGoalIdsRequest() {
+        return new GetOfflineConversionReportByGoalIdsRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetOfflineConversionReportByGoalIdsResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetOfflineConversionReportByGoalIdsResponse }
+     */
+    public GetOfflineConversionReportByGoalIdsResponse createGetOfflineConversionReportByGoalIdsResponse() {
+        return new GetOfflineConversionReportByGoalIdsResponse();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfOfflineGoalConversionSummary }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfOfflineGoalConversionSummary }
+     */
+    public ArrayOfOfflineGoalConversionSummary createArrayOfOfflineGoalConversionSummary() {
+        return new ArrayOfOfflineGoalConversionSummary();
+    }
+
+    /**
+     * Create an instance of {@link OfflineGoalConversionSummary }
+     * 
+     * @return
+     *     the new instance of {@link OfflineGoalConversionSummary }
+     */
+    public OfflineGoalConversionSummary createOfflineGoalConversionSummary() {
+        return new OfflineGoalConversionSummary();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfOfflineConversionAlert }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfOfflineConversionAlert }
+     */
+    public ArrayOfOfflineConversionAlert createArrayOfOfflineConversionAlert() {
+        return new ArrayOfOfflineConversionAlert();
+    }
+
+    /**
+     * Create an instance of {@link OfflineConversionAlert }
+     * 
+     * @return
+     *     the new instance of {@link OfflineConversionAlert }
+     */
+    public OfflineConversionAlert createOfflineConversionAlert() {
+        return new OfflineConversionAlert();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfOfflineGoalDailySummary }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfOfflineGoalDailySummary }
+     */
+    public ArrayOfOfflineGoalDailySummary createArrayOfOfflineGoalDailySummary() {
+        return new ArrayOfOfflineGoalDailySummary();
+    }
+
+    /**
+     * Create an instance of {@link OfflineGoalDailySummary }
+     * 
+     * @return
+     *     the new instance of {@link OfflineGoalDailySummary }
+     */
+    public OfflineGoalDailySummary createOfflineGoalDailySummary() {
+        return new OfflineGoalDailySummary();
     }
 
     /**
@@ -5994,6 +6739,26 @@ public class ObjectFactory {
      */
     public Experiment createExperiment() {
         return new Experiment();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfExperimentArm }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfExperimentArm }
+     */
+    public ArrayOfExperimentArm createArrayOfExperimentArm() {
+        return new ArrayOfExperimentArm();
+    }
+
+    /**
+     * Create an instance of {@link ExperimentArm }
+     * 
+     * @return
+     *     the new instance of {@link ExperimentArm }
+     */
+    public ExperimentArm createExperimentArm() {
+        return new ExperimentArm();
     }
 
     /**
@@ -6527,6 +7292,86 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link AddHTML5SRequest }
+     * 
+     * @return
+     *     the new instance of {@link AddHTML5SRequest }
+     */
+    public AddHTML5SRequest createAddHTML5SRequest() {
+        return new AddHTML5SRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfHTML5 }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfHTML5 }
+     */
+    public ArrayOfHTML5 createArrayOfHTML5() {
+        return new ArrayOfHTML5();
+    }
+
+    /**
+     * Create an instance of {@link HTML5 }
+     * 
+     * @return
+     *     the new instance of {@link HTML5 }
+     */
+    public HTML5 createHTML5() {
+        return new HTML5();
+    }
+
+    /**
+     * Create an instance of {@link AddHTML5SResponse }
+     * 
+     * @return
+     *     the new instance of {@link AddHTML5SResponse }
+     */
+    public AddHTML5SResponse createAddHTML5SResponse() {
+        return new AddHTML5SResponse();
+    }
+
+    /**
+     * Create an instance of {@link GetHTML5SByIdsRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetHTML5SByIdsRequest }
+     */
+    public GetHTML5SByIdsRequest createGetHTML5SByIdsRequest() {
+        return new GetHTML5SByIdsRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetHTML5SByIdsResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetHTML5SByIdsResponse }
+     */
+    public GetHTML5SByIdsResponse createGetHTML5SByIdsResponse() {
+        return new GetHTML5SByIdsResponse();
+    }
+
+    /**
+     * Create an instance of {@link DeleteHTML5SRequest }
+     * 
+     * @return
+     *     the new instance of {@link DeleteHTML5SRequest }
+     */
+    public DeleteHTML5SRequest createDeleteHTML5SRequest() {
+        return new DeleteHTML5SRequest();
+    }
+
+    /**
+     * Create an instance of {@link DeleteHTML5SResponse }
+     * 
+     * @return
+     *     the new instance of {@link DeleteHTML5SResponse }
+     */
+    public DeleteHTML5SResponse createDeleteHTML5SResponse() {
+        return new DeleteHTML5SResponse();
+    }
+
+    /**
      * Create an instance of {@link AddCampaignConversionGoalsRequest }
      * 
      * @return
@@ -6584,6 +7429,1846 @@ public class ObjectFactory {
      */
     public DeleteCampaignConversionGoalsResponse createDeleteCampaignConversionGoalsResponse() {
         return new DeleteCampaignConversionGoalsResponse();
+    }
+
+    /**
+     * Create an instance of {@link AddDataExclusionsRequest }
+     * 
+     * @return
+     *     the new instance of {@link AddDataExclusionsRequest }
+     */
+    public AddDataExclusionsRequest createAddDataExclusionsRequest() {
+        return new AddDataExclusionsRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfDataExclusion }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfDataExclusion }
+     */
+    public ArrayOfDataExclusion createArrayOfDataExclusion() {
+        return new ArrayOfDataExclusion();
+    }
+
+    /**
+     * Create an instance of {@link DataExclusion }
+     * 
+     * @return
+     *     the new instance of {@link DataExclusion }
+     */
+    public DataExclusion createDataExclusion() {
+        return new DataExclusion();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfCampaignAssociation }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfCampaignAssociation }
+     */
+    public ArrayOfCampaignAssociation createArrayOfCampaignAssociation() {
+        return new ArrayOfCampaignAssociation();
+    }
+
+    /**
+     * Create an instance of {@link CampaignAssociation }
+     * 
+     * @return
+     *     the new instance of {@link CampaignAssociation }
+     */
+    public CampaignAssociation createCampaignAssociation() {
+        return new CampaignAssociation();
+    }
+
+    /**
+     * Create an instance of {@link AddDataExclusionsResponse }
+     * 
+     * @return
+     *     the new instance of {@link AddDataExclusionsResponse }
+     */
+    public AddDataExclusionsResponse createAddDataExclusionsResponse() {
+        return new AddDataExclusionsResponse();
+    }
+
+    /**
+     * Create an instance of {@link UpdateDataExclusionsRequest }
+     * 
+     * @return
+     *     the new instance of {@link UpdateDataExclusionsRequest }
+     */
+    public UpdateDataExclusionsRequest createUpdateDataExclusionsRequest() {
+        return new UpdateDataExclusionsRequest();
+    }
+
+    /**
+     * Create an instance of {@link UpdateDataExclusionsResponse }
+     * 
+     * @return
+     *     the new instance of {@link UpdateDataExclusionsResponse }
+     */
+    public UpdateDataExclusionsResponse createUpdateDataExclusionsResponse() {
+        return new UpdateDataExclusionsResponse();
+    }
+
+    /**
+     * Create an instance of {@link DeleteDataExclusionsRequest }
+     * 
+     * @return
+     *     the new instance of {@link DeleteDataExclusionsRequest }
+     */
+    public DeleteDataExclusionsRequest createDeleteDataExclusionsRequest() {
+        return new DeleteDataExclusionsRequest();
+    }
+
+    /**
+     * Create an instance of {@link DeleteDataExclusionsResponse }
+     * 
+     * @return
+     *     the new instance of {@link DeleteDataExclusionsResponse }
+     */
+    public DeleteDataExclusionsResponse createDeleteDataExclusionsResponse() {
+        return new DeleteDataExclusionsResponse();
+    }
+
+    /**
+     * Create an instance of {@link GetDataExclusionsByIdsRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetDataExclusionsByIdsRequest }
+     */
+    public GetDataExclusionsByIdsRequest createGetDataExclusionsByIdsRequest() {
+        return new GetDataExclusionsByIdsRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetDataExclusionsByIdsResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetDataExclusionsByIdsResponse }
+     */
+    public GetDataExclusionsByIdsResponse createGetDataExclusionsByIdsResponse() {
+        return new GetDataExclusionsByIdsResponse();
+    }
+
+    /**
+     * Create an instance of {@link GetDataExclusionsByAccountIdRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetDataExclusionsByAccountIdRequest }
+     */
+    public GetDataExclusionsByAccountIdRequest createGetDataExclusionsByAccountIdRequest() {
+        return new GetDataExclusionsByAccountIdRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetDataExclusionsByAccountIdResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetDataExclusionsByAccountIdResponse }
+     */
+    public GetDataExclusionsByAccountIdResponse createGetDataExclusionsByAccountIdResponse() {
+        return new GetDataExclusionsByAccountIdResponse();
+    }
+
+    /**
+     * Create an instance of {@link AddSeasonalityAdjustmentsRequest }
+     * 
+     * @return
+     *     the new instance of {@link AddSeasonalityAdjustmentsRequest }
+     */
+    public AddSeasonalityAdjustmentsRequest createAddSeasonalityAdjustmentsRequest() {
+        return new AddSeasonalityAdjustmentsRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfSeasonalityAdjustment }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfSeasonalityAdjustment }
+     */
+    public ArrayOfSeasonalityAdjustment createArrayOfSeasonalityAdjustment() {
+        return new ArrayOfSeasonalityAdjustment();
+    }
+
+    /**
+     * Create an instance of {@link SeasonalityAdjustment }
+     * 
+     * @return
+     *     the new instance of {@link SeasonalityAdjustment }
+     */
+    public SeasonalityAdjustment createSeasonalityAdjustment() {
+        return new SeasonalityAdjustment();
+    }
+
+    /**
+     * Create an instance of {@link AddSeasonalityAdjustmentsResponse }
+     * 
+     * @return
+     *     the new instance of {@link AddSeasonalityAdjustmentsResponse }
+     */
+    public AddSeasonalityAdjustmentsResponse createAddSeasonalityAdjustmentsResponse() {
+        return new AddSeasonalityAdjustmentsResponse();
+    }
+
+    /**
+     * Create an instance of {@link UpdateSeasonalityAdjustmentsRequest }
+     * 
+     * @return
+     *     the new instance of {@link UpdateSeasonalityAdjustmentsRequest }
+     */
+    public UpdateSeasonalityAdjustmentsRequest createUpdateSeasonalityAdjustmentsRequest() {
+        return new UpdateSeasonalityAdjustmentsRequest();
+    }
+
+    /**
+     * Create an instance of {@link UpdateSeasonalityAdjustmentsResponse }
+     * 
+     * @return
+     *     the new instance of {@link UpdateSeasonalityAdjustmentsResponse }
+     */
+    public UpdateSeasonalityAdjustmentsResponse createUpdateSeasonalityAdjustmentsResponse() {
+        return new UpdateSeasonalityAdjustmentsResponse();
+    }
+
+    /**
+     * Create an instance of {@link DeleteSeasonalityAdjustmentsRequest }
+     * 
+     * @return
+     *     the new instance of {@link DeleteSeasonalityAdjustmentsRequest }
+     */
+    public DeleteSeasonalityAdjustmentsRequest createDeleteSeasonalityAdjustmentsRequest() {
+        return new DeleteSeasonalityAdjustmentsRequest();
+    }
+
+    /**
+     * Create an instance of {@link DeleteSeasonalityAdjustmentsResponse }
+     * 
+     * @return
+     *     the new instance of {@link DeleteSeasonalityAdjustmentsResponse }
+     */
+    public DeleteSeasonalityAdjustmentsResponse createDeleteSeasonalityAdjustmentsResponse() {
+        return new DeleteSeasonalityAdjustmentsResponse();
+    }
+
+    /**
+     * Create an instance of {@link GetSeasonalityAdjustmentsByIdsRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetSeasonalityAdjustmentsByIdsRequest }
+     */
+    public GetSeasonalityAdjustmentsByIdsRequest createGetSeasonalityAdjustmentsByIdsRequest() {
+        return new GetSeasonalityAdjustmentsByIdsRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetSeasonalityAdjustmentsByIdsResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetSeasonalityAdjustmentsByIdsResponse }
+     */
+    public GetSeasonalityAdjustmentsByIdsResponse createGetSeasonalityAdjustmentsByIdsResponse() {
+        return new GetSeasonalityAdjustmentsByIdsResponse();
+    }
+
+    /**
+     * Create an instance of {@link GetSeasonalityAdjustmentsByAccountIdRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetSeasonalityAdjustmentsByAccountIdRequest }
+     */
+    public GetSeasonalityAdjustmentsByAccountIdRequest createGetSeasonalityAdjustmentsByAccountIdRequest() {
+        return new GetSeasonalityAdjustmentsByAccountIdRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetSeasonalityAdjustmentsByAccountIdResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetSeasonalityAdjustmentsByAccountIdResponse }
+     */
+    public GetSeasonalityAdjustmentsByAccountIdResponse createGetSeasonalityAdjustmentsByAccountIdResponse() {
+        return new GetSeasonalityAdjustmentsByAccountIdResponse();
+    }
+
+    /**
+     * Create an instance of {@link CreateAssetGroupRecommendationRequest }
+     * 
+     * @return
+     *     the new instance of {@link CreateAssetGroupRecommendationRequest }
+     */
+    public CreateAssetGroupRecommendationRequest createCreateAssetGroupRecommendationRequest() {
+        return new CreateAssetGroupRecommendationRequest();
+    }
+
+    /**
+     * Create an instance of {@link CreateAssetGroupRecommendationResponse }
+     * 
+     * @return
+     *     the new instance of {@link CreateAssetGroupRecommendationResponse }
+     */
+    public CreateAssetGroupRecommendationResponse createCreateAssetGroupRecommendationResponse() {
+        return new CreateAssetGroupRecommendationResponse();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAdRecommendationImageSuggestion }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAdRecommendationImageSuggestion }
+     */
+    public ArrayOfAdRecommendationImageSuggestion createArrayOfAdRecommendationImageSuggestion() {
+        return new ArrayOfAdRecommendationImageSuggestion();
+    }
+
+    /**
+     * Create an instance of {@link AdRecommendationImageSuggestion }
+     * 
+     * @return
+     *     the new instance of {@link AdRecommendationImageSuggestion }
+     */
+    public AdRecommendationImageSuggestion createAdRecommendationImageSuggestion() {
+        return new AdRecommendationImageSuggestion();
+    }
+
+    /**
+     * Create an instance of {@link AdRecommendationImageSuggestionMetadata }
+     * 
+     * @return
+     *     the new instance of {@link AdRecommendationImageSuggestionMetadata }
+     */
+    public AdRecommendationImageSuggestionMetadata createAdRecommendationImageSuggestionMetadata() {
+        return new AdRecommendationImageSuggestionMetadata();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAdRecommendationCustomizedProperty }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAdRecommendationCustomizedProperty }
+     */
+    public ArrayOfAdRecommendationCustomizedProperty createArrayOfAdRecommendationCustomizedProperty() {
+        return new ArrayOfAdRecommendationCustomizedProperty();
+    }
+
+    /**
+     * Create an instance of {@link AdRecommendationCustomizedProperty }
+     * 
+     * @return
+     *     the new instance of {@link AdRecommendationCustomizedProperty }
+     */
+    public AdRecommendationCustomizedProperty createAdRecommendationCustomizedProperty() {
+        return new AdRecommendationCustomizedProperty();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAdRecommendationImageAssetProperty }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAdRecommendationImageAssetProperty }
+     */
+    public ArrayOfAdRecommendationImageAssetProperty createArrayOfAdRecommendationImageAssetProperty() {
+        return new ArrayOfAdRecommendationImageAssetProperty();
+    }
+
+    /**
+     * Create an instance of {@link AdRecommendationImageAssetProperty }
+     * 
+     * @return
+     *     the new instance of {@link AdRecommendationImageAssetProperty }
+     */
+    public AdRecommendationImageAssetProperty createAdRecommendationImageAssetProperty() {
+        return new AdRecommendationImageAssetProperty();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAdRecommendationTextAssetProperty }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAdRecommendationTextAssetProperty }
+     */
+    public ArrayOfAdRecommendationTextAssetProperty createArrayOfAdRecommendationTextAssetProperty() {
+        return new ArrayOfAdRecommendationTextAssetProperty();
+    }
+
+    /**
+     * Create an instance of {@link AdRecommendationTextAssetProperty }
+     * 
+     * @return
+     *     the new instance of {@link AdRecommendationTextAssetProperty }
+     */
+    public AdRecommendationTextAssetProperty createAdRecommendationTextAssetProperty() {
+        return new AdRecommendationTextAssetProperty();
+    }
+
+    /**
+     * Create an instance of {@link CreateResponsiveAdRecommendationRequest }
+     * 
+     * @return
+     *     the new instance of {@link CreateResponsiveAdRecommendationRequest }
+     */
+    public CreateResponsiveAdRecommendationRequest createCreateResponsiveAdRecommendationRequest() {
+        return new CreateResponsiveAdRecommendationRequest();
+    }
+
+    /**
+     * Create an instance of {@link CreateResponsiveAdRecommendationResponse }
+     * 
+     * @return
+     *     the new instance of {@link CreateResponsiveAdRecommendationResponse }
+     */
+    public CreateResponsiveAdRecommendationResponse createCreateResponsiveAdRecommendationResponse() {
+        return new CreateResponsiveAdRecommendationResponse();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAdRecommendationVideoSuggestion }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAdRecommendationVideoSuggestion }
+     */
+    public ArrayOfAdRecommendationVideoSuggestion createArrayOfAdRecommendationVideoSuggestion() {
+        return new ArrayOfAdRecommendationVideoSuggestion();
+    }
+
+    /**
+     * Create an instance of {@link AdRecommendationJobInfo }
+     * 
+     * @return
+     *     the new instance of {@link AdRecommendationJobInfo }
+     */
+    public AdRecommendationJobInfo createAdRecommendationJobInfo() {
+        return new AdRecommendationJobInfo();
+    }
+
+    /**
+     * Create an instance of {@link AdRecommendationVideoSuggestion }
+     * 
+     * @return
+     *     the new instance of {@link AdRecommendationVideoSuggestion }
+     */
+    public AdRecommendationVideoSuggestion createAdRecommendationVideoSuggestion() {
+        return new AdRecommendationVideoSuggestion();
+    }
+
+    /**
+     * Create an instance of {@link CreateResponsiveSearchAdRecommendationRequest }
+     * 
+     * @return
+     *     the new instance of {@link CreateResponsiveSearchAdRecommendationRequest }
+     */
+    public CreateResponsiveSearchAdRecommendationRequest createCreateResponsiveSearchAdRecommendationRequest() {
+        return new CreateResponsiveSearchAdRecommendationRequest();
+    }
+
+    /**
+     * Create an instance of {@link CreateResponsiveSearchAdRecommendationResponse }
+     * 
+     * @return
+     *     the new instance of {@link CreateResponsiveSearchAdRecommendationResponse }
+     */
+    public CreateResponsiveSearchAdRecommendationResponse createCreateResponsiveSearchAdRecommendationResponse() {
+        return new CreateResponsiveSearchAdRecommendationResponse();
+    }
+
+    /**
+     * Create an instance of {@link RefineAssetGroupRecommendationRequest }
+     * 
+     * @return
+     *     the new instance of {@link RefineAssetGroupRecommendationRequest }
+     */
+    public RefineAssetGroupRecommendationRequest createRefineAssetGroupRecommendationRequest() {
+        return new RefineAssetGroupRecommendationRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAdRecommendationTextRefineOperation }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAdRecommendationTextRefineOperation }
+     */
+    public ArrayOfAdRecommendationTextRefineOperation createArrayOfAdRecommendationTextRefineOperation() {
+        return new ArrayOfAdRecommendationTextRefineOperation();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAdRecommendationImageRefineOperation }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAdRecommendationImageRefineOperation }
+     */
+    public ArrayOfAdRecommendationImageRefineOperation createArrayOfAdRecommendationImageRefineOperation() {
+        return new ArrayOfAdRecommendationImageRefineOperation();
+    }
+
+    /**
+     * Create an instance of {@link AdRecommendationTextRefineOperation }
+     * 
+     * @return
+     *     the new instance of {@link AdRecommendationTextRefineOperation }
+     */
+    public AdRecommendationTextRefineOperation createAdRecommendationTextRefineOperation() {
+        return new AdRecommendationTextRefineOperation();
+    }
+
+    /**
+     * Create an instance of {@link AdRecommendationImageRefineOperation }
+     * 
+     * @return
+     *     the new instance of {@link AdRecommendationImageRefineOperation }
+     */
+    public AdRecommendationImageRefineOperation createAdRecommendationImageRefineOperation() {
+        return new AdRecommendationImageRefineOperation();
+    }
+
+    /**
+     * Create an instance of {@link RefineAssetGroupRecommendationResponse }
+     * 
+     * @return
+     *     the new instance of {@link RefineAssetGroupRecommendationResponse }
+     */
+    public RefineAssetGroupRecommendationResponse createRefineAssetGroupRecommendationResponse() {
+        return new RefineAssetGroupRecommendationResponse();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAdRecommendationTextRefineResult }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAdRecommendationTextRefineResult }
+     */
+    public ArrayOfAdRecommendationTextRefineResult createArrayOfAdRecommendationTextRefineResult() {
+        return new ArrayOfAdRecommendationTextRefineResult();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAdRecommendationMediaRefineResult }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAdRecommendationMediaRefineResult }
+     */
+    public ArrayOfAdRecommendationMediaRefineResult createArrayOfAdRecommendationMediaRefineResult() {
+        return new ArrayOfAdRecommendationMediaRefineResult();
+    }
+
+    /**
+     * Create an instance of {@link AdRecommendationTextRefineResult }
+     * 
+     * @return
+     *     the new instance of {@link AdRecommendationTextRefineResult }
+     */
+    public AdRecommendationTextRefineResult createAdRecommendationTextRefineResult() {
+        return new AdRecommendationTextRefineResult();
+    }
+
+    /**
+     * Create an instance of {@link AdRecommendationMediaRefineResult }
+     * 
+     * @return
+     *     the new instance of {@link AdRecommendationMediaRefineResult }
+     */
+    public AdRecommendationMediaRefineResult createAdRecommendationMediaRefineResult() {
+        return new AdRecommendationMediaRefineResult();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAdRecommendationRefinedMedia }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAdRecommendationRefinedMedia }
+     */
+    public ArrayOfAdRecommendationRefinedMedia createArrayOfAdRecommendationRefinedMedia() {
+        return new ArrayOfAdRecommendationRefinedMedia();
+    }
+
+    /**
+     * Create an instance of {@link AdRecommendationRefinedMedia }
+     * 
+     * @return
+     *     the new instance of {@link AdRecommendationRefinedMedia }
+     */
+    public AdRecommendationRefinedMedia createAdRecommendationRefinedMedia() {
+        return new AdRecommendationRefinedMedia();
+    }
+
+    /**
+     * Create an instance of {@link RefineResponsiveAdRecommendationRequest }
+     * 
+     * @return
+     *     the new instance of {@link RefineResponsiveAdRecommendationRequest }
+     */
+    public RefineResponsiveAdRecommendationRequest createRefineResponsiveAdRecommendationRequest() {
+        return new RefineResponsiveAdRecommendationRequest();
+    }
+
+    /**
+     * Create an instance of {@link RefineResponsiveAdRecommendationResponse }
+     * 
+     * @return
+     *     the new instance of {@link RefineResponsiveAdRecommendationResponse }
+     */
+    public RefineResponsiveAdRecommendationResponse createRefineResponsiveAdRecommendationResponse() {
+        return new RefineResponsiveAdRecommendationResponse();
+    }
+
+    /**
+     * Create an instance of {@link RefineResponsiveSearchAdRecommendationRequest }
+     * 
+     * @return
+     *     the new instance of {@link RefineResponsiveSearchAdRecommendationRequest }
+     */
+    public RefineResponsiveSearchAdRecommendationRequest createRefineResponsiveSearchAdRecommendationRequest() {
+        return new RefineResponsiveSearchAdRecommendationRequest();
+    }
+
+    /**
+     * Create an instance of {@link RefineResponsiveSearchAdRecommendationResponse }
+     * 
+     * @return
+     *     the new instance of {@link RefineResponsiveSearchAdRecommendationResponse }
+     */
+    public RefineResponsiveSearchAdRecommendationResponse createRefineResponsiveSearchAdRecommendationResponse() {
+        return new RefineResponsiveSearchAdRecommendationResponse();
+    }
+
+    /**
+     * Create an instance of {@link GetResponsiveAdRecommendationJobRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetResponsiveAdRecommendationJobRequest }
+     */
+    public GetResponsiveAdRecommendationJobRequest createGetResponsiveAdRecommendationJobRequest() {
+        return new GetResponsiveAdRecommendationJobRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetResponsiveAdRecommendationJobResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetResponsiveAdRecommendationJobResponse }
+     */
+    public GetResponsiveAdRecommendationJobResponse createGetResponsiveAdRecommendationJobResponse() {
+        return new GetResponsiveAdRecommendationJobResponse();
+    }
+
+    /**
+     * Create an instance of {@link UpdateConversionValueRulesRequest }
+     * 
+     * @return
+     *     the new instance of {@link UpdateConversionValueRulesRequest }
+     */
+    public UpdateConversionValueRulesRequest createUpdateConversionValueRulesRequest() {
+        return new UpdateConversionValueRulesRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfConversionValueRule }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfConversionValueRule }
+     */
+    public ArrayOfConversionValueRule createArrayOfConversionValueRule() {
+        return new ArrayOfConversionValueRule();
+    }
+
+    /**
+     * Create an instance of {@link ConversionValueRule }
+     * 
+     * @return
+     *     the new instance of {@link ConversionValueRule }
+     */
+    public ConversionValueRule createConversionValueRule() {
+        return new ConversionValueRule();
+    }
+
+    /**
+     * Create an instance of {@link AudienceCondition }
+     * 
+     * @return
+     *     the new instance of {@link AudienceCondition }
+     */
+    public AudienceCondition createAudienceCondition() {
+        return new AudienceCondition();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAudienceConditionItem }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAudienceConditionItem }
+     */
+    public ArrayOfAudienceConditionItem createArrayOfAudienceConditionItem() {
+        return new ArrayOfAudienceConditionItem();
+    }
+
+    /**
+     * Create an instance of {@link AudienceConditionItem }
+     * 
+     * @return
+     *     the new instance of {@link AudienceConditionItem }
+     */
+    public AudienceConditionItem createAudienceConditionItem() {
+        return new AudienceConditionItem();
+    }
+
+    /**
+     * Create an instance of {@link DeviceCondition }
+     * 
+     * @return
+     *     the new instance of {@link DeviceCondition }
+     */
+    public DeviceCondition createDeviceCondition() {
+        return new DeviceCondition();
+    }
+
+    /**
+     * Create an instance of {@link LocationCondition }
+     * 
+     * @return
+     *     the new instance of {@link LocationCondition }
+     */
+    public LocationCondition createLocationCondition() {
+        return new LocationCondition();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfLocationConditionItem }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfLocationConditionItem }
+     */
+    public ArrayOfLocationConditionItem createArrayOfLocationConditionItem() {
+        return new ArrayOfLocationConditionItem();
+    }
+
+    /**
+     * Create an instance of {@link LocationConditionItem }
+     * 
+     * @return
+     *     the new instance of {@link LocationConditionItem }
+     */
+    public LocationConditionItem createLocationConditionItem() {
+        return new LocationConditionItem();
+    }
+
+    /**
+     * Create an instance of {@link UpdateConversionValueRulesResponse }
+     * 
+     * @return
+     *     the new instance of {@link UpdateConversionValueRulesResponse }
+     */
+    public UpdateConversionValueRulesResponse createUpdateConversionValueRulesResponse() {
+        return new UpdateConversionValueRulesResponse();
+    }
+
+    /**
+     * Create an instance of {@link UpdateConversionValueRulesStatusRequest }
+     * 
+     * @return
+     *     the new instance of {@link UpdateConversionValueRulesStatusRequest }
+     */
+    public UpdateConversionValueRulesStatusRequest createUpdateConversionValueRulesStatusRequest() {
+        return new UpdateConversionValueRulesStatusRequest();
+    }
+
+    /**
+     * Create an instance of {@link UpdateConversionValueRulesStatusResponse }
+     * 
+     * @return
+     *     the new instance of {@link UpdateConversionValueRulesStatusResponse }
+     */
+    public UpdateConversionValueRulesStatusResponse createUpdateConversionValueRulesStatusResponse() {
+        return new UpdateConversionValueRulesStatusResponse();
+    }
+
+    /**
+     * Create an instance of {@link AddConversionValueRulesRequest }
+     * 
+     * @return
+     *     the new instance of {@link AddConversionValueRulesRequest }
+     */
+    public AddConversionValueRulesRequest createAddConversionValueRulesRequest() {
+        return new AddConversionValueRulesRequest();
+    }
+
+    /**
+     * Create an instance of {@link AddConversionValueRulesResponse }
+     * 
+     * @return
+     *     the new instance of {@link AddConversionValueRulesResponse }
+     */
+    public AddConversionValueRulesResponse createAddConversionValueRulesResponse() {
+        return new AddConversionValueRulesResponse();
+    }
+
+    /**
+     * Create an instance of {@link GetConversionValueRulesByAccountIdRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetConversionValueRulesByAccountIdRequest }
+     */
+    public GetConversionValueRulesByAccountIdRequest createGetConversionValueRulesByAccountIdRequest() {
+        return new GetConversionValueRulesByAccountIdRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetConversionValueRulesByAccountIdResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetConversionValueRulesByAccountIdResponse }
+     */
+    public GetConversionValueRulesByAccountIdResponse createGetConversionValueRulesByAccountIdResponse() {
+        return new GetConversionValueRulesByAccountIdResponse();
+    }
+
+    /**
+     * Create an instance of {@link GetConversionValueRulesByIdsRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetConversionValueRulesByIdsRequest }
+     */
+    public GetConversionValueRulesByIdsRequest createGetConversionValueRulesByIdsRequest() {
+        return new GetConversionValueRulesByIdsRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetConversionValueRulesByIdsResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetConversionValueRulesByIdsResponse }
+     */
+    public GetConversionValueRulesByIdsResponse createGetConversionValueRulesByIdsResponse() {
+        return new GetConversionValueRulesByIdsResponse();
+    }
+
+    /**
+     * Create an instance of {@link AddBrandKitsRequest }
+     * 
+     * @return
+     *     the new instance of {@link AddBrandKitsRequest }
+     */
+    public AddBrandKitsRequest createAddBrandKitsRequest() {
+        return new AddBrandKitsRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfBrandKit }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfBrandKit }
+     */
+    public ArrayOfBrandKit createArrayOfBrandKit() {
+        return new ArrayOfBrandKit();
+    }
+
+    /**
+     * Create an instance of {@link BrandKit }
+     * 
+     * @return
+     *     the new instance of {@link BrandKit }
+     */
+    public BrandKit createBrandKit() {
+        return new BrandKit();
+    }
+
+    /**
+     * Create an instance of {@link BrandVoice }
+     * 
+     * @return
+     *     the new instance of {@link BrandVoice }
+     */
+    public BrandVoice createBrandVoice() {
+        return new BrandVoice();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfBrandKitFont }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfBrandKitFont }
+     */
+    public ArrayOfBrandKitFont createArrayOfBrandKitFont() {
+        return new ArrayOfBrandKitFont();
+    }
+
+    /**
+     * Create an instance of {@link BrandKitFont }
+     * 
+     * @return
+     *     the new instance of {@link BrandKitFont }
+     */
+    public BrandKitFont createBrandKitFont() {
+        return new BrandKitFont();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfBrandKitImage }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfBrandKitImage }
+     */
+    public ArrayOfBrandKitImage createArrayOfBrandKitImage() {
+        return new ArrayOfBrandKitImage();
+    }
+
+    /**
+     * Create an instance of {@link BrandKitImage }
+     * 
+     * @return
+     *     the new instance of {@link BrandKitImage }
+     */
+    public BrandKitImage createBrandKitImage() {
+        return new BrandKitImage();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfBrandKitPalette }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfBrandKitPalette }
+     */
+    public ArrayOfBrandKitPalette createArrayOfBrandKitPalette() {
+        return new ArrayOfBrandKitPalette();
+    }
+
+    /**
+     * Create an instance of {@link BrandKitPalette }
+     * 
+     * @return
+     *     the new instance of {@link BrandKitPalette }
+     */
+    public BrandKitPalette createBrandKitPalette() {
+        return new BrandKitPalette();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfBrandKitColor }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfBrandKitColor }
+     */
+    public ArrayOfBrandKitColor createArrayOfBrandKitColor() {
+        return new ArrayOfBrandKitColor();
+    }
+
+    /**
+     * Create an instance of {@link BrandKitColor }
+     * 
+     * @return
+     *     the new instance of {@link BrandKitColor }
+     */
+    public BrandKitColor createBrandKitColor() {
+        return new BrandKitColor();
+    }
+
+    /**
+     * Create an instance of {@link AddBrandKitsResponse }
+     * 
+     * @return
+     *     the new instance of {@link AddBrandKitsResponse }
+     */
+    public AddBrandKitsResponse createAddBrandKitsResponse() {
+        return new AddBrandKitsResponse();
+    }
+
+    /**
+     * Create an instance of {@link UpdateBrandKitsRequest }
+     * 
+     * @return
+     *     the new instance of {@link UpdateBrandKitsRequest }
+     */
+    public UpdateBrandKitsRequest createUpdateBrandKitsRequest() {
+        return new UpdateBrandKitsRequest();
+    }
+
+    /**
+     * Create an instance of {@link UpdateBrandKitsResponse }
+     * 
+     * @return
+     *     the new instance of {@link UpdateBrandKitsResponse }
+     */
+    public UpdateBrandKitsResponse createUpdateBrandKitsResponse() {
+        return new UpdateBrandKitsResponse();
+    }
+
+    /**
+     * Create an instance of {@link DeleteBrandKitsRequest }
+     * 
+     * @return
+     *     the new instance of {@link DeleteBrandKitsRequest }
+     */
+    public DeleteBrandKitsRequest createDeleteBrandKitsRequest() {
+        return new DeleteBrandKitsRequest();
+    }
+
+    /**
+     * Create an instance of {@link DeleteBrandKitsResponse }
+     * 
+     * @return
+     *     the new instance of {@link DeleteBrandKitsResponse }
+     */
+    public DeleteBrandKitsResponse createDeleteBrandKitsResponse() {
+        return new DeleteBrandKitsResponse();
+    }
+
+    /**
+     * Create an instance of {@link CreateBrandKitRecommendationRequest }
+     * 
+     * @return
+     *     the new instance of {@link CreateBrandKitRecommendationRequest }
+     */
+    public CreateBrandKitRecommendationRequest createCreateBrandKitRecommendationRequest() {
+        return new CreateBrandKitRecommendationRequest();
+    }
+
+    /**
+     * Create an instance of {@link CreateBrandKitRecommendationResponse }
+     * 
+     * @return
+     *     the new instance of {@link CreateBrandKitRecommendationResponse }
+     */
+    public CreateBrandKitRecommendationResponse createCreateBrandKitRecommendationResponse() {
+        return new CreateBrandKitRecommendationResponse();
+    }
+
+    /**
+     * Create an instance of {@link AddNewCustomerAcquisitionGoalsRequest }
+     * 
+     * @return
+     *     the new instance of {@link AddNewCustomerAcquisitionGoalsRequest }
+     */
+    public AddNewCustomerAcquisitionGoalsRequest createAddNewCustomerAcquisitionGoalsRequest() {
+        return new AddNewCustomerAcquisitionGoalsRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfNewCustomerAcquisitionGoal }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfNewCustomerAcquisitionGoal }
+     */
+    public ArrayOfNewCustomerAcquisitionGoal createArrayOfNewCustomerAcquisitionGoal() {
+        return new ArrayOfNewCustomerAcquisitionGoal();
+    }
+
+    /**
+     * Create an instance of {@link NewCustomerAcquisitionGoal }
+     * 
+     * @return
+     *     the new instance of {@link NewCustomerAcquisitionGoal }
+     */
+    public NewCustomerAcquisitionGoal createNewCustomerAcquisitionGoal() {
+        return new NewCustomerAcquisitionGoal();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAudienceIdName }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAudienceIdName }
+     */
+    public ArrayOfAudienceIdName createArrayOfAudienceIdName() {
+        return new ArrayOfAudienceIdName();
+    }
+
+    /**
+     * Create an instance of {@link AudienceIdName }
+     * 
+     * @return
+     *     the new instance of {@link AudienceIdName }
+     */
+    public AudienceIdName createAudienceIdName() {
+        return new AudienceIdName();
+    }
+
+    /**
+     * Create an instance of {@link AddNewCustomerAcquisitionGoalsResponse }
+     * 
+     * @return
+     *     the new instance of {@link AddNewCustomerAcquisitionGoalsResponse }
+     */
+    public AddNewCustomerAcquisitionGoalsResponse createAddNewCustomerAcquisitionGoalsResponse() {
+        return new AddNewCustomerAcquisitionGoalsResponse();
+    }
+
+    /**
+     * Create an instance of {@link UpdateNewCustomerAcquisitionGoalsRequest }
+     * 
+     * @return
+     *     the new instance of {@link UpdateNewCustomerAcquisitionGoalsRequest }
+     */
+    public UpdateNewCustomerAcquisitionGoalsRequest createUpdateNewCustomerAcquisitionGoalsRequest() {
+        return new UpdateNewCustomerAcquisitionGoalsRequest();
+    }
+
+    /**
+     * Create an instance of {@link UpdateNewCustomerAcquisitionGoalsResponse }
+     * 
+     * @return
+     *     the new instance of {@link UpdateNewCustomerAcquisitionGoalsResponse }
+     */
+    public UpdateNewCustomerAcquisitionGoalsResponse createUpdateNewCustomerAcquisitionGoalsResponse() {
+        return new UpdateNewCustomerAcquisitionGoalsResponse();
+    }
+
+    /**
+     * Create an instance of {@link GetNewCustomerAcquisitionGoalsByAccountIdRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetNewCustomerAcquisitionGoalsByAccountIdRequest }
+     */
+    public GetNewCustomerAcquisitionGoalsByAccountIdRequest createGetNewCustomerAcquisitionGoalsByAccountIdRequest() {
+        return new GetNewCustomerAcquisitionGoalsByAccountIdRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetNewCustomerAcquisitionGoalsByAccountIdResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetNewCustomerAcquisitionGoalsByAccountIdResponse }
+     */
+    public GetNewCustomerAcquisitionGoalsByAccountIdResponse createGetNewCustomerAcquisitionGoalsByAccountIdResponse() {
+        return new GetNewCustomerAcquisitionGoalsByAccountIdResponse();
+    }
+
+    /**
+     * Create an instance of {@link GetBrandKitsByAccountIdRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetBrandKitsByAccountIdRequest }
+     */
+    public GetBrandKitsByAccountIdRequest createGetBrandKitsByAccountIdRequest() {
+        return new GetBrandKitsByAccountIdRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetBrandKitsByAccountIdResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetBrandKitsByAccountIdResponse }
+     */
+    public GetBrandKitsByAccountIdResponse createGetBrandKitsByAccountIdResponse() {
+        return new GetBrandKitsByAccountIdResponse();
+    }
+
+    /**
+     * Create an instance of {@link GetBrandKitsByIdsRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetBrandKitsByIdsRequest }
+     */
+    public GetBrandKitsByIdsRequest createGetBrandKitsByIdsRequest() {
+        return new GetBrandKitsByIdsRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetBrandKitsByIdsResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetBrandKitsByIdsResponse }
+     */
+    public GetBrandKitsByIdsResponse createGetBrandKitsByIdsResponse() {
+        return new GetBrandKitsByIdsResponse();
+    }
+
+    /**
+     * Create an instance of {@link GetClipchampTemplatesRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetClipchampTemplatesRequest }
+     */
+    public GetClipchampTemplatesRequest createGetClipchampTemplatesRequest() {
+        return new GetClipchampTemplatesRequest();
+    }
+
+    /**
+     * Create an instance of {@link VideoTemplateFilter }
+     * 
+     * @return
+     *     the new instance of {@link VideoTemplateFilter }
+     */
+    public VideoTemplateFilter createVideoTemplateFilter() {
+        return new VideoTemplateFilter();
+    }
+
+    /**
+     * Create an instance of {@link GetClipchampTemplatesResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetClipchampTemplatesResponse }
+     */
+    public GetClipchampTemplatesResponse createGetClipchampTemplatesResponse() {
+        return new GetClipchampTemplatesResponse();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfClipchampTemplateInfo }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfClipchampTemplateInfo }
+     */
+    public ArrayOfClipchampTemplateInfo createArrayOfClipchampTemplateInfo() {
+        return new ArrayOfClipchampTemplateInfo();
+    }
+
+    /**
+     * Create an instance of {@link ClipchampTemplateInfo }
+     * 
+     * @return
+     *     the new instance of {@link ClipchampTemplateInfo }
+     */
+    public ClipchampTemplateInfo createClipchampTemplateInfo() {
+        return new ClipchampTemplateInfo();
+    }
+
+    /**
+     * Create an instance of {@link GetSupportedClipchampAudioRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetSupportedClipchampAudioRequest }
+     */
+    public GetSupportedClipchampAudioRequest createGetSupportedClipchampAudioRequest() {
+        return new GetSupportedClipchampAudioRequest();
+    }
+
+    /**
+     * Create an instance of {@link AudioFilter }
+     * 
+     * @return
+     *     the new instance of {@link AudioFilter }
+     */
+    public AudioFilter createAudioFilter() {
+        return new AudioFilter();
+    }
+
+    /**
+     * Create an instance of {@link GetSupportedClipchampAudioResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetSupportedClipchampAudioResponse }
+     */
+    public GetSupportedClipchampAudioResponse createGetSupportedClipchampAudioResponse() {
+        return new GetSupportedClipchampAudioResponse();
+    }
+
+    /**
+     * Create an instance of {@link SupportedClipchampAudioData }
+     * 
+     * @return
+     *     the new instance of {@link SupportedClipchampAudioData }
+     */
+    public SupportedClipchampAudioData createSupportedClipchampAudioData() {
+        return new SupportedClipchampAudioData();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfSupportedClipchampAudio }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfSupportedClipchampAudio }
+     */
+    public ArrayOfSupportedClipchampAudio createArrayOfSupportedClipchampAudio() {
+        return new ArrayOfSupportedClipchampAudio();
+    }
+
+    /**
+     * Create an instance of {@link SupportedClipchampAudio }
+     * 
+     * @return
+     *     the new instance of {@link SupportedClipchampAudio }
+     */
+    public SupportedClipchampAudio createSupportedClipchampAudio() {
+        return new SupportedClipchampAudio();
+    }
+
+    /**
+     * Create an instance of {@link GetSupportedFontsRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetSupportedFontsRequest }
+     */
+    public GetSupportedFontsRequest createGetSupportedFontsRequest() {
+        return new GetSupportedFontsRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetSupportedFontsResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetSupportedFontsResponse }
+     */
+    public GetSupportedFontsResponse createGetSupportedFontsResponse() {
+        return new GetSupportedFontsResponse();
+    }
+
+    /**
+     * Create an instance of {@link SupportedFontsData }
+     * 
+     * @return
+     *     the new instance of {@link SupportedFontsData }
+     */
+    public SupportedFontsData createSupportedFontsData() {
+        return new SupportedFontsData();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfSupportedFont }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfSupportedFont }
+     */
+    public ArrayOfSupportedFont createArrayOfSupportedFont() {
+        return new ArrayOfSupportedFont();
+    }
+
+    /**
+     * Create an instance of {@link SupportedFont }
+     * 
+     * @return
+     *     the new instance of {@link SupportedFont }
+     */
+    public SupportedFont createSupportedFont() {
+        return new SupportedFont();
+    }
+
+    /**
+     * Create an instance of {@link GetHealthCheckRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetHealthCheckRequest }
+     */
+    public GetHealthCheckRequest createGetHealthCheckRequest() {
+        return new GetHealthCheckRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfHealthCheckEntity }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfHealthCheckEntity }
+     */
+    public ArrayOfHealthCheckEntity createArrayOfHealthCheckEntity() {
+        return new ArrayOfHealthCheckEntity();
+    }
+
+    /**
+     * Create an instance of {@link HealthCheckEntity }
+     * 
+     * @return
+     *     the new instance of {@link HealthCheckEntity }
+     */
+    public HealthCheckEntity createHealthCheckEntity() {
+        return new HealthCheckEntity();
+    }
+
+    /**
+     * Create an instance of {@link GetHealthCheckResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetHealthCheckResponse }
+     */
+    public GetHealthCheckResponse createGetHealthCheckResponse() {
+        return new GetHealthCheckResponse();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfHealthCheckMetadata }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfHealthCheckMetadata }
+     */
+    public ArrayOfHealthCheckMetadata createArrayOfHealthCheckMetadata() {
+        return new ArrayOfHealthCheckMetadata();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfHealthCheckData }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfHealthCheckData }
+     */
+    public ArrayOfHealthCheckData createArrayOfHealthCheckData() {
+        return new ArrayOfHealthCheckData();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfHealthCheckError }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfHealthCheckError }
+     */
+    public ArrayOfHealthCheckError createArrayOfHealthCheckError() {
+        return new ArrayOfHealthCheckError();
+    }
+
+    /**
+     * Create an instance of {@link HealthCheckMetadata }
+     * 
+     * @return
+     *     the new instance of {@link HealthCheckMetadata }
+     */
+    public HealthCheckMetadata createHealthCheckMetadata() {
+        return new HealthCheckMetadata();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfHealthCheckColumnMetadata }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfHealthCheckColumnMetadata }
+     */
+    public ArrayOfHealthCheckColumnMetadata createArrayOfHealthCheckColumnMetadata() {
+        return new ArrayOfHealthCheckColumnMetadata();
+    }
+
+    /**
+     * Create an instance of {@link HealthCheckColumnMetadata }
+     * 
+     * @return
+     *     the new instance of {@link HealthCheckColumnMetadata }
+     */
+    public HealthCheckColumnMetadata createHealthCheckColumnMetadata() {
+        return new HealthCheckColumnMetadata();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfHealthCheckActionLinkMetadata }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfHealthCheckActionLinkMetadata }
+     */
+    public ArrayOfHealthCheckActionLinkMetadata createArrayOfHealthCheckActionLinkMetadata() {
+        return new ArrayOfHealthCheckActionLinkMetadata();
+    }
+
+    /**
+     * Create an instance of {@link HealthCheckActionLinkMetadata }
+     * 
+     * @return
+     *     the new instance of {@link HealthCheckActionLinkMetadata }
+     */
+    public HealthCheckActionLinkMetadata createHealthCheckActionLinkMetadata() {
+        return new HealthCheckActionLinkMetadata();
+    }
+
+    /**
+     * Create an instance of {@link HealthCheckData }
+     * 
+     * @return
+     *     the new instance of {@link HealthCheckData }
+     */
+    public HealthCheckData createHealthCheckData() {
+        return new HealthCheckData();
+    }
+
+    /**
+     * Create an instance of {@link HealthCheckSubEntityData }
+     * 
+     * @return
+     *     the new instance of {@link HealthCheckSubEntityData }
+     */
+    public HealthCheckSubEntityData createHealthCheckSubEntityData() {
+        return new HealthCheckSubEntityData();
+    }
+
+    /**
+     * Create an instance of {@link HealthCheckError }
+     * 
+     * @return
+     *     the new instance of {@link HealthCheckError }
+     */
+    public HealthCheckError createHealthCheckError() {
+        return new HealthCheckError();
+    }
+
+    /**
+     * Create an instance of {@link GetDiagnosticsRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetDiagnosticsRequest }
+     */
+    public GetDiagnosticsRequest createGetDiagnosticsRequest() {
+        return new GetDiagnosticsRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfDiagnosticsEntity }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfDiagnosticsEntity }
+     */
+    public ArrayOfDiagnosticsEntity createArrayOfDiagnosticsEntity() {
+        return new ArrayOfDiagnosticsEntity();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfDiagnosticsFilter }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfDiagnosticsFilter }
+     */
+    public ArrayOfDiagnosticsFilter createArrayOfDiagnosticsFilter() {
+        return new ArrayOfDiagnosticsFilter();
+    }
+
+    /**
+     * Create an instance of {@link DiagnosticsSettings }
+     * 
+     * @return
+     *     the new instance of {@link DiagnosticsSettings }
+     */
+    public DiagnosticsSettings createDiagnosticsSettings() {
+        return new DiagnosticsSettings();
+    }
+
+    /**
+     * Create an instance of {@link DiagnosticsEntity }
+     * 
+     * @return
+     *     the new instance of {@link DiagnosticsEntity }
+     */
+    public DiagnosticsEntity createDiagnosticsEntity() {
+        return new DiagnosticsEntity();
+    }
+
+    /**
+     * Create an instance of {@link DiagnosticsFilter }
+     * 
+     * @return
+     *     the new instance of {@link DiagnosticsFilter }
+     */
+    public DiagnosticsFilter createDiagnosticsFilter() {
+        return new DiagnosticsFilter();
+    }
+
+    /**
+     * Create an instance of {@link GetDiagnosticsResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetDiagnosticsResponse }
+     */
+    public GetDiagnosticsResponse createGetDiagnosticsResponse() {
+        return new GetDiagnosticsResponse();
+    }
+
+    /**
+     * Create an instance of {@link DiagnosticsRequestStatus }
+     * 
+     * @return
+     *     the new instance of {@link DiagnosticsRequestStatus }
+     */
+    public DiagnosticsRequestStatus createDiagnosticsRequestStatus() {
+        return new DiagnosticsRequestStatus();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfEntityResult }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfEntityResult }
+     */
+    public ArrayOfEntityResult createArrayOfEntityResult() {
+        return new ArrayOfEntityResult();
+    }
+
+    /**
+     * Create an instance of {@link EntityResult }
+     * 
+     * @return
+     *     the new instance of {@link EntityResult }
+     */
+    public EntityResult createEntityResult() {
+        return new EntityResult();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfCategoryResult }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfCategoryResult }
+     */
+    public ArrayOfCategoryResult createArrayOfCategoryResult() {
+        return new ArrayOfCategoryResult();
+    }
+
+    /**
+     * Create an instance of {@link CategoryResult }
+     * 
+     * @return
+     *     the new instance of {@link CategoryResult }
+     */
+    public CategoryResult createCategoryResult() {
+        return new CategoryResult();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAuditPointResult }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAuditPointResult }
+     */
+    public ArrayOfAuditPointResult createArrayOfAuditPointResult() {
+        return new ArrayOfAuditPointResult();
+    }
+
+    /**
+     * Create an instance of {@link AuditPointResult }
+     * 
+     * @return
+     *     the new instance of {@link AuditPointResult }
+     */
+    public AuditPointResult createAuditPointResult() {
+        return new AuditPointResult();
+    }
+
+    /**
+     * Create an instance of {@link GetAnnotationOptOutRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetAnnotationOptOutRequest }
+     */
+    public GetAnnotationOptOutRequest createGetAnnotationOptOutRequest() {
+        return new GetAnnotationOptOutRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetAnnotationOptOutResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetAnnotationOptOutResponse }
+     */
+    public GetAnnotationOptOutResponse createGetAnnotationOptOutResponse() {
+        return new GetAnnotationOptOutResponse();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfAnnotationOptOut }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfAnnotationOptOut }
+     */
+    public ArrayOfAnnotationOptOut createArrayOfAnnotationOptOut() {
+        return new ArrayOfAnnotationOptOut();
+    }
+
+    /**
+     * Create an instance of {@link AnnotationOptOut }
+     * 
+     * @return
+     *     the new instance of {@link AnnotationOptOut }
+     */
+    public AnnotationOptOut createAnnotationOptOut() {
+        return new AnnotationOptOut();
+    }
+
+    /**
+     * Create an instance of {@link UpdateAnnotationOptOutRequest }
+     * 
+     * @return
+     *     the new instance of {@link UpdateAnnotationOptOutRequest }
+     */
+    public UpdateAnnotationOptOutRequest createUpdateAnnotationOptOutRequest() {
+        return new UpdateAnnotationOptOutRequest();
+    }
+
+    /**
+     * Create an instance of {@link UpdateAnnotationOptOutResponse }
+     * 
+     * @return
+     *     the new instance of {@link UpdateAnnotationOptOutResponse }
+     */
+    public UpdateAnnotationOptOutResponse createUpdateAnnotationOptOutResponse() {
+        return new UpdateAnnotationOptOutResponse();
+    }
+
+    /**
+     * Create an instance of {@link AddLinkedInSegmentsRequest }
+     * 
+     * @return
+     *     the new instance of {@link AddLinkedInSegmentsRequest }
+     */
+    public AddLinkedInSegmentsRequest createAddLinkedInSegmentsRequest() {
+        return new AddLinkedInSegmentsRequest();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfLinkedInSegment }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfLinkedInSegment }
+     */
+    public ArrayOfLinkedInSegment createArrayOfLinkedInSegment() {
+        return new ArrayOfLinkedInSegment();
+    }
+
+    /**
+     * Create an instance of {@link LinkedInSegment }
+     * 
+     * @return
+     *     the new instance of {@link LinkedInSegment }
+     */
+    public LinkedInSegment createLinkedInSegment() {
+        return new LinkedInSegment();
+    }
+
+    /**
+     * Create an instance of {@link CompanyList }
+     * 
+     * @return
+     *     the new instance of {@link CompanyList }
+     */
+    public CompanyList createCompanyList() {
+        return new CompanyList();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfCompanyName }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfCompanyName }
+     */
+    public ArrayOfCompanyName createArrayOfCompanyName() {
+        return new ArrayOfCompanyName();
+    }
+
+    /**
+     * Create an instance of {@link CompanyName }
+     * 
+     * @return
+     *     the new instance of {@link CompanyName }
+     */
+    public CompanyName createCompanyName() {
+        return new CompanyName();
+    }
+
+    /**
+     * Create an instance of {@link LinkedInCompanyData }
+     * 
+     * @return
+     *     the new instance of {@link LinkedInCompanyData }
+     */
+    public LinkedInCompanyData createLinkedInCompanyData() {
+        return new LinkedInCompanyData();
+    }
+
+    /**
+     * Create an instance of {@link AddLinkedInSegmentsResponse }
+     * 
+     * @return
+     *     the new instance of {@link AddLinkedInSegmentsResponse }
+     */
+    public AddLinkedInSegmentsResponse createAddLinkedInSegmentsResponse() {
+        return new AddLinkedInSegmentsResponse();
+    }
+
+    /**
+     * Create an instance of {@link DeleteLinkedInSegmentsRequest }
+     * 
+     * @return
+     *     the new instance of {@link DeleteLinkedInSegmentsRequest }
+     */
+    public DeleteLinkedInSegmentsRequest createDeleteLinkedInSegmentsRequest() {
+        return new DeleteLinkedInSegmentsRequest();
+    }
+
+    /**
+     * Create an instance of {@link DeleteLinkedInSegmentsResponse }
+     * 
+     * @return
+     *     the new instance of {@link DeleteLinkedInSegmentsResponse }
+     */
+    public DeleteLinkedInSegmentsResponse createDeleteLinkedInSegmentsResponse() {
+        return new DeleteLinkedInSegmentsResponse();
+    }
+
+    /**
+     * Create an instance of {@link UpdateLinkedInSegmentsRequest }
+     * 
+     * @return
+     *     the new instance of {@link UpdateLinkedInSegmentsRequest }
+     */
+    public UpdateLinkedInSegmentsRequest createUpdateLinkedInSegmentsRequest() {
+        return new UpdateLinkedInSegmentsRequest();
+    }
+
+    /**
+     * Create an instance of {@link UpdateLinkedInSegmentsResponse }
+     * 
+     * @return
+     *     the new instance of {@link UpdateLinkedInSegmentsResponse }
+     */
+    public UpdateLinkedInSegmentsResponse createUpdateLinkedInSegmentsResponse() {
+        return new UpdateLinkedInSegmentsResponse();
+    }
+
+    /**
+     * Create an instance of {@link GetLinkedInSegmentsRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetLinkedInSegmentsRequest }
+     */
+    public GetLinkedInSegmentsRequest createGetLinkedInSegmentsRequest() {
+        return new GetLinkedInSegmentsRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetLinkedInSegmentsResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetLinkedInSegmentsResponse }
+     */
+    public GetLinkedInSegmentsResponse createGetLinkedInSegmentsResponse() {
+        return new GetLinkedInSegmentsResponse();
+    }
+
+    /**
+     * Create an instance of {@link GetCompanyListDetailsRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetCompanyListDetailsRequest }
+     */
+    public GetCompanyListDetailsRequest createGetCompanyListDetailsRequest() {
+        return new GetCompanyListDetailsRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetCompanyListDetailsResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetCompanyListDetailsResponse }
+     */
+    public GetCompanyListDetailsResponse createGetCompanyListDetailsResponse() {
+        return new GetCompanyListDetailsResponse();
+    }
+
+    /**
+     * Create an instance of {@link GetUetTagAuthKeyRequest }
+     * 
+     * @return
+     *     the new instance of {@link GetUetTagAuthKeyRequest }
+     */
+    public GetUetTagAuthKeyRequest createGetUetTagAuthKeyRequest() {
+        return new GetUetTagAuthKeyRequest();
+    }
+
+    /**
+     * Create an instance of {@link GetUetTagAuthKeyResponse }
+     * 
+     * @return
+     *     the new instance of {@link GetUetTagAuthKeyResponse }
+     */
+    public GetUetTagAuthKeyResponse createGetUetTagAuthKeyResponse() {
+        return new GetUetTagAuthKeyResponse();
+    }
+
+    /**
+     * Create an instance of {@link ArrayOfint }
+     * 
+     * @return
+     *     the new instance of {@link ArrayOfint }
+     */
+    public ArrayOfint createArrayOfint() {
+        return new ArrayOfint();
     }
 
     /**
@@ -6654,6 +9339,26 @@ public class ObjectFactory {
      */
     public Guid createGuid() {
         return new Guid();
+    }
+
+    /**
+     * Create an instance of {@link DateOnly }
+     * 
+     * @return
+     *     the new instance of {@link DateOnly }
+     */
+    public DateOnly createDateOnly() {
+        return new DateOnly();
+    }
+
+    /**
+     * Create an instance of {@link TimeOnly }
+     * 
+     * @return
+     *     the new instance of {@link TimeOnly }
+     */
+    public TimeOnly createTimeOnly() {
+        return new TimeOnly();
     }
 
     /**
@@ -6915,6 +9620,20 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AdSubType }{@code >}{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AdSubType }{@code >}{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdSubType")
+    @XmlJavaTypeAdapter(Adapter2 .class)
+    public JAXBElement<Collection<AdSubType>> createAdSubType(Collection<AdSubType> value) {
+        return new JAXBElement<>(_AdSubType_QNAME, ((Class) Collection.class), null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link CallToAction }{@code >}
      * 
      * @param value
@@ -7003,6 +9722,19 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ImageAsset")
     public JAXBElement<ImageAsset> createImageAsset(ImageAsset value) {
         return new JAXBElement<>(_ImageAsset_QNAME, ImageAsset.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CropType }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CropType }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CropType")
+    public JAXBElement<CropType> createCropType(CropType value) {
+        return new JAXBElement<>(_CropType_QNAME, CropType.class, null, value);
     }
 
     /**
@@ -7222,7 +9954,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link HotelAdGroupType }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "HotelAdGroupType")
-    @XmlJavaTypeAdapter(Adapter2 .class)
+    @XmlJavaTypeAdapter(Adapter3 .class)
     public JAXBElement<Collection<HotelAdGroupType>> createHotelAdGroupType(Collection<HotelAdGroupType> value) {
         return new JAXBElement<>(_HotelAdGroupType_QNAME, ((Class) Collection.class), null, value);
     }
@@ -7267,6 +9999,254 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link VanityPharmaSetting }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link VanityPharmaSetting }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "VanityPharmaSetting")
+    public JAXBElement<VanityPharmaSetting> createVanityPharmaSetting(VanityPharmaSetting value) {
+        return new JAXBElement<>(_VanityPharmaSetting_QNAME, VanityPharmaSetting.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link VanityPharmaDisplayUrlMode }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link VanityPharmaDisplayUrlMode }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "VanityPharmaDisplayUrlMode")
+    public JAXBElement<VanityPharmaDisplayUrlMode> createVanityPharmaDisplayUrlMode(VanityPharmaDisplayUrlMode value) {
+        return new JAXBElement<>(_VanityPharmaDisplayUrlMode_QNAME, VanityPharmaDisplayUrlMode.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link VanityPharmaWebsiteDescription }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link VanityPharmaWebsiteDescription }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "VanityPharmaWebsiteDescription")
+    public JAXBElement<VanityPharmaWebsiteDescription> createVanityPharmaWebsiteDescription(VanityPharmaWebsiteDescription value) {
+        return new JAXBElement<>(_VanityPharmaWebsiteDescription_QNAME, VanityPharmaWebsiteDescription.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AppSetting }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AppSetting }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AppSetting")
+    public JAXBElement<AppSetting> createAppSetting(AppSetting value) {
+        return new JAXBElement<>(_AppSetting_QNAME, AppSetting.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AppStore }{@code >}{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AppStore }{@code >}{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AppStore")
+    @XmlJavaTypeAdapter(Adapter4 .class)
+    public JAXBElement<Collection<AppStore>> createAppStore(Collection<AppStore> value) {
+        return new JAXBElement<>(_AppStore_QNAME, ((Class) Collection.class), null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ThirdPartyMeasurementSetting }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ThirdPartyMeasurementSetting }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ThirdPartyMeasurementSetting")
+    public JAXBElement<ThirdPartyMeasurementSetting> createThirdPartyMeasurementSetting(ThirdPartyMeasurementSetting value) {
+        return new JAXBElement<>(_ThirdPartyMeasurementSetting_QNAME, ThirdPartyMeasurementSetting.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link NewCustomerAcquisitionGoalSetting }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link NewCustomerAcquisitionGoalSetting }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "NewCustomerAcquisitionGoalSetting")
+    public JAXBElement<NewCustomerAcquisitionGoalSetting> createNewCustomerAcquisitionGoalSetting(NewCustomerAcquisitionGoalSetting value) {
+        return new JAXBElement<>(_NewCustomerAcquisitionGoalSetting_QNAME, NewCustomerAcquisitionGoalSetting.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link BaseDomainSetting }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link BaseDomainSetting }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "BaseDomainSetting")
+    public JAXBElement<BaseDomainSetting> createBaseDomainSetting(BaseDomainSetting value) {
+        return new JAXBElement<>(_BaseDomainSetting_QNAME, BaseDomainSetting.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AISearchSetting }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AISearchSetting }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AISearchSetting")
+    public JAXBElement<AISearchSetting> createAISearchSetting(AISearchSetting value) {
+        return new JAXBElement<>(_AISearchSetting_QNAME, AISearchSetting.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link NetworkDistributionSetting }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link NetworkDistributionSetting }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "NetworkDistributionSetting")
+    public JAXBElement<NetworkDistributionSetting> createNetworkDistributionSetting(NetworkDistributionSetting value) {
+        return new JAXBElement<>(_NetworkDistributionSetting_QNAME, NetworkDistributionSetting.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Network }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Network }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "Network")
+    public JAXBElement<Network> createNetwork(Network value) {
+        return new JAXBElement<>(_Network_QNAME, Network.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link BrandExclusionSetting }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link BrandExclusionSetting }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "BrandExclusionSetting")
+    public JAXBElement<BrandExclusionSetting> createBrandExclusionSetting(BrandExclusionSetting value) {
+        return new JAXBElement<>(_BrandExclusionSetting_QNAME, BrandExclusionSetting.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ImpressionTrackingSetting }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ImpressionTrackingSetting }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ImpressionTrackingSetting")
+    public JAXBElement<ImpressionTrackingSetting> createImpressionTrackingSetting(ImpressionTrackingSetting value) {
+        return new JAXBElement<>(_ImpressionTrackingSetting_QNAME, ImpressionTrackingSetting.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ReachOptimizationGoalSetting }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ReachOptimizationGoalSetting }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ReachOptimizationGoalSetting")
+    public JAXBElement<ReachOptimizationGoalSetting> createReachOptimizationGoalSetting(ReachOptimizationGoalSetting value) {
+        return new JAXBElement<>(_ReachOptimizationGoalSetting_QNAME, ReachOptimizationGoalSetting.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ReachOptimizationGoal }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ReachOptimizationGoal }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ReachOptimizationGoal")
+    public JAXBElement<ReachOptimizationGoal> createReachOptimizationGoal(ReachOptimizationGoal value) {
+        return new JAXBElement<>(_ReachOptimizationGoal_QNAME, ReachOptimizationGoal.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CampaignFrequencyCapSetting }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CampaignFrequencyCapSetting }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CampaignFrequencyCapSetting")
+    public JAXBElement<CampaignFrequencyCapSetting> createCampaignFrequencyCapSetting(CampaignFrequencyCapSetting value) {
+        return new JAXBElement<>(_CampaignFrequencyCapSetting_QNAME, CampaignFrequencyCapSetting.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link FrequencyCapTimeGranularity }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link FrequencyCapTimeGranularity }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "FrequencyCapTimeGranularity")
+    public JAXBElement<FrequencyCapTimeGranularity> createFrequencyCapTimeGranularity(FrequencyCapTimeGranularity value) {
+        return new JAXBElement<>(_FrequencyCapTimeGranularity_QNAME, FrequencyCapTimeGranularity.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link UnifiedAutomationSetting }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link UnifiedAutomationSetting }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "UnifiedAutomationSetting")
+    public JAXBElement<UnifiedAutomationSetting> createUnifiedAutomationSetting(UnifiedAutomationSetting value) {
+        return new JAXBElement<>(_UnifiedAutomationSetting_QNAME, UnifiedAutomationSetting.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CampaignPageFeedSetting }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CampaignPageFeedSetting }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CampaignPageFeedSetting")
+    public JAXBElement<CampaignPageFeedSetting> createCampaignPageFeedSetting(CampaignPageFeedSetting value) {
+        return new JAXBElement<>(_CampaignPageFeedSetting_QNAME, CampaignPageFeedSetting.class, null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ResponsiveSearchAd }{@code >}
      * 
      * @param value
@@ -7303,6 +10283,19 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "Campaign")
     public JAXBElement<Campaign> createCampaign(Campaign value) {
         return new JAXBElement<>(_Campaign_QNAME, Campaign.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link EntityScope }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link EntityScope }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "EntityScope")
+    public JAXBElement<EntityScope> createEntityScope(EntityScope value) {
+        return new JAXBElement<>(_EntityScope_QNAME, EntityScope.class, null, value);
     }
 
     /**
@@ -7420,6 +10413,19 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ManualCpmBiddingScheme")
     public JAXBElement<ManualCpmBiddingScheme> createManualCpmBiddingScheme(ManualCpmBiddingScheme value) {
         return new JAXBElement<>(_ManualCpmBiddingScheme_QNAME, ManualCpmBiddingScheme.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link TargetCpmBiddingScheme }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link TargetCpmBiddingScheme }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "TargetCpmBiddingScheme")
+    public JAXBElement<TargetCpmBiddingScheme> createTargetCpmBiddingScheme(TargetCpmBiddingScheme value) {
+        return new JAXBElement<>(_TargetCpmBiddingScheme_QNAME, TargetCpmBiddingScheme.class, null, value);
     }
 
     /**
@@ -7553,6 +10559,19 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CampaignPrivacyStatus }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CampaignPrivacyStatus }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CampaignPrivacyStatus")
+    public JAXBElement<CampaignPrivacyStatus> createCampaignPrivacyStatus(CampaignPrivacyStatus value) {
+        return new JAXBElement<>(_CampaignPrivacyStatus_QNAME, CampaignPrivacyStatus.class, null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link CampaignStatus }{@code >}
      * 
      * @param value
@@ -7574,7 +10593,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link CampaignType }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CampaignType")
-    @XmlJavaTypeAdapter(Adapter3 .class)
+    @XmlJavaTypeAdapter(Adapter5 .class)
     public JAXBElement<Collection<CampaignType>> createCampaignType(Collection<CampaignType> value) {
         return new JAXBElement<>(_CampaignType_QNAME, ((Class) Collection.class), null, value);
     }
@@ -7783,7 +10802,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link CampaignAdditionalField }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CampaignAdditionalField")
-    @XmlJavaTypeAdapter(Adapter4 .class)
+    @XmlJavaTypeAdapter(Adapter6 .class)
     public JAXBElement<Collection<CampaignAdditionalField>> createCampaignAdditionalField(Collection<CampaignAdditionalField> value) {
         return new JAXBElement<>(_CampaignAdditionalField_QNAME, ((Class) Collection.class), null, value);
     }
@@ -7971,32 +10990,6 @@ public class ObjectFactory {
     }
 
     /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link FrequencyCapTimeGranularity }{@code >}
-     * 
-     * @param value
-     *     Java instance representing xml element's value.
-     * @return
-     *     the new instance of {@link JAXBElement }{@code <}{@link FrequencyCapTimeGranularity }{@code >}
-     */
-    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "FrequencyCapTimeGranularity")
-    public JAXBElement<FrequencyCapTimeGranularity> createFrequencyCapTimeGranularity(FrequencyCapTimeGranularity value) {
-        return new JAXBElement<>(_FrequencyCapTimeGranularity_QNAME, FrequencyCapTimeGranularity.class, null, value);
-    }
-
-    /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link Network }{@code >}
-     * 
-     * @param value
-     *     Java instance representing xml element's value.
-     * @return
-     *     the new instance of {@link JAXBElement }{@code <}{@link Network }{@code >}
-     */
-    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "Network")
-    public JAXBElement<Network> createNetwork(Network value) {
-        return new JAXBElement<>(_Network_QNAME, Network.class, null, value);
-    }
-
-    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link AdGroupPrivacyStatus }{@code >}
      * 
      * @param value
@@ -8031,7 +11024,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AdGroupAdditionalField }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdGroupAdditionalField")
-    @XmlJavaTypeAdapter(Adapter5 .class)
+    @XmlJavaTypeAdapter(Adapter7 .class)
     public JAXBElement<Collection<AdGroupAdditionalField>> createAdGroupAdditionalField(Collection<AdGroupAdditionalField> value) {
         return new JAXBElement<>(_AdGroupAdditionalField_QNAME, ((Class) Collection.class), null, value);
     }
@@ -8136,7 +11129,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AdAdditionalField }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdAdditionalField")
-    @XmlJavaTypeAdapter(Adapter6 .class)
+    @XmlJavaTypeAdapter(Adapter8 .class)
     public JAXBElement<Collection<AdAdditionalField>> createAdAdditionalField(Collection<AdAdditionalField> value) {
         return new JAXBElement<>(_AdAdditionalField_QNAME, ((Class) Collection.class), null, value);
     }
@@ -8204,6 +11197,20 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "KeywordStatus")
     public JAXBElement<KeywordStatus> createKeywordStatus(KeywordStatus value) {
         return new JAXBElement<>(_KeywordStatus_QNAME, KeywordStatus.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link KeywordAdditionalField }{@code >}{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link KeywordAdditionalField }{@code >}{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "KeywordAdditionalField")
+    @XmlJavaTypeAdapter(Adapter9 .class)
+    public JAXBElement<Collection<KeywordAdditionalField>> createKeywordAdditionalField(Collection<KeywordAdditionalField> value) {
+        return new JAXBElement<>(_KeywordAdditionalField_QNAME, ((Class) Collection.class), null, value);
     }
 
     /**
@@ -8883,6 +11890,19 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link LogoAdExtension }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link LogoAdExtension }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "LogoAdExtension")
+    public JAXBElement<LogoAdExtension> createLogoAdExtension(LogoAdExtension value) {
+        return new JAXBElement<>(_LogoAdExtension_QNAME, LogoAdExtension.class, null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAdExtensionIdentity }{@code >}
      * 
      * @param value
@@ -8956,7 +11976,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AdExtensionsTypeFilter }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdExtensionsTypeFilter")
-    @XmlJavaTypeAdapter(Adapter7 .class)
+    @XmlJavaTypeAdapter(Adapter10 .class)
     public JAXBElement<Collection<AdExtensionsTypeFilter>> createAdExtensionsTypeFilter(Collection<AdExtensionsTypeFilter> value) {
         return new JAXBElement<>(_AdExtensionsTypeFilter_QNAME, ((Class) Collection.class), null, value);
     }
@@ -8970,7 +11990,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AdExtensionAdditionalField }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdExtensionAdditionalField")
-    @XmlJavaTypeAdapter(Adapter8 .class)
+    @XmlJavaTypeAdapter(Adapter11 .class)
     public JAXBElement<Collection<AdExtensionAdditionalField>> createAdExtensionAdditionalField(Collection<AdExtensionAdditionalField> value) {
         return new JAXBElement<>(_AdExtensionAdditionalField_QNAME, ((Class) Collection.class), null, value);
     }
@@ -9158,6 +12178,19 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdvertiserAILabel }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdvertiserAILabel }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdvertiserAILabel")
+    public JAXBElement<AdvertiserAILabel> createAdvertiserAILabel(AdvertiserAILabel value) {
+        return new JAXBElement<>(_AdvertiserAILabel_QNAME, AdvertiserAILabel.class, null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link Image }{@code >}
      * 
      * @param value
@@ -9179,7 +12212,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link MediaEnabledEntityFilter }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "MediaEnabledEntityFilter")
-    @XmlJavaTypeAdapter(Adapter9 .class)
+    @XmlJavaTypeAdapter(Adapter12 .class)
     public JAXBElement<Collection<MediaEnabledEntityFilter>> createMediaEnabledEntityFilter(Collection<MediaEnabledEntityFilter> value) {
         return new JAXBElement<>(_MediaEnabledEntityFilter_QNAME, ((Class) Collection.class), null, value);
     }
@@ -9195,6 +12228,20 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "Paging")
     public JAXBElement<Paging> createPaging(Paging value) {
         return new JAXBElement<>(_Paging_QNAME, Paging.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link MediaAdditionalField }{@code >}{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link MediaAdditionalField }{@code >}{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "MediaAdditionalField")
+    @XmlJavaTypeAdapter(Adapter13 .class)
+    public JAXBElement<Collection<MediaAdditionalField>> createMediaAdditionalField(Collection<MediaAdditionalField> value) {
+        return new JAXBElement<>(_MediaAdditionalField_QNAME, ((Class) Collection.class), null, value);
     }
 
     /**
@@ -9263,6 +12310,19 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link SystemAIDetectionSignal }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link SystemAIDetectionSignal }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "SystemAIDetectionSignal")
+    public JAXBElement<SystemAIDetectionSignal> createSystemAIDetectionSignal(SystemAIDetectionSignal value) {
+        return new JAXBElement<>(_SystemAIDetectionSignal_QNAME, SystemAIDetectionSignal.class, null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfArrayOfMediaAssociation }{@code >}
      * 
      * @param value
@@ -9310,7 +12370,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AdGroupCriterionType }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdGroupCriterionType")
-    @XmlJavaTypeAdapter(Adapter10 .class)
+    @XmlJavaTypeAdapter(Adapter14 .class)
     public JAXBElement<Collection<AdGroupCriterionType>> createAdGroupCriterionType(Collection<AdGroupCriterionType> value) {
         return new JAXBElement<>(_AdGroupCriterionType_QNAME, ((Class) Collection.class), null, value);
     }
@@ -9324,7 +12384,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link CriterionAdditionalField }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CriterionAdditionalField")
-    @XmlJavaTypeAdapter(Adapter11 .class)
+    @XmlJavaTypeAdapter(Adapter15 .class)
     public JAXBElement<Collection<CriterionAdditionalField>> createCriterionAdditionalField(Collection<CriterionAdditionalField> value) {
         return new JAXBElement<>(_CriterionAdditionalField_QNAME, ((Class) Collection.class), null, value);
     }
@@ -9793,7 +12853,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AudienceType }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AudienceType")
-    @XmlJavaTypeAdapter(Adapter12 .class)
+    @XmlJavaTypeAdapter(Adapter16 .class)
     public JAXBElement<Collection<AudienceType>> createAudienceType(Collection<AudienceType> value) {
         return new JAXBElement<>(_AudienceType_QNAME, ((Class) Collection.class), null, value);
     }
@@ -9820,9 +12880,22 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link ProfileType }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ProfileType")
-    @XmlJavaTypeAdapter(Adapter13 .class)
+    @XmlJavaTypeAdapter(Adapter17 .class)
     public JAXBElement<Collection<ProfileType>> createProfileType(Collection<ProfileType> value) {
         return new JAXBElement<>(_ProfileType_QNAME, ((Class) Collection.class), null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CustomLinkedInCriterion }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CustomLinkedInCriterion }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CustomLinkedInCriterion")
+    public JAXBElement<CustomLinkedInCriterion> createCustomLinkedInCriterion(CustomLinkedInCriterion value) {
+        return new JAXBElement<>(_CustomLinkedInCriterion_QNAME, CustomLinkedInCriterion.class, null, value);
     }
 
     /**
@@ -9862,6 +12935,45 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "GenreCriterion")
     public JAXBElement<GenreCriterion> createGenreCriterion(GenreCriterion value) {
         return new JAXBElement<>(_GenreCriterion_QNAME, GenreCriterion.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link PlacementCriterion }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link PlacementCriterion }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "PlacementCriterion")
+    public JAXBElement<PlacementCriterion> createPlacementCriterion(PlacementCriterion value) {
+        return new JAXBElement<>(_PlacementCriterion_QNAME, PlacementCriterion.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link TopicCriterion }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link TopicCriterion }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "TopicCriterion")
+    public JAXBElement<TopicCriterion> createTopicCriterion(TopicCriterion value) {
+        return new JAXBElement<>(_TopicCriterion_QNAME, TopicCriterion.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ChannelPlacementCriterion }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ChannelPlacementCriterion }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ChannelPlacementCriterion")
+    public JAXBElement<ChannelPlacementCriterion> createChannelPlacementCriterion(ChannelPlacementCriterion value) {
+        return new JAXBElement<>(_ChannelPlacementCriterion_QNAME, ChannelPlacementCriterion.class, null, value);
     }
 
     /**
@@ -10034,6 +13146,20 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AssetGroupListingGroupAdditionalField }{@code >}{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AssetGroupListingGroupAdditionalField }{@code >}{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AssetGroupListingGroupAdditionalField")
+    @XmlJavaTypeAdapter(Adapter18 .class)
+    public JAXBElement<Collection<AssetGroupListingGroupAdditionalField>> createAssetGroupListingGroupAdditionalField(Collection<AssetGroupListingGroupAdditionalField> value) {
+        return new JAXBElement<>(_AssetGroupListingGroupAdditionalField_QNAME, ((Class) Collection.class), null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAssetGroupListingGroup }{@code >}
      * 
      * @param value
@@ -10055,7 +13181,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link BMCStoreAdditionalField }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "BMCStoreAdditionalField")
-    @XmlJavaTypeAdapter(Adapter14 .class)
+    @XmlJavaTypeAdapter(Adapter19 .class)
     public JAXBElement<Collection<BMCStoreAdditionalField>> createBMCStoreAdditionalField(Collection<BMCStoreAdditionalField> value) {
         return new JAXBElement<>(_BMCStoreAdditionalField_QNAME, ((Class) Collection.class), null, value);
     }
@@ -10178,6 +13304,32 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link BrandItem }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link BrandItem }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "BrandItem")
+    public JAXBElement<BrandItem> createBrandItem(BrandItem value) {
+        return new JAXBElement<>(_BrandItem_QNAME, BrandItem.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Site }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Site }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "Site")
+    public JAXBElement<Site> createSite(Site value) {
+        return new JAXBElement<>(_Site_QNAME, Site.class, null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfIdCollection }{@code >}
      * 
      * @param value
@@ -10269,16 +13421,68 @@ public class ObjectFactory {
     }
 
     /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link EntityScope }{@code >}
+     * Create an instance of {@link JAXBElement }{@code <}{@link AccountNegativeKeywordList }{@code >}
      * 
      * @param value
      *     Java instance representing xml element's value.
      * @return
-     *     the new instance of {@link JAXBElement }{@code <}{@link EntityScope }{@code >}
+     *     the new instance of {@link JAXBElement }{@code <}{@link AccountNegativeKeywordList }{@code >}
      */
-    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "EntityScope")
-    public JAXBElement<EntityScope> createEntityScope(EntityScope value) {
-        return new JAXBElement<>(_EntityScope_QNAME, EntityScope.class, null, value);
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AccountNegativeKeywordList")
+    public JAXBElement<AccountNegativeKeywordList> createAccountNegativeKeywordList(AccountNegativeKeywordList value) {
+        return new JAXBElement<>(_AccountNegativeKeywordList_QNAME, AccountNegativeKeywordList.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AccountContentNegativeKeywordList }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AccountContentNegativeKeywordList }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AccountContentNegativeKeywordList")
+    public JAXBElement<AccountContentNegativeKeywordList> createAccountContentNegativeKeywordList(AccountContentNegativeKeywordList value) {
+        return new JAXBElement<>(_AccountContentNegativeKeywordList_QNAME, AccountContentNegativeKeywordList.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link BrandList }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link BrandList }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "BrandList")
+    public JAXBElement<BrandList> createBrandList(BrandList value) {
+        return new JAXBElement<>(_BrandList_QNAME, BrandList.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AccountPlacementExclusionList }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AccountPlacementExclusionList }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AccountPlacementExclusionList")
+    public JAXBElement<AccountPlacementExclusionList> createAccountPlacementExclusionList(AccountPlacementExclusionList value) {
+        return new JAXBElement<>(_AccountPlacementExclusionList_QNAME, AccountPlacementExclusionList.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AccountPlacementInclusionList }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AccountPlacementInclusionList }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AccountPlacementInclusionList")
+    public JAXBElement<AccountPlacementInclusionList> createAccountPlacementInclusionList(AccountPlacementInclusionList value) {
+        return new JAXBElement<>(_AccountPlacementInclusionList_QNAME, AccountPlacementInclusionList.class, null, value);
     }
 
     /**
@@ -10318,6 +13522,20 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "SharedEntityAssociation")
     public JAXBElement<SharedEntityAssociation> createSharedEntityAssociation(SharedEntityAssociation value) {
         return new JAXBElement<>(_SharedEntityAssociation_QNAME, SharedEntityAssociation.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link SharedEntityAssociationAdditionalField }{@code >}{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link SharedEntityAssociationAdditionalField }{@code >}{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "SharedEntityAssociationAdditionalField")
+    @XmlJavaTypeAdapter(Adapter20 .class)
+    public JAXBElement<Collection<SharedEntityAssociationAdditionalField>> createSharedEntityAssociationAdditionalField(Collection<SharedEntityAssociationAdditionalField> value) {
+        return new JAXBElement<>(_SharedEntityAssociationAdditionalField_QNAME, ((Class) Collection.class), null, value);
     }
 
     /**
@@ -10386,19 +13604,6 @@ public class ObjectFactory {
     }
 
     /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link NegativeCampaignCriterion }{@code >}
-     * 
-     * @param value
-     *     Java instance representing xml element's value.
-     * @return
-     *     the new instance of {@link JAXBElement }{@code <}{@link NegativeCampaignCriterion }{@code >}
-     */
-    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "NegativeCampaignCriterion")
-    public JAXBElement<NegativeCampaignCriterion> createNegativeCampaignCriterion(NegativeCampaignCriterion value) {
-        return new JAXBElement<>(_NegativeCampaignCriterion_QNAME, NegativeCampaignCriterion.class, null, value);
-    }
-
-    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link BiddableCampaignCriterion }{@code >}
      * 
      * @param value
@@ -10412,6 +13617,19 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link NegativeCampaignCriterion }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link NegativeCampaignCriterion }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "NegativeCampaignCriterion")
+    public JAXBElement<NegativeCampaignCriterion> createNegativeCampaignCriterion(NegativeCampaignCriterion value) {
+        return new JAXBElement<>(_NegativeCampaignCriterion_QNAME, NegativeCampaignCriterion.class, null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link CampaignCriterionType }{@code >}{@code >}
      * 
      * @param value
@@ -10420,7 +13638,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link CampaignCriterionType }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CampaignCriterionType")
-    @XmlJavaTypeAdapter(Adapter15 .class)
+    @XmlJavaTypeAdapter(Adapter21 .class)
     public JAXBElement<Collection<CampaignCriterionType>> createCampaignCriterionType(Collection<CampaignCriterionType> value) {
         return new JAXBElement<>(_CampaignCriterionType_QNAME, ((Class) Collection.class), null, value);
     }
@@ -10475,6 +13693,20 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "BidStrategy")
     public JAXBElement<BidStrategy> createBidStrategy(BidStrategy value) {
         return new JAXBElement<>(_BidStrategy_QNAME, BidStrategy.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link PortfolioBidStrategyAdditionalField }{@code >}{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link PortfolioBidStrategyAdditionalField }{@code >}{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "PortfolioBidStrategyAdditionalField")
+    @XmlJavaTypeAdapter(Adapter22 .class)
+    public JAXBElement<Collection<PortfolioBidStrategyAdditionalField>> createPortfolioBidStrategyAdditionalField(Collection<PortfolioBidStrategyAdditionalField> value) {
+        return new JAXBElement<>(_PortfolioBidStrategyAdditionalField_QNAME, ((Class) Collection.class), null, value);
     }
 
     /**
@@ -10634,6 +13866,59 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ProfileDimension }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ProfileDimension }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ProfileDimension")
+    public JAXBElement<ProfileDimension> createProfileDimension(ProfileDimension value) {
+        return new JAXBElement<>(_ProfileDimension_QNAME, ProfileDimension.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfProfileInfo }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfProfileInfo }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfProfileInfo")
+    public JAXBElement<ArrayOfProfileInfo> createArrayOfProfileInfo(ArrayOfProfileInfo value) {
+        return new JAXBElement<>(_ArrayOfProfileInfo_QNAME, ArrayOfProfileInfo.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ProfileInfo }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ProfileInfo }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ProfileInfo")
+    public JAXBElement<ProfileInfo> createProfileInfo(ProfileInfo value) {
+        return new JAXBElement<>(_ProfileInfo_QNAME, ProfileInfo.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AudienceGroupAdditionalField }{@code >}{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AudienceGroupAdditionalField }{@code >}{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AudienceGroupAdditionalField")
+    @XmlJavaTypeAdapter(Adapter23 .class)
+    public JAXBElement<Collection<AudienceGroupAdditionalField>> createAudienceGroupAdditionalField(Collection<AudienceGroupAdditionalField> value) {
+        return new JAXBElement<>(_AudienceGroupAdditionalField_QNAME, ((Class) Collection.class), null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAssetGroup }{@code >}
      * 
      * @param value
@@ -10660,6 +13945,71 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAssetGroupSearchTheme }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAssetGroupSearchTheme }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfAssetGroupSearchTheme")
+    public JAXBElement<ArrayOfAssetGroupSearchTheme> createArrayOfAssetGroupSearchTheme(ArrayOfAssetGroupSearchTheme value) {
+        return new JAXBElement<>(_ArrayOfAssetGroupSearchTheme_QNAME, ArrayOfAssetGroupSearchTheme.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AssetGroupSearchTheme }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AssetGroupSearchTheme }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AssetGroupSearchTheme")
+    public JAXBElement<AssetGroupSearchTheme> createAssetGroupSearchTheme(AssetGroupSearchTheme value) {
+        return new JAXBElement<>(_AssetGroupSearchTheme_QNAME, AssetGroupSearchTheme.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link GenericEntityStatus }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link GenericEntityStatus }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "GenericEntityStatus")
+    public JAXBElement<GenericEntityStatus> createGenericEntityStatus(GenericEntityStatus value) {
+        return new JAXBElement<>(_GenericEntityStatus_QNAME, GenericEntityStatus.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAssetGroupUrlTarget }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAssetGroupUrlTarget }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfAssetGroupUrlTarget")
+    public JAXBElement<ArrayOfAssetGroupUrlTarget> createArrayOfAssetGroupUrlTarget(ArrayOfAssetGroupUrlTarget value) {
+        return new JAXBElement<>(_ArrayOfAssetGroupUrlTarget_QNAME, ArrayOfAssetGroupUrlTarget.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AssetGroupUrlTarget }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AssetGroupUrlTarget }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AssetGroupUrlTarget")
+    public JAXBElement<AssetGroupUrlTarget> createAssetGroupUrlTarget(AssetGroupUrlTarget value) {
+        return new JAXBElement<>(_AssetGroupUrlTarget_QNAME, AssetGroupUrlTarget.class, null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link AssetGroupEditorialStatus }{@code >}
      * 
      * @param value
@@ -10683,6 +14033,20 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AssetGroupStatus")
     public JAXBElement<AssetGroupStatus> createAssetGroupStatus(AssetGroupStatus value) {
         return new JAXBElement<>(_AssetGroupStatus_QNAME, AssetGroupStatus.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AssetGroupAdditionalField }{@code >}{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AssetGroupAdditionalField }{@code >}{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AssetGroupAdditionalField")
+    @XmlJavaTypeAdapter(Adapter24 .class)
+    public JAXBElement<Collection<AssetGroupAdditionalField>> createAssetGroupAdditionalField(Collection<AssetGroupAdditionalField> value) {
+        return new JAXBElement<>(_AssetGroupAdditionalField_QNAME, ((Class) Collection.class), null, value);
     }
 
     /**
@@ -11097,7 +14461,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link ProductAudienceType }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ProductAudienceType")
-    @XmlJavaTypeAdapter(Adapter16 .class)
+    @XmlJavaTypeAdapter(Adapter25 .class)
     public JAXBElement<Collection<ProductAudienceType>> createProductAudienceType(Collection<ProductAudienceType> value) {
         return new JAXBElement<>(_ProductAudienceType_QNAME, ((Class) Collection.class), null, value);
     }
@@ -11113,6 +14477,19 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "SimilarRemarketingList")
     public JAXBElement<SimilarRemarketingList> createSimilarRemarketingList(SimilarRemarketingList value) {
         return new JAXBElement<>(_SimilarRemarketingList_QNAME, SimilarRemarketingList.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CustomerList }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CustomerList }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CustomerList")
+    public JAXBElement<CustomerList> createCustomerList(CustomerList value) {
+        return new JAXBElement<>(_CustomerList_QNAME, CustomerList.class, null, value);
     }
 
     /**
@@ -11168,16 +14545,134 @@ public class ObjectFactory {
     }
 
     /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link CustomerList }{@code >}
+     * Create an instance of {@link JAXBElement }{@code <}{@link CustomSegment }{@code >}
      * 
      * @param value
      *     Java instance representing xml element's value.
      * @return
-     *     the new instance of {@link JAXBElement }{@code <}{@link CustomerList }{@code >}
+     *     the new instance of {@link JAXBElement }{@code <}{@link CustomSegment }{@code >}
      */
-    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CustomerList")
-    public JAXBElement<CustomerList> createCustomerList(CustomerList value) {
-        return new JAXBElement<>(_CustomerList_QNAME, CustomerList.class, null, value);
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CustomSegment")
+    public JAXBElement<CustomSegment> createCustomSegment(CustomSegment value) {
+        return new JAXBElement<>(_CustomSegment_QNAME, CustomSegment.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfCustomSegmentCatalog }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfCustomSegmentCatalog }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfCustomSegmentCatalog")
+    public JAXBElement<ArrayOfCustomSegmentCatalog> createArrayOfCustomSegmentCatalog(ArrayOfCustomSegmentCatalog value) {
+        return new JAXBElement<>(_ArrayOfCustomSegmentCatalog_QNAME, ArrayOfCustomSegmentCatalog.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CustomSegmentCatalog }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CustomSegmentCatalog }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CustomSegmentCatalog")
+    public JAXBElement<CustomSegmentCatalog> createCustomSegmentCatalog(CustomSegmentCatalog value) {
+        return new JAXBElement<>(_CustomSegmentCatalog_QNAME, CustomSegmentCatalog.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link EffectiveEditorialStatus }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link EffectiveEditorialStatus }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "EffectiveEditorialStatus")
+    public JAXBElement<EffectiveEditorialStatus> createEffectiveEditorialStatus(EffectiveEditorialStatus value) {
+        return new JAXBElement<>(_EffectiveEditorialStatus_QNAME, EffectiveEditorialStatus.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CustomSegmentEditorialStatus }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CustomSegmentEditorialStatus }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CustomSegmentEditorialStatus")
+    public JAXBElement<CustomSegmentEditorialStatus> createCustomSegmentEditorialStatus(CustomSegmentEditorialStatus value) {
+        return new JAXBElement<>(_CustomSegmentEditorialStatus_QNAME, CustomSegmentEditorialStatus.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ImpressionBasedRemarketingList }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ImpressionBasedRemarketingList }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ImpressionBasedRemarketingList")
+    public JAXBElement<ImpressionBasedRemarketingList> createImpressionBasedRemarketingList(ImpressionBasedRemarketingList value) {
+        return new JAXBElement<>(_ImpressionBasedRemarketingList_QNAME, ImpressionBasedRemarketingList.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ImpressionBasedEntityType }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ImpressionBasedEntityType }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ImpressionBasedEntityType")
+    public JAXBElement<ImpressionBasedEntityType> createImpressionBasedEntityType(ImpressionBasedEntityType value) {
+        return new JAXBElement<>(_ImpressionBasedEntityType_QNAME, ImpressionBasedEntityType.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AIPromptAudience }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AIPromptAudience }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AIPromptAudience")
+    public JAXBElement<AIPromptAudience> createAIPromptAudience(AIPromptAudience value) {
+        return new JAXBElement<>(_AIPromptAudience_QNAME, AIPromptAudience.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AudienceAdditionalField }{@code >}{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AudienceAdditionalField }{@code >}{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AudienceAdditionalField")
+    @XmlJavaTypeAdapter(Adapter26 .class)
+    public JAXBElement<Collection<AudienceAdditionalField>> createAudienceAdditionalField(Collection<AudienceAdditionalField> value) {
+        return new JAXBElement<>(_AudienceAdditionalField_QNAME, ((Class) Collection.class), null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CustomerListUserData }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CustomerListUserData }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CustomerListUserData")
+    public JAXBElement<CustomerListUserData> createCustomerListUserData(CustomerListUserData value) {
+        return new JAXBElement<>(_CustomerListUserData_QNAME, CustomerListUserData.class, null, value);
     }
 
     /**
@@ -11194,32 +14689,6 @@ public class ObjectFactory {
     }
 
     /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfCustomerListItem }{@code >}
-     * 
-     * @param value
-     *     Java instance representing xml element's value.
-     * @return
-     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfCustomerListItem }{@code >}
-     */
-    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfCustomerListItem")
-    public JAXBElement<ArrayOfCustomerListItem> createArrayOfCustomerListItem(ArrayOfCustomerListItem value) {
-        return new JAXBElement<>(_ArrayOfCustomerListItem_QNAME, ArrayOfCustomerListItem.class, null, value);
-    }
-
-    /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link CustomerListItem }{@code >}
-     * 
-     * @param value
-     *     Java instance representing xml element's value.
-     * @return
-     *     the new instance of {@link JAXBElement }{@code <}{@link CustomerListItem }{@code >}
-     */
-    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CustomerListItem")
-    public JAXBElement<CustomerListItem> createCustomerListItem(CustomerListItem value) {
-        return new JAXBElement<>(_CustomerListItem_QNAME, CustomerListItem.class, null, value);
-    }
-
-    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link CustomerListItemSubType }{@code >}
      * 
      * @param value
@@ -11233,17 +14702,17 @@ public class ObjectFactory {
     }
 
     /**
-     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AudienceAdditionalField }{@code >}{@code >}
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link UetTagAdditionalField }{@code >}{@code >}
      * 
      * @param value
      *     Java instance representing xml element's value.
      * @return
-     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link AudienceAdditionalField }{@code >}{@code >}
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link UetTagAdditionalField }{@code >}{@code >}
      */
-    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AudienceAdditionalField")
-    @XmlJavaTypeAdapter(Adapter17 .class)
-    public JAXBElement<Collection<AudienceAdditionalField>> createAudienceAdditionalField(Collection<AudienceAdditionalField> value) {
-        return new JAXBElement<>(_AudienceAdditionalField_QNAME, ((Class) Collection.class), null, value);
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "UetTagAdditionalField")
+    @XmlJavaTypeAdapter(Adapter27 .class)
+    public JAXBElement<Collection<UetTagAdditionalField>> createUetTagAdditionalField(Collection<UetTagAdditionalField> value) {
+        return new JAXBElement<>(_UetTagAdditionalField_QNAME, ((Class) Collection.class), null, value);
     }
 
     /**
@@ -11273,6 +14742,19 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link UetTagIndustry }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link UetTagIndustry }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "UetTagIndustry")
+    public JAXBElement<UetTagIndustry> createUetTagIndustry(UetTagIndustry value) {
+        return new JAXBElement<>(_UetTagIndustry_QNAME, UetTagIndustry.class, null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link UetTagTrackingStatus }{@code >}
      * 
      * @param value
@@ -11294,7 +14776,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link ConversionGoalType }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ConversionGoalType")
-    @XmlJavaTypeAdapter(Adapter18 .class)
+    @XmlJavaTypeAdapter(Adapter28 .class)
     public JAXBElement<Collection<ConversionGoalType>> createConversionGoalType(Collection<ConversionGoalType> value) {
         return new JAXBElement<>(_ConversionGoalType_QNAME, ((Class) Collection.class), null, value);
     }
@@ -11308,7 +14790,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link ConversionGoalAdditionalField }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ConversionGoalAdditionalField")
-    @XmlJavaTypeAdapter(Adapter19 .class)
+    @XmlJavaTypeAdapter(Adapter29 .class)
     public JAXBElement<Collection<ConversionGoalAdditionalField>> createConversionGoalAdditionalField(Collection<ConversionGoalAdditionalField> value) {
         return new JAXBElement<>(_ConversionGoalAdditionalField_QNAME, ((Class) Collection.class), null, value);
     }
@@ -11522,6 +15004,19 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AppDownloadGoal }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AppDownloadGoal }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AppDownloadGoal")
+    public JAXBElement<AppDownloadGoal> createAppDownloadGoal(AppDownloadGoal value) {
+        return new JAXBElement<>(_AppDownloadGoal_QNAME, AppDownloadGoal.class, null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link OfflineConversionGoal }{@code >}
      * 
      * @param value
@@ -11626,6 +15121,137 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfDailySummary }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfDailySummary }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfDailySummary")
+    public JAXBElement<ArrayOfDailySummary> createArrayOfDailySummary(ArrayOfDailySummary value) {
+        return new JAXBElement<>(_ArrayOfDailySummary_QNAME, ArrayOfDailySummary.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link DailySummary }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link DailySummary }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "DailySummary")
+    public JAXBElement<DailySummary> createDailySummary(DailySummary value) {
+        return new JAXBElement<>(_DailySummary_QNAME, DailySummary.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link OfflineConversionUploadChannel }{@code >}{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link OfflineConversionUploadChannel }{@code >}{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "OfflineConversionUploadChannel")
+    @XmlJavaTypeAdapter(Adapter30 .class)
+    public JAXBElement<Collection<OfflineConversionUploadChannel>> createOfflineConversionUploadChannel(Collection<OfflineConversionUploadChannel> value) {
+        return new JAXBElement<>(_OfflineConversionUploadChannel_QNAME, ((Class) Collection.class), null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfOfflineGoalConversionSummary }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfOfflineGoalConversionSummary }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfOfflineGoalConversionSummary")
+    public JAXBElement<ArrayOfOfflineGoalConversionSummary> createArrayOfOfflineGoalConversionSummary(ArrayOfOfflineGoalConversionSummary value) {
+        return new JAXBElement<>(_ArrayOfOfflineGoalConversionSummary_QNAME, ArrayOfOfflineGoalConversionSummary.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link OfflineGoalConversionSummary }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link OfflineGoalConversionSummary }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "OfflineGoalConversionSummary")
+    public JAXBElement<OfflineGoalConversionSummary> createOfflineGoalConversionSummary(OfflineGoalConversionSummary value) {
+        return new JAXBElement<>(_OfflineGoalConversionSummary_QNAME, OfflineGoalConversionSummary.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfOfflineConversionAlert }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfOfflineConversionAlert }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfOfflineConversionAlert")
+    public JAXBElement<ArrayOfOfflineConversionAlert> createArrayOfOfflineConversionAlert(ArrayOfOfflineConversionAlert value) {
+        return new JAXBElement<>(_ArrayOfOfflineConversionAlert_QNAME, ArrayOfOfflineConversionAlert.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link OfflineConversionAlert }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link OfflineConversionAlert }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "OfflineConversionAlert")
+    public JAXBElement<OfflineConversionAlert> createOfflineConversionAlert(OfflineConversionAlert value) {
+        return new JAXBElement<>(_OfflineConversionAlert_QNAME, OfflineConversionAlert.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link OfflineConversionUnattributedReason }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link OfflineConversionUnattributedReason }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "OfflineConversionUnattributedReason")
+    public JAXBElement<OfflineConversionUnattributedReason> createOfflineConversionUnattributedReason(OfflineConversionUnattributedReason value) {
+        return new JAXBElement<>(_OfflineConversionUnattributedReason_QNAME, OfflineConversionUnattributedReason.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfOfflineGoalDailySummary }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfOfflineGoalDailySummary }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfOfflineGoalDailySummary")
+    public JAXBElement<ArrayOfOfflineGoalDailySummary> createArrayOfOfflineGoalDailySummary(ArrayOfOfflineGoalDailySummary value) {
+        return new JAXBElement<>(_ArrayOfOfflineGoalDailySummary_QNAME, ArrayOfOfflineGoalDailySummary.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link OfflineGoalDailySummary }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link OfflineGoalDailySummary }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "OfflineGoalDailySummary")
+    public JAXBElement<OfflineGoalDailySummary> createOfflineGoalDailySummary(OfflineGoalDailySummary value) {
+        return new JAXBElement<>(_OfflineGoalDailySummary_QNAME, OfflineGoalDailySummary.class, null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfLabel }{@code >}
      * 
      * @param value
@@ -11701,6 +15327,46 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "Experiment")
     public JAXBElement<Experiment> createExperiment(Experiment value) {
         return new JAXBElement<>(_Experiment_QNAME, Experiment.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfExperimentArm }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfExperimentArm }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfExperimentArm")
+    public JAXBElement<ArrayOfExperimentArm> createArrayOfExperimentArm(ArrayOfExperimentArm value) {
+        return new JAXBElement<>(_ArrayOfExperimentArm_QNAME, ArrayOfExperimentArm.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ExperimentArm }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ExperimentArm }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ExperimentArm")
+    public JAXBElement<ExperimentArm> createExperimentArm(ExperimentArm value) {
+        return new JAXBElement<>(_ExperimentArm_QNAME, ExperimentArm.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link ExperimentAdditionalField }{@code >}{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link ExperimentAdditionalField }{@code >}{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ExperimentAdditionalField")
+    @XmlJavaTypeAdapter(Adapter31 .class)
+    public JAXBElement<Collection<ExperimentAdditionalField>> createExperimentAdditionalField(Collection<ExperimentAdditionalField> value) {
+        return new JAXBElement<>(_ExperimentAdditionalField_QNAME, ((Class) Collection.class), null, value);
     }
 
     /**
@@ -11881,7 +15547,7 @@ public class ObjectFactory {
      *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link ImportAdditionalField }{@code >}{@code >}
      */
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ImportAdditionalField")
-    @XmlJavaTypeAdapter(Adapter20 .class)
+    @XmlJavaTypeAdapter(Adapter32 .class)
     public JAXBElement<Collection<ImportAdditionalField>> createImportAdditionalField(Collection<ImportAdditionalField> value) {
         return new JAXBElement<>(_ImportAdditionalField_QNAME, ((Class) Collection.class), null, value);
     }
@@ -11978,6 +15644,32 @@ public class ObjectFactory {
     }
 
     /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfHTML5 }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfHTML5 }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfHTML5")
+    public JAXBElement<ArrayOfHTML5> createArrayOfHTML5(ArrayOfHTML5 value) {
+        return new JAXBElement<>(_ArrayOfHTML5_QNAME, ArrayOfHTML5 .class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link HTML5 }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link HTML5 }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "HTML5")
+    public JAXBElement<HTML5> createHTML5(HTML5 value) {
+        return new JAXBElement<>(_HTML5_QNAME, HTML5 .class, null, value);
+    }
+
+    /**
      * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfCampaignConversionGoal }{@code >}
      * 
      * @param value
@@ -12001,6 +15693,1425 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CampaignConversionGoal")
     public JAXBElement<CampaignConversionGoal> createCampaignConversionGoal(CampaignConversionGoal value) {
         return new JAXBElement<>(_CampaignConversionGoal_QNAME, CampaignConversionGoal.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfDataExclusion }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfDataExclusion }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfDataExclusion")
+    public JAXBElement<ArrayOfDataExclusion> createArrayOfDataExclusion(ArrayOfDataExclusion value) {
+        return new JAXBElement<>(_ArrayOfDataExclusion_QNAME, ArrayOfDataExclusion.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link DataExclusion }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link DataExclusion }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "DataExclusion")
+    public JAXBElement<DataExclusion> createDataExclusion(DataExclusion value) {
+        return new JAXBElement<>(_DataExclusion_QNAME, DataExclusion.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfCampaignAssociation }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfCampaignAssociation }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfCampaignAssociation")
+    public JAXBElement<ArrayOfCampaignAssociation> createArrayOfCampaignAssociation(ArrayOfCampaignAssociation value) {
+        return new JAXBElement<>(_ArrayOfCampaignAssociation_QNAME, ArrayOfCampaignAssociation.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CampaignAssociation }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CampaignAssociation }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CampaignAssociation")
+    public JAXBElement<CampaignAssociation> createCampaignAssociation(CampaignAssociation value) {
+        return new JAXBElement<>(_CampaignAssociation_QNAME, CampaignAssociation.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link DeviceType }{@code >}{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link DeviceType }{@code >}{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "DeviceType")
+    @XmlJavaTypeAdapter(Adapter33 .class)
+    public JAXBElement<Collection<DeviceType>> createDeviceType(Collection<DeviceType> value) {
+        return new JAXBElement<>(_DeviceType_QNAME, ((Class) Collection.class), null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfSeasonalityAdjustment }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfSeasonalityAdjustment }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfSeasonalityAdjustment")
+    public JAXBElement<ArrayOfSeasonalityAdjustment> createArrayOfSeasonalityAdjustment(ArrayOfSeasonalityAdjustment value) {
+        return new JAXBElement<>(_ArrayOfSeasonalityAdjustment_QNAME, ArrayOfSeasonalityAdjustment.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link SeasonalityAdjustment }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link SeasonalityAdjustment }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "SeasonalityAdjustment")
+    public JAXBElement<SeasonalityAdjustment> createSeasonalityAdjustment(SeasonalityAdjustment value) {
+        return new JAXBElement<>(_SeasonalityAdjustment_QNAME, SeasonalityAdjustment.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationTextTone }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationTextTone }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationTextTone")
+    public JAXBElement<AdRecommendationTextTone> createAdRecommendationTextTone(AdRecommendationTextTone value) {
+        return new JAXBElement<>(_AdRecommendationTextTone_QNAME, AdRecommendationTextTone.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationAdditionalField }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationAdditionalField }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationAdditionalField")
+    public JAXBElement<AdRecommendationAdditionalField> createAdRecommendationAdditionalField(AdRecommendationAdditionalField value) {
+        return new JAXBElement<>(_AdRecommendationAdditionalField_QNAME, AdRecommendationAdditionalField.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationImageSuggestion }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationImageSuggestion }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfAdRecommendationImageSuggestion")
+    public JAXBElement<ArrayOfAdRecommendationImageSuggestion> createArrayOfAdRecommendationImageSuggestion(ArrayOfAdRecommendationImageSuggestion value) {
+        return new JAXBElement<>(_ArrayOfAdRecommendationImageSuggestion_QNAME, ArrayOfAdRecommendationImageSuggestion.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationImageSuggestion }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationImageSuggestion }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationImageSuggestion")
+    public JAXBElement<AdRecommendationImageSuggestion> createAdRecommendationImageSuggestion(AdRecommendationImageSuggestion value) {
+        return new JAXBElement<>(_AdRecommendationImageSuggestion_QNAME, AdRecommendationImageSuggestion.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationImageSuggestionMetadata }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationImageSuggestionMetadata }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationImageSuggestionMetadata")
+    public JAXBElement<AdRecommendationImageSuggestionMetadata> createAdRecommendationImageSuggestionMetadata(AdRecommendationImageSuggestionMetadata value) {
+        return new JAXBElement<>(_AdRecommendationImageSuggestionMetadata_QNAME, AdRecommendationImageSuggestionMetadata.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationCustomizedProperty }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationCustomizedProperty }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfAdRecommendationCustomizedProperty")
+    public JAXBElement<ArrayOfAdRecommendationCustomizedProperty> createArrayOfAdRecommendationCustomizedProperty(ArrayOfAdRecommendationCustomizedProperty value) {
+        return new JAXBElement<>(_ArrayOfAdRecommendationCustomizedProperty_QNAME, ArrayOfAdRecommendationCustomizedProperty.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationCustomizedProperty }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationCustomizedProperty }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationCustomizedProperty")
+    public JAXBElement<AdRecommendationCustomizedProperty> createAdRecommendationCustomizedProperty(AdRecommendationCustomizedProperty value) {
+        return new JAXBElement<>(_AdRecommendationCustomizedProperty_QNAME, AdRecommendationCustomizedProperty.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationImageAssetProperty }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationImageAssetProperty }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfAdRecommendationImageAssetProperty")
+    public JAXBElement<ArrayOfAdRecommendationImageAssetProperty> createArrayOfAdRecommendationImageAssetProperty(ArrayOfAdRecommendationImageAssetProperty value) {
+        return new JAXBElement<>(_ArrayOfAdRecommendationImageAssetProperty_QNAME, ArrayOfAdRecommendationImageAssetProperty.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationImageAssetProperty }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationImageAssetProperty }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationImageAssetProperty")
+    public JAXBElement<AdRecommendationImageAssetProperty> createAdRecommendationImageAssetProperty(AdRecommendationImageAssetProperty value) {
+        return new JAXBElement<>(_AdRecommendationImageAssetProperty_QNAME, AdRecommendationImageAssetProperty.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationImageField }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationImageField }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationImageField")
+    public JAXBElement<AdRecommendationImageField> createAdRecommendationImageField(AdRecommendationImageField value) {
+        return new JAXBElement<>(_AdRecommendationImageField_QNAME, AdRecommendationImageField.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationTextAssetProperty }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationTextAssetProperty }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfAdRecommendationTextAssetProperty")
+    public JAXBElement<ArrayOfAdRecommendationTextAssetProperty> createArrayOfAdRecommendationTextAssetProperty(ArrayOfAdRecommendationTextAssetProperty value) {
+        return new JAXBElement<>(_ArrayOfAdRecommendationTextAssetProperty_QNAME, ArrayOfAdRecommendationTextAssetProperty.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationTextAssetProperty }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationTextAssetProperty }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationTextAssetProperty")
+    public JAXBElement<AdRecommendationTextAssetProperty> createAdRecommendationTextAssetProperty(AdRecommendationTextAssetProperty value) {
+        return new JAXBElement<>(_AdRecommendationTextAssetProperty_QNAME, AdRecommendationTextAssetProperty.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationTextField }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationTextField }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationTextField")
+    public JAXBElement<AdRecommendationTextField> createAdRecommendationTextField(AdRecommendationTextField value) {
+        return new JAXBElement<>(_AdRecommendationTextField_QNAME, AdRecommendationTextField.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationVideoType }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationVideoType }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationVideoType")
+    public JAXBElement<AdRecommendationVideoType> createAdRecommendationVideoType(AdRecommendationVideoType value) {
+        return new JAXBElement<>(_AdRecommendationVideoType_QNAME, AdRecommendationVideoType.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationVideoSuggestion }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationVideoSuggestion }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfAdRecommendationVideoSuggestion")
+    public JAXBElement<ArrayOfAdRecommendationVideoSuggestion> createArrayOfAdRecommendationVideoSuggestion(ArrayOfAdRecommendationVideoSuggestion value) {
+        return new JAXBElement<>(_ArrayOfAdRecommendationVideoSuggestion_QNAME, ArrayOfAdRecommendationVideoSuggestion.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationVideoSuggestion }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationVideoSuggestion }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationVideoSuggestion")
+    public JAXBElement<AdRecommendationVideoSuggestion> createAdRecommendationVideoSuggestion(AdRecommendationVideoSuggestion value) {
+        return new JAXBElement<>(_AdRecommendationVideoSuggestion_QNAME, AdRecommendationVideoSuggestion.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationJobInfo }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationJobInfo }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationJobInfo")
+    public JAXBElement<AdRecommendationJobInfo> createAdRecommendationJobInfo(AdRecommendationJobInfo value) {
+        return new JAXBElement<>(_AdRecommendationJobInfo_QNAME, AdRecommendationJobInfo.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationTextRefineOperation }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationTextRefineOperation }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfAdRecommendationTextRefineOperation")
+    public JAXBElement<ArrayOfAdRecommendationTextRefineOperation> createArrayOfAdRecommendationTextRefineOperation(ArrayOfAdRecommendationTextRefineOperation value) {
+        return new JAXBElement<>(_ArrayOfAdRecommendationTextRefineOperation_QNAME, ArrayOfAdRecommendationTextRefineOperation.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationTextRefineOperation }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationTextRefineOperation }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationTextRefineOperation")
+    public JAXBElement<AdRecommendationTextRefineOperation> createAdRecommendationTextRefineOperation(AdRecommendationTextRefineOperation value) {
+        return new JAXBElement<>(_AdRecommendationTextRefineOperation_QNAME, AdRecommendationTextRefineOperation.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationImageRefineOperation }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationImageRefineOperation }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfAdRecommendationImageRefineOperation")
+    public JAXBElement<ArrayOfAdRecommendationImageRefineOperation> createArrayOfAdRecommendationImageRefineOperation(ArrayOfAdRecommendationImageRefineOperation value) {
+        return new JAXBElement<>(_ArrayOfAdRecommendationImageRefineOperation_QNAME, ArrayOfAdRecommendationImageRefineOperation.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationImageRefineOperation }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationImageRefineOperation }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationImageRefineOperation")
+    public JAXBElement<AdRecommendationImageRefineOperation> createAdRecommendationImageRefineOperation(AdRecommendationImageRefineOperation value) {
+        return new JAXBElement<>(_AdRecommendationImageRefineOperation_QNAME, AdRecommendationImageRefineOperation.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationImageRefineType }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationImageRefineType }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationImageRefineType")
+    public JAXBElement<AdRecommendationImageRefineType> createAdRecommendationImageRefineType(AdRecommendationImageRefineType value) {
+        return new JAXBElement<>(_AdRecommendationImageRefineType_QNAME, AdRecommendationImageRefineType.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationTextRefineResult }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationTextRefineResult }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfAdRecommendationTextRefineResult")
+    public JAXBElement<ArrayOfAdRecommendationTextRefineResult> createArrayOfAdRecommendationTextRefineResult(ArrayOfAdRecommendationTextRefineResult value) {
+        return new JAXBElement<>(_ArrayOfAdRecommendationTextRefineResult_QNAME, ArrayOfAdRecommendationTextRefineResult.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationTextRefineResult }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationTextRefineResult }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationTextRefineResult")
+    public JAXBElement<AdRecommendationTextRefineResult> createAdRecommendationTextRefineResult(AdRecommendationTextRefineResult value) {
+        return new JAXBElement<>(_AdRecommendationTextRefineResult_QNAME, AdRecommendationTextRefineResult.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationMediaRefineResult }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationMediaRefineResult }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfAdRecommendationMediaRefineResult")
+    public JAXBElement<ArrayOfAdRecommendationMediaRefineResult> createArrayOfAdRecommendationMediaRefineResult(ArrayOfAdRecommendationMediaRefineResult value) {
+        return new JAXBElement<>(_ArrayOfAdRecommendationMediaRefineResult_QNAME, ArrayOfAdRecommendationMediaRefineResult.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationMediaRefineResult }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationMediaRefineResult }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationMediaRefineResult")
+    public JAXBElement<AdRecommendationMediaRefineResult> createAdRecommendationMediaRefineResult(AdRecommendationMediaRefineResult value) {
+        return new JAXBElement<>(_AdRecommendationMediaRefineResult_QNAME, AdRecommendationMediaRefineResult.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationRefinedMedia }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAdRecommendationRefinedMedia }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfAdRecommendationRefinedMedia")
+    public JAXBElement<ArrayOfAdRecommendationRefinedMedia> createArrayOfAdRecommendationRefinedMedia(ArrayOfAdRecommendationRefinedMedia value) {
+        return new JAXBElement<>(_ArrayOfAdRecommendationRefinedMedia_QNAME, ArrayOfAdRecommendationRefinedMedia.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AdRecommendationRefinedMedia }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AdRecommendationRefinedMedia }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AdRecommendationRefinedMedia")
+    public JAXBElement<AdRecommendationRefinedMedia> createAdRecommendationRefinedMedia(AdRecommendationRefinedMedia value) {
+        return new JAXBElement<>(_AdRecommendationRefinedMedia_QNAME, AdRecommendationRefinedMedia.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfConversionValueRule }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfConversionValueRule }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfConversionValueRule")
+    public JAXBElement<ArrayOfConversionValueRule> createArrayOfConversionValueRule(ArrayOfConversionValueRule value) {
+        return new JAXBElement<>(_ArrayOfConversionValueRule_QNAME, ArrayOfConversionValueRule.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ConversionValueRule }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ConversionValueRule }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ConversionValueRule")
+    public JAXBElement<ConversionValueRule> createConversionValueRule(ConversionValueRule value) {
+        return new JAXBElement<>(_ConversionValueRule_QNAME, ConversionValueRule.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AudienceCondition }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AudienceCondition }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AudienceCondition")
+    public JAXBElement<AudienceCondition> createAudienceCondition(AudienceCondition value) {
+        return new JAXBElement<>(_AudienceCondition_QNAME, AudienceCondition.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAudienceConditionItem }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAudienceConditionItem }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfAudienceConditionItem")
+    public JAXBElement<ArrayOfAudienceConditionItem> createArrayOfAudienceConditionItem(ArrayOfAudienceConditionItem value) {
+        return new JAXBElement<>(_ArrayOfAudienceConditionItem_QNAME, ArrayOfAudienceConditionItem.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AudienceConditionItem }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AudienceConditionItem }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AudienceConditionItem")
+    public JAXBElement<AudienceConditionItem> createAudienceConditionItem(AudienceConditionItem value) {
+        return new JAXBElement<>(_AudienceConditionItem_QNAME, AudienceConditionItem.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link DeviceCondition }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link DeviceCondition }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "DeviceCondition")
+    public JAXBElement<DeviceCondition> createDeviceCondition(DeviceCondition value) {
+        return new JAXBElement<>(_DeviceCondition_QNAME, DeviceCondition.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link LocationCondition }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link LocationCondition }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "LocationCondition")
+    public JAXBElement<LocationCondition> createLocationCondition(LocationCondition value) {
+        return new JAXBElement<>(_LocationCondition_QNAME, LocationCondition.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfLocationConditionItem }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfLocationConditionItem }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfLocationConditionItem")
+    public JAXBElement<ArrayOfLocationConditionItem> createArrayOfLocationConditionItem(ArrayOfLocationConditionItem value) {
+        return new JAXBElement<>(_ArrayOfLocationConditionItem_QNAME, ArrayOfLocationConditionItem.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link LocationConditionItem }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link LocationConditionItem }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "LocationConditionItem")
+    public JAXBElement<LocationConditionItem> createLocationConditionItem(LocationConditionItem value) {
+        return new JAXBElement<>(_LocationConditionItem_QNAME, LocationConditionItem.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link LocationType }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link LocationType }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "LocationType")
+    public JAXBElement<LocationType> createLocationType(LocationType value) {
+        return new JAXBElement<>(_LocationType_QNAME, LocationType.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ConversionValueRuleOperator }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ConversionValueRuleOperator }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ConversionValueRuleOperator")
+    public JAXBElement<ConversionValueRuleOperator> createConversionValueRuleOperator(ConversionValueRuleOperator value) {
+        return new JAXBElement<>(_ConversionValueRuleOperator_QNAME, ConversionValueRuleOperator.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ConversionValueRuleStatus }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ConversionValueRuleStatus }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ConversionValueRuleStatus")
+    public JAXBElement<ConversionValueRuleStatus> createConversionValueRuleStatus(ConversionValueRuleStatus value) {
+        return new JAXBElement<>(_ConversionValueRuleStatus_QNAME, ConversionValueRuleStatus.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfBrandKit }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfBrandKit }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfBrandKit")
+    public JAXBElement<ArrayOfBrandKit> createArrayOfBrandKit(ArrayOfBrandKit value) {
+        return new JAXBElement<>(_ArrayOfBrandKit_QNAME, ArrayOfBrandKit.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link BrandKit }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link BrandKit }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "BrandKit")
+    public JAXBElement<BrandKit> createBrandKit(BrandKit value) {
+        return new JAXBElement<>(_BrandKit_QNAME, BrandKit.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link BrandVoice }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link BrandVoice }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "BrandVoice")
+    public JAXBElement<BrandVoice> createBrandVoice(BrandVoice value) {
+        return new JAXBElement<>(_BrandVoice_QNAME, BrandVoice.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfBrandKitFont }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfBrandKitFont }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfBrandKitFont")
+    public JAXBElement<ArrayOfBrandKitFont> createArrayOfBrandKitFont(ArrayOfBrandKitFont value) {
+        return new JAXBElement<>(_ArrayOfBrandKitFont_QNAME, ArrayOfBrandKitFont.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link BrandKitFont }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link BrandKitFont }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "BrandKitFont")
+    public JAXBElement<BrandKitFont> createBrandKitFont(BrandKitFont value) {
+        return new JAXBElement<>(_BrandKitFont_QNAME, BrandKitFont.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfBrandKitImage }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfBrandKitImage }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfBrandKitImage")
+    public JAXBElement<ArrayOfBrandKitImage> createArrayOfBrandKitImage(ArrayOfBrandKitImage value) {
+        return new JAXBElement<>(_ArrayOfBrandKitImage_QNAME, ArrayOfBrandKitImage.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link BrandKitImage }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link BrandKitImage }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "BrandKitImage")
+    public JAXBElement<BrandKitImage> createBrandKitImage(BrandKitImage value) {
+        return new JAXBElement<>(_BrandKitImage_QNAME, BrandKitImage.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfBrandKitPalette }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfBrandKitPalette }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfBrandKitPalette")
+    public JAXBElement<ArrayOfBrandKitPalette> createArrayOfBrandKitPalette(ArrayOfBrandKitPalette value) {
+        return new JAXBElement<>(_ArrayOfBrandKitPalette_QNAME, ArrayOfBrandKitPalette.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link BrandKitPalette }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link BrandKitPalette }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "BrandKitPalette")
+    public JAXBElement<BrandKitPalette> createBrandKitPalette(BrandKitPalette value) {
+        return new JAXBElement<>(_BrandKitPalette_QNAME, BrandKitPalette.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfBrandKitColor }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfBrandKitColor }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfBrandKitColor")
+    public JAXBElement<ArrayOfBrandKitColor> createArrayOfBrandKitColor(ArrayOfBrandKitColor value) {
+        return new JAXBElement<>(_ArrayOfBrandKitColor_QNAME, ArrayOfBrandKitColor.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link BrandKitColor }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link BrandKitColor }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "BrandKitColor")
+    public JAXBElement<BrandKitColor> createBrandKitColor(BrandKitColor value) {
+        return new JAXBElement<>(_BrandKitColor_QNAME, BrandKitColor.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfNewCustomerAcquisitionGoal }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfNewCustomerAcquisitionGoal }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfNewCustomerAcquisitionGoal")
+    public JAXBElement<ArrayOfNewCustomerAcquisitionGoal> createArrayOfNewCustomerAcquisitionGoal(ArrayOfNewCustomerAcquisitionGoal value) {
+        return new JAXBElement<>(_ArrayOfNewCustomerAcquisitionGoal_QNAME, ArrayOfNewCustomerAcquisitionGoal.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link NewCustomerAcquisitionGoal }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link NewCustomerAcquisitionGoal }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "NewCustomerAcquisitionGoal")
+    public JAXBElement<NewCustomerAcquisitionGoal> createNewCustomerAcquisitionGoal(NewCustomerAcquisitionGoal value) {
+        return new JAXBElement<>(_NewCustomerAcquisitionGoal_QNAME, NewCustomerAcquisitionGoal.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAudienceIdName }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAudienceIdName }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfAudienceIdName")
+    public JAXBElement<ArrayOfAudienceIdName> createArrayOfAudienceIdName(ArrayOfAudienceIdName value) {
+        return new JAXBElement<>(_ArrayOfAudienceIdName_QNAME, ArrayOfAudienceIdName.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AudienceIdName }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AudienceIdName }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AudienceIdName")
+    public JAXBElement<AudienceIdName> createAudienceIdName(AudienceIdName value) {
+        return new JAXBElement<>(_AudienceIdName_QNAME, AudienceIdName.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link VideoTemplateFilter }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link VideoTemplateFilter }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "VideoTemplateFilter")
+    public JAXBElement<VideoTemplateFilter> createVideoTemplateFilter(VideoTemplateFilter value) {
+        return new JAXBElement<>(_VideoTemplateFilter_QNAME, VideoTemplateFilter.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfClipchampTemplateInfo }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfClipchampTemplateInfo }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfClipchampTemplateInfo")
+    public JAXBElement<ArrayOfClipchampTemplateInfo> createArrayOfClipchampTemplateInfo(ArrayOfClipchampTemplateInfo value) {
+        return new JAXBElement<>(_ArrayOfClipchampTemplateInfo_QNAME, ArrayOfClipchampTemplateInfo.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ClipchampTemplateInfo }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ClipchampTemplateInfo }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ClipchampTemplateInfo")
+    public JAXBElement<ClipchampTemplateInfo> createClipchampTemplateInfo(ClipchampTemplateInfo value) {
+        return new JAXBElement<>(_ClipchampTemplateInfo_QNAME, ClipchampTemplateInfo.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AudioFilter }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AudioFilter }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AudioFilter")
+    public JAXBElement<AudioFilter> createAudioFilter(AudioFilter value) {
+        return new JAXBElement<>(_AudioFilter_QNAME, AudioFilter.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link SupportedClipchampAudioData }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link SupportedClipchampAudioData }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "SupportedClipchampAudioData")
+    public JAXBElement<SupportedClipchampAudioData> createSupportedClipchampAudioData(SupportedClipchampAudioData value) {
+        return new JAXBElement<>(_SupportedClipchampAudioData_QNAME, SupportedClipchampAudioData.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfSupportedClipchampAudio }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfSupportedClipchampAudio }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfSupportedClipchampAudio")
+    public JAXBElement<ArrayOfSupportedClipchampAudio> createArrayOfSupportedClipchampAudio(ArrayOfSupportedClipchampAudio value) {
+        return new JAXBElement<>(_ArrayOfSupportedClipchampAudio_QNAME, ArrayOfSupportedClipchampAudio.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link SupportedClipchampAudio }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link SupportedClipchampAudio }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "SupportedClipchampAudio")
+    public JAXBElement<SupportedClipchampAudio> createSupportedClipchampAudio(SupportedClipchampAudio value) {
+        return new JAXBElement<>(_SupportedClipchampAudio_QNAME, SupportedClipchampAudio.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link SupportedFontsData }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link SupportedFontsData }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "SupportedFontsData")
+    public JAXBElement<SupportedFontsData> createSupportedFontsData(SupportedFontsData value) {
+        return new JAXBElement<>(_SupportedFontsData_QNAME, SupportedFontsData.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfSupportedFont }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfSupportedFont }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfSupportedFont")
+    public JAXBElement<ArrayOfSupportedFont> createArrayOfSupportedFont(ArrayOfSupportedFont value) {
+        return new JAXBElement<>(_ArrayOfSupportedFont_QNAME, ArrayOfSupportedFont.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link SupportedFont }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link SupportedFont }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "SupportedFont")
+    public JAXBElement<SupportedFont> createSupportedFont(SupportedFont value) {
+        return new JAXBElement<>(_SupportedFont_QNAME, SupportedFont.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfHealthCheckEntity }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfHealthCheckEntity }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfHealthCheckEntity")
+    public JAXBElement<ArrayOfHealthCheckEntity> createArrayOfHealthCheckEntity(ArrayOfHealthCheckEntity value) {
+        return new JAXBElement<>(_ArrayOfHealthCheckEntity_QNAME, ArrayOfHealthCheckEntity.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link HealthCheckEntity }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link HealthCheckEntity }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "HealthCheckEntity")
+    public JAXBElement<HealthCheckEntity> createHealthCheckEntity(HealthCheckEntity value) {
+        return new JAXBElement<>(_HealthCheckEntity_QNAME, HealthCheckEntity.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfHealthCheckMetadata }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfHealthCheckMetadata }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfHealthCheckMetadata")
+    public JAXBElement<ArrayOfHealthCheckMetadata> createArrayOfHealthCheckMetadata(ArrayOfHealthCheckMetadata value) {
+        return new JAXBElement<>(_ArrayOfHealthCheckMetadata_QNAME, ArrayOfHealthCheckMetadata.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link HealthCheckMetadata }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link HealthCheckMetadata }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "HealthCheckMetadata")
+    public JAXBElement<HealthCheckMetadata> createHealthCheckMetadata(HealthCheckMetadata value) {
+        return new JAXBElement<>(_HealthCheckMetadata_QNAME, HealthCheckMetadata.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfHealthCheckColumnMetadata }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfHealthCheckColumnMetadata }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfHealthCheckColumnMetadata")
+    public JAXBElement<ArrayOfHealthCheckColumnMetadata> createArrayOfHealthCheckColumnMetadata(ArrayOfHealthCheckColumnMetadata value) {
+        return new JAXBElement<>(_ArrayOfHealthCheckColumnMetadata_QNAME, ArrayOfHealthCheckColumnMetadata.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link HealthCheckColumnMetadata }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link HealthCheckColumnMetadata }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "HealthCheckColumnMetadata")
+    public JAXBElement<HealthCheckColumnMetadata> createHealthCheckColumnMetadata(HealthCheckColumnMetadata value) {
+        return new JAXBElement<>(_HealthCheckColumnMetadata_QNAME, HealthCheckColumnMetadata.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfHealthCheckActionLinkMetadata }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfHealthCheckActionLinkMetadata }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfHealthCheckActionLinkMetadata")
+    public JAXBElement<ArrayOfHealthCheckActionLinkMetadata> createArrayOfHealthCheckActionLinkMetadata(ArrayOfHealthCheckActionLinkMetadata value) {
+        return new JAXBElement<>(_ArrayOfHealthCheckActionLinkMetadata_QNAME, ArrayOfHealthCheckActionLinkMetadata.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link HealthCheckActionLinkMetadata }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link HealthCheckActionLinkMetadata }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "HealthCheckActionLinkMetadata")
+    public JAXBElement<HealthCheckActionLinkMetadata> createHealthCheckActionLinkMetadata(HealthCheckActionLinkMetadata value) {
+        return new JAXBElement<>(_HealthCheckActionLinkMetadata_QNAME, HealthCheckActionLinkMetadata.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfHealthCheckData }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfHealthCheckData }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfHealthCheckData")
+    public JAXBElement<ArrayOfHealthCheckData> createArrayOfHealthCheckData(ArrayOfHealthCheckData value) {
+        return new JAXBElement<>(_ArrayOfHealthCheckData_QNAME, ArrayOfHealthCheckData.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link HealthCheckData }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link HealthCheckData }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "HealthCheckData")
+    public JAXBElement<HealthCheckData> createHealthCheckData(HealthCheckData value) {
+        return new JAXBElement<>(_HealthCheckData_QNAME, HealthCheckData.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link HealthCheckSubEntityData }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link HealthCheckSubEntityData }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "HealthCheckSubEntityData")
+    public JAXBElement<HealthCheckSubEntityData> createHealthCheckSubEntityData(HealthCheckSubEntityData value) {
+        return new JAXBElement<>(_HealthCheckSubEntityData_QNAME, HealthCheckSubEntityData.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfHealthCheckError }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfHealthCheckError }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfHealthCheckError")
+    public JAXBElement<ArrayOfHealthCheckError> createArrayOfHealthCheckError(ArrayOfHealthCheckError value) {
+        return new JAXBElement<>(_ArrayOfHealthCheckError_QNAME, ArrayOfHealthCheckError.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link HealthCheckError }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link HealthCheckError }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "HealthCheckError")
+    public JAXBElement<HealthCheckError> createHealthCheckError(HealthCheckError value) {
+        return new JAXBElement<>(_HealthCheckError_QNAME, HealthCheckError.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfDiagnosticsEntity }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfDiagnosticsEntity }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfDiagnosticsEntity")
+    public JAXBElement<ArrayOfDiagnosticsEntity> createArrayOfDiagnosticsEntity(ArrayOfDiagnosticsEntity value) {
+        return new JAXBElement<>(_ArrayOfDiagnosticsEntity_QNAME, ArrayOfDiagnosticsEntity.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link DiagnosticsEntity }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link DiagnosticsEntity }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "DiagnosticsEntity")
+    public JAXBElement<DiagnosticsEntity> createDiagnosticsEntity(DiagnosticsEntity value) {
+        return new JAXBElement<>(_DiagnosticsEntity_QNAME, DiagnosticsEntity.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfDiagnosticsFilter }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfDiagnosticsFilter }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfDiagnosticsFilter")
+    public JAXBElement<ArrayOfDiagnosticsFilter> createArrayOfDiagnosticsFilter(ArrayOfDiagnosticsFilter value) {
+        return new JAXBElement<>(_ArrayOfDiagnosticsFilter_QNAME, ArrayOfDiagnosticsFilter.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link DiagnosticsFilter }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link DiagnosticsFilter }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "DiagnosticsFilter")
+    public JAXBElement<DiagnosticsFilter> createDiagnosticsFilter(DiagnosticsFilter value) {
+        return new JAXBElement<>(_DiagnosticsFilter_QNAME, DiagnosticsFilter.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link DiagnosticsSettings }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link DiagnosticsSettings }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "DiagnosticsSettings")
+    public JAXBElement<DiagnosticsSettings> createDiagnosticsSettings(DiagnosticsSettings value) {
+        return new JAXBElement<>(_DiagnosticsSettings_QNAME, DiagnosticsSettings.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link DiagnosticsRequestStatus }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link DiagnosticsRequestStatus }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "DiagnosticsRequestStatus")
+    public JAXBElement<DiagnosticsRequestStatus> createDiagnosticsRequestStatus(DiagnosticsRequestStatus value) {
+        return new JAXBElement<>(_DiagnosticsRequestStatus_QNAME, DiagnosticsRequestStatus.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfEntityResult }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfEntityResult }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfEntityResult")
+    public JAXBElement<ArrayOfEntityResult> createArrayOfEntityResult(ArrayOfEntityResult value) {
+        return new JAXBElement<>(_ArrayOfEntityResult_QNAME, ArrayOfEntityResult.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link EntityResult }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link EntityResult }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "EntityResult")
+    public JAXBElement<EntityResult> createEntityResult(EntityResult value) {
+        return new JAXBElement<>(_EntityResult_QNAME, EntityResult.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfCategoryResult }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfCategoryResult }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfCategoryResult")
+    public JAXBElement<ArrayOfCategoryResult> createArrayOfCategoryResult(ArrayOfCategoryResult value) {
+        return new JAXBElement<>(_ArrayOfCategoryResult_QNAME, ArrayOfCategoryResult.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CategoryResult }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CategoryResult }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CategoryResult")
+    public JAXBElement<CategoryResult> createCategoryResult(CategoryResult value) {
+        return new JAXBElement<>(_CategoryResult_QNAME, CategoryResult.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAuditPointResult }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAuditPointResult }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfAuditPointResult")
+    public JAXBElement<ArrayOfAuditPointResult> createArrayOfAuditPointResult(ArrayOfAuditPointResult value) {
+        return new JAXBElement<>(_ArrayOfAuditPointResult_QNAME, ArrayOfAuditPointResult.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AuditPointResult }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AuditPointResult }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AuditPointResult")
+    public JAXBElement<AuditPointResult> createAuditPointResult(AuditPointResult value) {
+        return new JAXBElement<>(_AuditPointResult_QNAME, AuditPointResult.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfAnnotationOptOut }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfAnnotationOptOut }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfAnnotationOptOut")
+    public JAXBElement<ArrayOfAnnotationOptOut> createArrayOfAnnotationOptOut(ArrayOfAnnotationOptOut value) {
+        return new JAXBElement<>(_ArrayOfAnnotationOptOut_QNAME, ArrayOfAnnotationOptOut.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link AnnotationOptOut }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link AnnotationOptOut }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "AnnotationOptOut")
+    public JAXBElement<AnnotationOptOut> createAnnotationOptOut(AnnotationOptOut value) {
+        return new JAXBElement<>(_AnnotationOptOut_QNAME, AnnotationOptOut.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfLinkedInSegment }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfLinkedInSegment }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfLinkedInSegment")
+    public JAXBElement<ArrayOfLinkedInSegment> createArrayOfLinkedInSegment(ArrayOfLinkedInSegment value) {
+        return new JAXBElement<>(_ArrayOfLinkedInSegment_QNAME, ArrayOfLinkedInSegment.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link LinkedInSegment }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link LinkedInSegment }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "LinkedInSegment")
+    public JAXBElement<LinkedInSegment> createLinkedInSegment(LinkedInSegment value) {
+        return new JAXBElement<>(_LinkedInSegment_QNAME, LinkedInSegment.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link LinkedInSegmentStatus }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link LinkedInSegmentStatus }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "LinkedInSegmentStatus")
+    public JAXBElement<LinkedInSegmentStatus> createLinkedInSegmentStatus(LinkedInSegmentStatus value) {
+        return new JAXBElement<>(_LinkedInSegmentStatus_QNAME, LinkedInSegmentStatus.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CompanyList }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CompanyList }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CompanyList")
+    public JAXBElement<CompanyList> createCompanyList(CompanyList value) {
+        return new JAXBElement<>(_CompanyList_QNAME, CompanyList.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfCompanyName }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfCompanyName }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "ArrayOfCompanyName")
+    public JAXBElement<ArrayOfCompanyName> createArrayOfCompanyName(ArrayOfCompanyName value) {
+        return new JAXBElement<>(_ArrayOfCompanyName_QNAME, ArrayOfCompanyName.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CompanyName }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CompanyName }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CompanyName")
+    public JAXBElement<CompanyName> createCompanyName(CompanyName value) {
+        return new JAXBElement<>(_CompanyName_QNAME, CompanyName.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link LinkedInCompanyData }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link LinkedInCompanyData }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "LinkedInCompanyData")
+    public JAXBElement<LinkedInCompanyData> createLinkedInCompanyData(LinkedInCompanyData value) {
+        return new JAXBElement<>(_LinkedInCompanyData_QNAME, LinkedInCompanyData.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CompanySizeCategory }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CompanySizeCategory }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CompanySizeCategory")
+    public JAXBElement<CompanySizeCategory> createCompanySizeCategory(CompanySizeCategory value) {
+        return new JAXBElement<>(_CompanySizeCategory_QNAME, CompanySizeCategory.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link CompanyNameStatus }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link CompanyNameStatus }{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "CompanyNameStatus")
+    public JAXBElement<CompanyNameStatus> createCompanyNameStatus(CompanyNameStatus value) {
+        return new JAXBElement<>(_CompanyNameStatus_QNAME, CompanyNameStatus.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link LinkedInSegmentType }{@code >}{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link Collection }{@code <}{@link LinkedInSegmentType }{@code >}{@code >}
+     */
+    @XmlElementDecl(namespace = "https://bingads.microsoft.com/CampaignManagement/v13", name = "LinkedInSegmentType")
+    @XmlJavaTypeAdapter(Adapter34 .class)
+    public JAXBElement<Collection<LinkedInSegmentType>> createLinkedInSegmentType(Collection<LinkedInSegmentType> value) {
+        return new JAXBElement<>(_LinkedInSegmentType_QNAME, ((Class) Collection.class), null, value);
     }
 
     /**
@@ -12040,6 +17151,19 @@ public class ObjectFactory {
     @XmlElementDecl(namespace = "http://schemas.microsoft.com/2003/10/Serialization/Arrays", name = "ArrayOfKeyValueOfstringstring")
     public JAXBElement<ArrayOfKeyValueOfstringstring> createArrayOfKeyValueOfstringstring(ArrayOfKeyValueOfstringstring value) {
         return new JAXBElement<>(_ArrayOfKeyValueOfstringstring_QNAME, ArrayOfKeyValueOfstringstring.class, null, value);
+    }
+
+    /**
+     * Create an instance of {@link JAXBElement }{@code <}{@link ArrayOfint }{@code >}
+     * 
+     * @param value
+     *     Java instance representing xml element's value.
+     * @return
+     *     the new instance of {@link JAXBElement }{@code <}{@link ArrayOfint }{@code >}
+     */
+    @XmlElementDecl(namespace = "http://schemas.microsoft.com/2003/10/Serialization/Arrays", name = "ArrayOfint")
+    public JAXBElement<ArrayOfint> createArrayOfint(ArrayOfint value) {
+        return new JAXBElement<>(_ArrayOfint_QNAME, ArrayOfint.class, null, value);
     }
 
     /**

@@ -25,7 +25,13 @@ public enum CampaignCriterionType {
     PRODUCT_AUDIENCE("ProductAudience"),
     SIMILAR_REMARKETING_LIST("SimilarRemarketingList"),
     STORE("Store"),
-    COMBINED_LIST("CombinedList");
+    COMBINED_LIST("CombinedList"),
+    CUSTOMER_LIST("CustomerList"),
+    IMPRESSION_BASED_REMARKETING_LIST("ImpressionBasedRemarketingList"),
+    JOB_SENIORITY("JobSeniority"),
+    CUSTOM_LINKED_IN("CustomLinkedIn"),
+    JOB_TITLE("JobTitle"),
+    A_I_PROMPT("AIPrompt");
         
     private final String value;
 

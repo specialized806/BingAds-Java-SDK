@@ -1178,6 +1178,47 @@ public interface ICampaignManagementService {
      * 
      * @param parameters
      * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetKeywordsByAssetGroupIdResponse>
+     */
+    @WebMethod(operationName = "GetKeywordsByAssetGroupId", action = "GetKeywordsByAssetGroupId")
+    public Response<GetKeywordsByAssetGroupIdResponse> getKeywordsByAssetGroupIdAsync(
+        @WebParam(name = "GetKeywordsByAssetGroupIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetKeywordsByAssetGroupIdRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetKeywordsByAssetGroupId", action = "GetKeywordsByAssetGroupId")
+    public Future<?> getKeywordsByAssetGroupIdAsync(
+        @WebParam(name = "GetKeywordsByAssetGroupIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetKeywordsByAssetGroupIdRequest parameters,
+        @WebParam(name = "GetKeywordsByAssetGroupIdResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetKeywordsByAssetGroupIdResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetKeywordsByAssetGroupIdResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetKeywordsByAssetGroupId", action = "GetKeywordsByAssetGroupId")
+    @WebResult(name = "GetKeywordsByAssetGroupIdResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetKeywordsByAssetGroupIdResponse getKeywordsByAssetGroupId(
+        @WebParam(name = "GetKeywordsByAssetGroupIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetKeywordsByAssetGroupIdRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
      *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.UpdateKeywordsResponse>
      */
     @WebMethod(operationName = "UpdateKeywords", action = "UpdateKeywords")
@@ -1827,6 +1868,47 @@ public interface ICampaignManagementService {
     public AddMediaResponse addMedia(
         @WebParam(name = "AddMediaRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
         AddMediaRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     *
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.UpdateMediaResponse>
+     */
+    @WebMethod(operationName = "UpdateMedia", action = "UpdateMedia")
+    public Response<UpdateMediaResponse> updateMediaAsync(
+        @WebParam(name = "UpdateMediaRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateMediaRequest parameters);
+
+    /**
+     *
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "UpdateMedia", action = "UpdateMedia")
+    public Future<?> updateMediaAsync(
+        @WebParam(name = "UpdateMediaRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateMediaRequest parameters,
+        @WebParam(name = "UpdateMediaResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<UpdateMediaResponse> asyncHandler);
+
+    /**
+     *
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.UpdateMediaResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "UpdateMedia", action = "UpdateMedia")
+    @WebResult(name = "UpdateMediaResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public UpdateMediaResponse updateMedia(
+        @WebParam(name = "UpdateMediaRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateMediaRequest parameters)
         throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
     ;
 
@@ -4376,6 +4458,47 @@ public interface ICampaignManagementService {
      * 
      * @param parameters
      * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.ApplyCustomerListUserDataResponse>
+     */
+    @WebMethod(operationName = "ApplyCustomerListUserData", action = "ApplyCustomerListUserData")
+    public Response<ApplyCustomerListUserDataResponse> applyCustomerListUserDataAsync(
+        @WebParam(name = "ApplyCustomerListUserDataRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        ApplyCustomerListUserDataRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "ApplyCustomerListUserData", action = "ApplyCustomerListUserData")
+    public Future<?> applyCustomerListUserDataAsync(
+        @WebParam(name = "ApplyCustomerListUserDataRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        ApplyCustomerListUserDataRequest parameters,
+        @WebParam(name = "ApplyCustomerListUserDataResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<ApplyCustomerListUserDataResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.ApplyCustomerListUserDataResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "ApplyCustomerListUserData", action = "ApplyCustomerListUserData")
+    @WebResult(name = "ApplyCustomerListUserDataResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public ApplyCustomerListUserDataResponse applyCustomerListUserData(
+        @WebParam(name = "ApplyCustomerListUserDataRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        ApplyCustomerListUserDataRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
      *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetUetTagsByIdsResponse>
      */
     @WebMethod(operationName = "GetUetTagsByIds", action = "GetUetTagsByIds")
@@ -4779,6 +4902,88 @@ public interface ICampaignManagementService {
     public ApplyOnlineConversionAdjustmentsResponse applyOnlineConversionAdjustments(
         @WebParam(name = "ApplyOnlineConversionAdjustmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
         ApplyOnlineConversionAdjustmentsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetOfflineConversionReportsResponse>
+     */
+    @WebMethod(operationName = "GetOfflineConversionReports", action = "GetOfflineConversionReports")
+    public Response<GetOfflineConversionReportsResponse> getOfflineConversionReportsAsync(
+        @WebParam(name = "GetOfflineConversionReportsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetOfflineConversionReportsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetOfflineConversionReports", action = "GetOfflineConversionReports")
+    public Future<?> getOfflineConversionReportsAsync(
+        @WebParam(name = "GetOfflineConversionReportsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetOfflineConversionReportsRequest parameters,
+        @WebParam(name = "GetOfflineConversionReportsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetOfflineConversionReportsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetOfflineConversionReportsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetOfflineConversionReports", action = "GetOfflineConversionReports")
+    @WebResult(name = "GetOfflineConversionReportsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetOfflineConversionReportsResponse getOfflineConversionReports(
+        @WebParam(name = "GetOfflineConversionReportsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetOfflineConversionReportsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetOfflineConversionReportByGoalIdsResponse>
+     */
+    @WebMethod(operationName = "GetOfflineConversionReportByGoalIds", action = "GetOfflineConversionReportByGoalIds")
+    public Response<GetOfflineConversionReportByGoalIdsResponse> getOfflineConversionReportByGoalIdsAsync(
+        @WebParam(name = "GetOfflineConversionReportByGoalIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetOfflineConversionReportByGoalIdsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetOfflineConversionReportByGoalIds", action = "GetOfflineConversionReportByGoalIds")
+    public Future<?> getOfflineConversionReportByGoalIdsAsync(
+        @WebParam(name = "GetOfflineConversionReportByGoalIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetOfflineConversionReportByGoalIdsRequest parameters,
+        @WebParam(name = "GetOfflineConversionReportByGoalIdsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetOfflineConversionReportByGoalIdsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetOfflineConversionReportByGoalIdsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetOfflineConversionReportByGoalIds", action = "GetOfflineConversionReportByGoalIds")
+    @WebResult(name = "GetOfflineConversionReportByGoalIdsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetOfflineConversionReportByGoalIdsResponse getOfflineConversionReportByGoalIds(
+        @WebParam(name = "GetOfflineConversionReportByGoalIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetOfflineConversionReportByGoalIdsRequest parameters)
         throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
     ;
 
@@ -5811,6 +6016,129 @@ public interface ICampaignManagementService {
      * 
      * @param parameters
      * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.AddHTML5SResponse>
+     */
+    @WebMethod(operationName = "AddHTML5s", action = "AddHTML5s")
+    public Response<AddHTML5SResponse> addHTML5SAsync(
+        @WebParam(name = "AddHTML5sRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddHTML5SRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "AddHTML5s", action = "AddHTML5s")
+    public Future<?> addHTML5SAsync(
+        @WebParam(name = "AddHTML5sRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddHTML5SRequest parameters,
+        @WebParam(name = "AddHTML5sResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<AddHTML5SResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.AddHTML5SResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "AddHTML5s", action = "AddHTML5s")
+    @WebResult(name = "AddHTML5sResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public AddHTML5SResponse addHTML5S(
+        @WebParam(name = "AddHTML5sRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddHTML5SRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetHTML5SByIdsResponse>
+     */
+    @WebMethod(operationName = "GetHTML5sByIds", action = "GetHTML5sByIds")
+    public Response<GetHTML5SByIdsResponse> getHTML5SByIdsAsync(
+        @WebParam(name = "GetHTML5sByIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetHTML5SByIdsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetHTML5sByIds", action = "GetHTML5sByIds")
+    public Future<?> getHTML5SByIdsAsync(
+        @WebParam(name = "GetHTML5sByIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetHTML5SByIdsRequest parameters,
+        @WebParam(name = "GetHTML5sByIdsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetHTML5SByIdsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetHTML5SByIdsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetHTML5sByIds", action = "GetHTML5sByIds")
+    @WebResult(name = "GetHTML5sByIdsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetHTML5SByIdsResponse getHTML5SByIds(
+        @WebParam(name = "GetHTML5sByIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetHTML5SByIdsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.DeleteHTML5SResponse>
+     */
+    @WebMethod(operationName = "DeleteHTML5s", action = "DeleteHTML5s")
+    public Response<DeleteHTML5SResponse> deleteHTML5SAsync(
+        @WebParam(name = "DeleteHTML5sRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        DeleteHTML5SRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "DeleteHTML5s", action = "DeleteHTML5s")
+    public Future<?> deleteHTML5SAsync(
+        @WebParam(name = "DeleteHTML5sRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        DeleteHTML5SRequest parameters,
+        @WebParam(name = "DeleteHTML5sResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<DeleteHTML5SResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.DeleteHTML5SResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "DeleteHTML5s", action = "DeleteHTML5s")
+    @WebResult(name = "DeleteHTML5sResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public DeleteHTML5SResponse deleteHTML5S(
+        @WebParam(name = "DeleteHTML5sRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        DeleteHTML5SRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
      *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.AddCampaignConversionGoalsResponse>
      */
     @WebMethod(operationName = "AddCampaignConversionGoals", action = "AddCampaignConversionGoals")
@@ -5886,6 +6214,1810 @@ public interface ICampaignManagementService {
     public DeleteCampaignConversionGoalsResponse deleteCampaignConversionGoals(
         @WebParam(name = "DeleteCampaignConversionGoalsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
         DeleteCampaignConversionGoalsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.AddDataExclusionsResponse>
+     */
+    @WebMethod(operationName = "AddDataExclusions", action = "AddDataExclusions")
+    public Response<AddDataExclusionsResponse> addDataExclusionsAsync(
+        @WebParam(name = "AddDataExclusionsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddDataExclusionsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "AddDataExclusions", action = "AddDataExclusions")
+    public Future<?> addDataExclusionsAsync(
+        @WebParam(name = "AddDataExclusionsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddDataExclusionsRequest parameters,
+        @WebParam(name = "AddDataExclusionsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<AddDataExclusionsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.AddDataExclusionsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "AddDataExclusions", action = "AddDataExclusions")
+    @WebResult(name = "AddDataExclusionsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public AddDataExclusionsResponse addDataExclusions(
+        @WebParam(name = "AddDataExclusionsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddDataExclusionsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.UpdateDataExclusionsResponse>
+     */
+    @WebMethod(operationName = "UpdateDataExclusions", action = "UpdateDataExclusions")
+    public Response<UpdateDataExclusionsResponse> updateDataExclusionsAsync(
+        @WebParam(name = "UpdateDataExclusionsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateDataExclusionsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "UpdateDataExclusions", action = "UpdateDataExclusions")
+    public Future<?> updateDataExclusionsAsync(
+        @WebParam(name = "UpdateDataExclusionsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateDataExclusionsRequest parameters,
+        @WebParam(name = "UpdateDataExclusionsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<UpdateDataExclusionsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.UpdateDataExclusionsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "UpdateDataExclusions", action = "UpdateDataExclusions")
+    @WebResult(name = "UpdateDataExclusionsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public UpdateDataExclusionsResponse updateDataExclusions(
+        @WebParam(name = "UpdateDataExclusionsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateDataExclusionsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.DeleteDataExclusionsResponse>
+     */
+    @WebMethod(operationName = "DeleteDataExclusions", action = "DeleteDataExclusions")
+    public Response<DeleteDataExclusionsResponse> deleteDataExclusionsAsync(
+        @WebParam(name = "DeleteDataExclusionsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        DeleteDataExclusionsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "DeleteDataExclusions", action = "DeleteDataExclusions")
+    public Future<?> deleteDataExclusionsAsync(
+        @WebParam(name = "DeleteDataExclusionsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        DeleteDataExclusionsRequest parameters,
+        @WebParam(name = "DeleteDataExclusionsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<DeleteDataExclusionsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.DeleteDataExclusionsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "DeleteDataExclusions", action = "DeleteDataExclusions")
+    @WebResult(name = "DeleteDataExclusionsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public DeleteDataExclusionsResponse deleteDataExclusions(
+        @WebParam(name = "DeleteDataExclusionsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        DeleteDataExclusionsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetDataExclusionsByIdsResponse>
+     */
+    @WebMethod(operationName = "GetDataExclusionsByIds", action = "GetDataExclusionsByIds")
+    public Response<GetDataExclusionsByIdsResponse> getDataExclusionsByIdsAsync(
+        @WebParam(name = "GetDataExclusionsByIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetDataExclusionsByIdsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetDataExclusionsByIds", action = "GetDataExclusionsByIds")
+    public Future<?> getDataExclusionsByIdsAsync(
+        @WebParam(name = "GetDataExclusionsByIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetDataExclusionsByIdsRequest parameters,
+        @WebParam(name = "GetDataExclusionsByIdsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetDataExclusionsByIdsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetDataExclusionsByIdsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetDataExclusionsByIds", action = "GetDataExclusionsByIds")
+    @WebResult(name = "GetDataExclusionsByIdsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetDataExclusionsByIdsResponse getDataExclusionsByIds(
+        @WebParam(name = "GetDataExclusionsByIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetDataExclusionsByIdsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetDataExclusionsByAccountIdResponse>
+     */
+    @WebMethod(operationName = "GetDataExclusionsByAccountId", action = "GetDataExclusionsByAccountId")
+    public Response<GetDataExclusionsByAccountIdResponse> getDataExclusionsByAccountIdAsync(
+        @WebParam(name = "GetDataExclusionsByAccountIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetDataExclusionsByAccountIdRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetDataExclusionsByAccountId", action = "GetDataExclusionsByAccountId")
+    public Future<?> getDataExclusionsByAccountIdAsync(
+        @WebParam(name = "GetDataExclusionsByAccountIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetDataExclusionsByAccountIdRequest parameters,
+        @WebParam(name = "GetDataExclusionsByAccountIdResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetDataExclusionsByAccountIdResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetDataExclusionsByAccountIdResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetDataExclusionsByAccountId", action = "GetDataExclusionsByAccountId")
+    @WebResult(name = "GetDataExclusionsByAccountIdResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetDataExclusionsByAccountIdResponse getDataExclusionsByAccountId(
+        @WebParam(name = "GetDataExclusionsByAccountIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetDataExclusionsByAccountIdRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.AddSeasonalityAdjustmentsResponse>
+     */
+    @WebMethod(operationName = "AddSeasonalityAdjustments", action = "AddSeasonalityAdjustments")
+    public Response<AddSeasonalityAdjustmentsResponse> addSeasonalityAdjustmentsAsync(
+        @WebParam(name = "AddSeasonalityAdjustmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddSeasonalityAdjustmentsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "AddSeasonalityAdjustments", action = "AddSeasonalityAdjustments")
+    public Future<?> addSeasonalityAdjustmentsAsync(
+        @WebParam(name = "AddSeasonalityAdjustmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddSeasonalityAdjustmentsRequest parameters,
+        @WebParam(name = "AddSeasonalityAdjustmentsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<AddSeasonalityAdjustmentsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.AddSeasonalityAdjustmentsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "AddSeasonalityAdjustments", action = "AddSeasonalityAdjustments")
+    @WebResult(name = "AddSeasonalityAdjustmentsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public AddSeasonalityAdjustmentsResponse addSeasonalityAdjustments(
+        @WebParam(name = "AddSeasonalityAdjustmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddSeasonalityAdjustmentsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.UpdateSeasonalityAdjustmentsResponse>
+     */
+    @WebMethod(operationName = "UpdateSeasonalityAdjustments", action = "UpdateSeasonalityAdjustments")
+    public Response<UpdateSeasonalityAdjustmentsResponse> updateSeasonalityAdjustmentsAsync(
+        @WebParam(name = "UpdateSeasonalityAdjustmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateSeasonalityAdjustmentsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "UpdateSeasonalityAdjustments", action = "UpdateSeasonalityAdjustments")
+    public Future<?> updateSeasonalityAdjustmentsAsync(
+        @WebParam(name = "UpdateSeasonalityAdjustmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateSeasonalityAdjustmentsRequest parameters,
+        @WebParam(name = "UpdateSeasonalityAdjustmentsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<UpdateSeasonalityAdjustmentsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.UpdateSeasonalityAdjustmentsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "UpdateSeasonalityAdjustments", action = "UpdateSeasonalityAdjustments")
+    @WebResult(name = "UpdateSeasonalityAdjustmentsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public UpdateSeasonalityAdjustmentsResponse updateSeasonalityAdjustments(
+        @WebParam(name = "UpdateSeasonalityAdjustmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateSeasonalityAdjustmentsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.DeleteSeasonalityAdjustmentsResponse>
+     */
+    @WebMethod(operationName = "DeleteSeasonalityAdjustments", action = "DeleteSeasonalityAdjustments")
+    public Response<DeleteSeasonalityAdjustmentsResponse> deleteSeasonalityAdjustmentsAsync(
+        @WebParam(name = "DeleteSeasonalityAdjustmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        DeleteSeasonalityAdjustmentsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "DeleteSeasonalityAdjustments", action = "DeleteSeasonalityAdjustments")
+    public Future<?> deleteSeasonalityAdjustmentsAsync(
+        @WebParam(name = "DeleteSeasonalityAdjustmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        DeleteSeasonalityAdjustmentsRequest parameters,
+        @WebParam(name = "DeleteSeasonalityAdjustmentsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<DeleteSeasonalityAdjustmentsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.DeleteSeasonalityAdjustmentsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "DeleteSeasonalityAdjustments", action = "DeleteSeasonalityAdjustments")
+    @WebResult(name = "DeleteSeasonalityAdjustmentsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public DeleteSeasonalityAdjustmentsResponse deleteSeasonalityAdjustments(
+        @WebParam(name = "DeleteSeasonalityAdjustmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        DeleteSeasonalityAdjustmentsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetSeasonalityAdjustmentsByIdsResponse>
+     */
+    @WebMethod(operationName = "GetSeasonalityAdjustmentsByIds", action = "GetSeasonalityAdjustmentsByIds")
+    public Response<GetSeasonalityAdjustmentsByIdsResponse> getSeasonalityAdjustmentsByIdsAsync(
+        @WebParam(name = "GetSeasonalityAdjustmentsByIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetSeasonalityAdjustmentsByIdsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetSeasonalityAdjustmentsByIds", action = "GetSeasonalityAdjustmentsByIds")
+    public Future<?> getSeasonalityAdjustmentsByIdsAsync(
+        @WebParam(name = "GetSeasonalityAdjustmentsByIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetSeasonalityAdjustmentsByIdsRequest parameters,
+        @WebParam(name = "GetSeasonalityAdjustmentsByIdsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetSeasonalityAdjustmentsByIdsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetSeasonalityAdjustmentsByIdsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetSeasonalityAdjustmentsByIds", action = "GetSeasonalityAdjustmentsByIds")
+    @WebResult(name = "GetSeasonalityAdjustmentsByIdsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetSeasonalityAdjustmentsByIdsResponse getSeasonalityAdjustmentsByIds(
+        @WebParam(name = "GetSeasonalityAdjustmentsByIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetSeasonalityAdjustmentsByIdsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetSeasonalityAdjustmentsByAccountIdResponse>
+     */
+    @WebMethod(operationName = "GetSeasonalityAdjustmentsByAccountId", action = "GetSeasonalityAdjustmentsByAccountId")
+    public Response<GetSeasonalityAdjustmentsByAccountIdResponse> getSeasonalityAdjustmentsByAccountIdAsync(
+        @WebParam(name = "GetSeasonalityAdjustmentsByAccountIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetSeasonalityAdjustmentsByAccountIdRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetSeasonalityAdjustmentsByAccountId", action = "GetSeasonalityAdjustmentsByAccountId")
+    public Future<?> getSeasonalityAdjustmentsByAccountIdAsync(
+        @WebParam(name = "GetSeasonalityAdjustmentsByAccountIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetSeasonalityAdjustmentsByAccountIdRequest parameters,
+        @WebParam(name = "GetSeasonalityAdjustmentsByAccountIdResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetSeasonalityAdjustmentsByAccountIdResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetSeasonalityAdjustmentsByAccountIdResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetSeasonalityAdjustmentsByAccountId", action = "GetSeasonalityAdjustmentsByAccountId")
+    @WebResult(name = "GetSeasonalityAdjustmentsByAccountIdResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetSeasonalityAdjustmentsByAccountIdResponse getSeasonalityAdjustmentsByAccountId(
+        @WebParam(name = "GetSeasonalityAdjustmentsByAccountIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetSeasonalityAdjustmentsByAccountIdRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.CreateAssetGroupRecommendationResponse>
+     */
+    @WebMethod(operationName = "CreateAssetGroupRecommendation", action = "CreateAssetGroupRecommendation")
+    public Response<CreateAssetGroupRecommendationResponse> createAssetGroupRecommendationAsync(
+        @WebParam(name = "CreateAssetGroupRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        CreateAssetGroupRecommendationRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "CreateAssetGroupRecommendation", action = "CreateAssetGroupRecommendation")
+    public Future<?> createAssetGroupRecommendationAsync(
+        @WebParam(name = "CreateAssetGroupRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        CreateAssetGroupRecommendationRequest parameters,
+        @WebParam(name = "CreateAssetGroupRecommendationResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<CreateAssetGroupRecommendationResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.CreateAssetGroupRecommendationResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "CreateAssetGroupRecommendation", action = "CreateAssetGroupRecommendation")
+    @WebResult(name = "CreateAssetGroupRecommendationResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public CreateAssetGroupRecommendationResponse createAssetGroupRecommendation(
+        @WebParam(name = "CreateAssetGroupRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        CreateAssetGroupRecommendationRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.CreateResponsiveAdRecommendationResponse>
+     */
+    @WebMethod(operationName = "CreateResponsiveAdRecommendation", action = "CreateResponsiveAdRecommendation")
+    public Response<CreateResponsiveAdRecommendationResponse> createResponsiveAdRecommendationAsync(
+        @WebParam(name = "CreateResponsiveAdRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        CreateResponsiveAdRecommendationRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "CreateResponsiveAdRecommendation", action = "CreateResponsiveAdRecommendation")
+    public Future<?> createResponsiveAdRecommendationAsync(
+        @WebParam(name = "CreateResponsiveAdRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        CreateResponsiveAdRecommendationRequest parameters,
+        @WebParam(name = "CreateResponsiveAdRecommendationResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<CreateResponsiveAdRecommendationResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.CreateResponsiveAdRecommendationResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "CreateResponsiveAdRecommendation", action = "CreateResponsiveAdRecommendation")
+    @WebResult(name = "CreateResponsiveAdRecommendationResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public CreateResponsiveAdRecommendationResponse createResponsiveAdRecommendation(
+        @WebParam(name = "CreateResponsiveAdRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        CreateResponsiveAdRecommendationRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.CreateResponsiveSearchAdRecommendationResponse>
+     */
+    @WebMethod(operationName = "CreateResponsiveSearchAdRecommendation", action = "CreateResponsiveSearchAdRecommendation")
+    public Response<CreateResponsiveSearchAdRecommendationResponse> createResponsiveSearchAdRecommendationAsync(
+        @WebParam(name = "CreateResponsiveSearchAdRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        CreateResponsiveSearchAdRecommendationRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "CreateResponsiveSearchAdRecommendation", action = "CreateResponsiveSearchAdRecommendation")
+    public Future<?> createResponsiveSearchAdRecommendationAsync(
+        @WebParam(name = "CreateResponsiveSearchAdRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        CreateResponsiveSearchAdRecommendationRequest parameters,
+        @WebParam(name = "CreateResponsiveSearchAdRecommendationResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<CreateResponsiveSearchAdRecommendationResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.CreateResponsiveSearchAdRecommendationResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "CreateResponsiveSearchAdRecommendation", action = "CreateResponsiveSearchAdRecommendation")
+    @WebResult(name = "CreateResponsiveSearchAdRecommendationResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public CreateResponsiveSearchAdRecommendationResponse createResponsiveSearchAdRecommendation(
+        @WebParam(name = "CreateResponsiveSearchAdRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        CreateResponsiveSearchAdRecommendationRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.RefineAssetGroupRecommendationResponse>
+     */
+    @WebMethod(operationName = "RefineAssetGroupRecommendation", action = "RefineAssetGroupRecommendation")
+    public Response<RefineAssetGroupRecommendationResponse> refineAssetGroupRecommendationAsync(
+        @WebParam(name = "RefineAssetGroupRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        RefineAssetGroupRecommendationRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "RefineAssetGroupRecommendation", action = "RefineAssetGroupRecommendation")
+    public Future<?> refineAssetGroupRecommendationAsync(
+        @WebParam(name = "RefineAssetGroupRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        RefineAssetGroupRecommendationRequest parameters,
+        @WebParam(name = "RefineAssetGroupRecommendationResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<RefineAssetGroupRecommendationResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.RefineAssetGroupRecommendationResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "RefineAssetGroupRecommendation", action = "RefineAssetGroupRecommendation")
+    @WebResult(name = "RefineAssetGroupRecommendationResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public RefineAssetGroupRecommendationResponse refineAssetGroupRecommendation(
+        @WebParam(name = "RefineAssetGroupRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        RefineAssetGroupRecommendationRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.RefineResponsiveAdRecommendationResponse>
+     */
+    @WebMethod(operationName = "RefineResponsiveAdRecommendation", action = "RefineResponsiveAdRecommendation")
+    public Response<RefineResponsiveAdRecommendationResponse> refineResponsiveAdRecommendationAsync(
+        @WebParam(name = "RefineResponsiveAdRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        RefineResponsiveAdRecommendationRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "RefineResponsiveAdRecommendation", action = "RefineResponsiveAdRecommendation")
+    public Future<?> refineResponsiveAdRecommendationAsync(
+        @WebParam(name = "RefineResponsiveAdRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        RefineResponsiveAdRecommendationRequest parameters,
+        @WebParam(name = "RefineResponsiveAdRecommendationResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<RefineResponsiveAdRecommendationResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.RefineResponsiveAdRecommendationResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "RefineResponsiveAdRecommendation", action = "RefineResponsiveAdRecommendation")
+    @WebResult(name = "RefineResponsiveAdRecommendationResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public RefineResponsiveAdRecommendationResponse refineResponsiveAdRecommendation(
+        @WebParam(name = "RefineResponsiveAdRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        RefineResponsiveAdRecommendationRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.RefineResponsiveSearchAdRecommendationResponse>
+     */
+    @WebMethod(operationName = "RefineResponsiveSearchAdRecommendation", action = "RefineResponsiveSearchAdRecommendation")
+    public Response<RefineResponsiveSearchAdRecommendationResponse> refineResponsiveSearchAdRecommendationAsync(
+        @WebParam(name = "RefineResponsiveSearchAdRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        RefineResponsiveSearchAdRecommendationRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "RefineResponsiveSearchAdRecommendation", action = "RefineResponsiveSearchAdRecommendation")
+    public Future<?> refineResponsiveSearchAdRecommendationAsync(
+        @WebParam(name = "RefineResponsiveSearchAdRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        RefineResponsiveSearchAdRecommendationRequest parameters,
+        @WebParam(name = "RefineResponsiveSearchAdRecommendationResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<RefineResponsiveSearchAdRecommendationResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.RefineResponsiveSearchAdRecommendationResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "RefineResponsiveSearchAdRecommendation", action = "RefineResponsiveSearchAdRecommendation")
+    @WebResult(name = "RefineResponsiveSearchAdRecommendationResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public RefineResponsiveSearchAdRecommendationResponse refineResponsiveSearchAdRecommendation(
+        @WebParam(name = "RefineResponsiveSearchAdRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        RefineResponsiveSearchAdRecommendationRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetResponsiveAdRecommendationJobResponse>
+     */
+    @WebMethod(operationName = "GetResponsiveAdRecommendationJob", action = "GetResponsiveAdRecommendationJob")
+    public Response<GetResponsiveAdRecommendationJobResponse> getResponsiveAdRecommendationJobAsync(
+        @WebParam(name = "GetResponsiveAdRecommendationJobRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetResponsiveAdRecommendationJobRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetResponsiveAdRecommendationJob", action = "GetResponsiveAdRecommendationJob")
+    public Future<?> getResponsiveAdRecommendationJobAsync(
+        @WebParam(name = "GetResponsiveAdRecommendationJobRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetResponsiveAdRecommendationJobRequest parameters,
+        @WebParam(name = "GetResponsiveAdRecommendationJobResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetResponsiveAdRecommendationJobResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetResponsiveAdRecommendationJobResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetResponsiveAdRecommendationJob", action = "GetResponsiveAdRecommendationJob")
+    @WebResult(name = "GetResponsiveAdRecommendationJobResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetResponsiveAdRecommendationJobResponse getResponsiveAdRecommendationJob(
+        @WebParam(name = "GetResponsiveAdRecommendationJobRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetResponsiveAdRecommendationJobRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.UpdateConversionValueRulesResponse>
+     */
+    @WebMethod(operationName = "UpdateConversionValueRules", action = "UpdateConversionValueRules")
+    public Response<UpdateConversionValueRulesResponse> updateConversionValueRulesAsync(
+        @WebParam(name = "UpdateConversionValueRulesRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateConversionValueRulesRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "UpdateConversionValueRules", action = "UpdateConversionValueRules")
+    public Future<?> updateConversionValueRulesAsync(
+        @WebParam(name = "UpdateConversionValueRulesRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateConversionValueRulesRequest parameters,
+        @WebParam(name = "UpdateConversionValueRulesResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<UpdateConversionValueRulesResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.UpdateConversionValueRulesResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "UpdateConversionValueRules", action = "UpdateConversionValueRules")
+    @WebResult(name = "UpdateConversionValueRulesResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public UpdateConversionValueRulesResponse updateConversionValueRules(
+        @WebParam(name = "UpdateConversionValueRulesRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateConversionValueRulesRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.UpdateConversionValueRulesStatusResponse>
+     */
+    @WebMethod(operationName = "UpdateConversionValueRulesStatus", action = "UpdateConversionValueRulesStatus")
+    public Response<UpdateConversionValueRulesStatusResponse> updateConversionValueRulesStatusAsync(
+        @WebParam(name = "UpdateConversionValueRulesStatusRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateConversionValueRulesStatusRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "UpdateConversionValueRulesStatus", action = "UpdateConversionValueRulesStatus")
+    public Future<?> updateConversionValueRulesStatusAsync(
+        @WebParam(name = "UpdateConversionValueRulesStatusRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateConversionValueRulesStatusRequest parameters,
+        @WebParam(name = "UpdateConversionValueRulesStatusResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<UpdateConversionValueRulesStatusResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.UpdateConversionValueRulesStatusResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "UpdateConversionValueRulesStatus", action = "UpdateConversionValueRulesStatus")
+    @WebResult(name = "UpdateConversionValueRulesStatusResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public UpdateConversionValueRulesStatusResponse updateConversionValueRulesStatus(
+        @WebParam(name = "UpdateConversionValueRulesStatusRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateConversionValueRulesStatusRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.AddConversionValueRulesResponse>
+     */
+    @WebMethod(operationName = "AddConversionValueRules", action = "AddConversionValueRules")
+    public Response<AddConversionValueRulesResponse> addConversionValueRulesAsync(
+        @WebParam(name = "AddConversionValueRulesRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddConversionValueRulesRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "AddConversionValueRules", action = "AddConversionValueRules")
+    public Future<?> addConversionValueRulesAsync(
+        @WebParam(name = "AddConversionValueRulesRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddConversionValueRulesRequest parameters,
+        @WebParam(name = "AddConversionValueRulesResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<AddConversionValueRulesResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.AddConversionValueRulesResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "AddConversionValueRules", action = "AddConversionValueRules")
+    @WebResult(name = "AddConversionValueRulesResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public AddConversionValueRulesResponse addConversionValueRules(
+        @WebParam(name = "AddConversionValueRulesRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddConversionValueRulesRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetConversionValueRulesByAccountIdResponse>
+     */
+    @WebMethod(operationName = "GetConversionValueRulesByAccountId", action = "GetConversionValueRulesByAccountId")
+    public Response<GetConversionValueRulesByAccountIdResponse> getConversionValueRulesByAccountIdAsync(
+        @WebParam(name = "GetConversionValueRulesByAccountIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetConversionValueRulesByAccountIdRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetConversionValueRulesByAccountId", action = "GetConversionValueRulesByAccountId")
+    public Future<?> getConversionValueRulesByAccountIdAsync(
+        @WebParam(name = "GetConversionValueRulesByAccountIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetConversionValueRulesByAccountIdRequest parameters,
+        @WebParam(name = "GetConversionValueRulesByAccountIdResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetConversionValueRulesByAccountIdResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetConversionValueRulesByAccountIdResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetConversionValueRulesByAccountId", action = "GetConversionValueRulesByAccountId")
+    @WebResult(name = "GetConversionValueRulesByAccountIdResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetConversionValueRulesByAccountIdResponse getConversionValueRulesByAccountId(
+        @WebParam(name = "GetConversionValueRulesByAccountIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetConversionValueRulesByAccountIdRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetConversionValueRulesByIdsResponse>
+     */
+    @WebMethod(operationName = "GetConversionValueRulesByIds", action = "GetConversionValueRulesByIds")
+    public Response<GetConversionValueRulesByIdsResponse> getConversionValueRulesByIdsAsync(
+        @WebParam(name = "GetConversionValueRulesByIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetConversionValueRulesByIdsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetConversionValueRulesByIds", action = "GetConversionValueRulesByIds")
+    public Future<?> getConversionValueRulesByIdsAsync(
+        @WebParam(name = "GetConversionValueRulesByIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetConversionValueRulesByIdsRequest parameters,
+        @WebParam(name = "GetConversionValueRulesByIdsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetConversionValueRulesByIdsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetConversionValueRulesByIdsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetConversionValueRulesByIds", action = "GetConversionValueRulesByIds")
+    @WebResult(name = "GetConversionValueRulesByIdsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetConversionValueRulesByIdsResponse getConversionValueRulesByIds(
+        @WebParam(name = "GetConversionValueRulesByIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetConversionValueRulesByIdsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.AddBrandKitsResponse>
+     */
+    @WebMethod(operationName = "AddBrandKits", action = "AddBrandKits")
+    public Response<AddBrandKitsResponse> addBrandKitsAsync(
+        @WebParam(name = "AddBrandKitsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddBrandKitsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "AddBrandKits", action = "AddBrandKits")
+    public Future<?> addBrandKitsAsync(
+        @WebParam(name = "AddBrandKitsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddBrandKitsRequest parameters,
+        @WebParam(name = "AddBrandKitsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<AddBrandKitsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.AddBrandKitsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "AddBrandKits", action = "AddBrandKits")
+    @WebResult(name = "AddBrandKitsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public AddBrandKitsResponse addBrandKits(
+        @WebParam(name = "AddBrandKitsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddBrandKitsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.UpdateBrandKitsResponse>
+     */
+    @WebMethod(operationName = "UpdateBrandKits", action = "UpdateBrandKits")
+    public Response<UpdateBrandKitsResponse> updateBrandKitsAsync(
+        @WebParam(name = "UpdateBrandKitsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateBrandKitsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "UpdateBrandKits", action = "UpdateBrandKits")
+    public Future<?> updateBrandKitsAsync(
+        @WebParam(name = "UpdateBrandKitsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateBrandKitsRequest parameters,
+        @WebParam(name = "UpdateBrandKitsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<UpdateBrandKitsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.UpdateBrandKitsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "UpdateBrandKits", action = "UpdateBrandKits")
+    @WebResult(name = "UpdateBrandKitsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public UpdateBrandKitsResponse updateBrandKits(
+        @WebParam(name = "UpdateBrandKitsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateBrandKitsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.DeleteBrandKitsResponse>
+     */
+    @WebMethod(operationName = "DeleteBrandKits", action = "DeleteBrandKits")
+    public Response<DeleteBrandKitsResponse> deleteBrandKitsAsync(
+        @WebParam(name = "DeleteBrandKitsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        DeleteBrandKitsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "DeleteBrandKits", action = "DeleteBrandKits")
+    public Future<?> deleteBrandKitsAsync(
+        @WebParam(name = "DeleteBrandKitsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        DeleteBrandKitsRequest parameters,
+        @WebParam(name = "DeleteBrandKitsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<DeleteBrandKitsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.DeleteBrandKitsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "DeleteBrandKits", action = "DeleteBrandKits")
+    @WebResult(name = "DeleteBrandKitsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public DeleteBrandKitsResponse deleteBrandKits(
+        @WebParam(name = "DeleteBrandKitsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        DeleteBrandKitsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.CreateBrandKitRecommendationResponse>
+     */
+    @WebMethod(operationName = "CreateBrandKitRecommendation", action = "CreateBrandKitRecommendation")
+    public Response<CreateBrandKitRecommendationResponse> createBrandKitRecommendationAsync(
+        @WebParam(name = "CreateBrandKitRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        CreateBrandKitRecommendationRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "CreateBrandKitRecommendation", action = "CreateBrandKitRecommendation")
+    public Future<?> createBrandKitRecommendationAsync(
+        @WebParam(name = "CreateBrandKitRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        CreateBrandKitRecommendationRequest parameters,
+        @WebParam(name = "CreateBrandKitRecommendationResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<CreateBrandKitRecommendationResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.CreateBrandKitRecommendationResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "CreateBrandKitRecommendation", action = "CreateBrandKitRecommendation")
+    @WebResult(name = "CreateBrandKitRecommendationResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public CreateBrandKitRecommendationResponse createBrandKitRecommendation(
+        @WebParam(name = "CreateBrandKitRecommendationRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        CreateBrandKitRecommendationRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.AddNewCustomerAcquisitionGoalsResponse>
+     */
+    @WebMethod(operationName = "AddNewCustomerAcquisitionGoals", action = "AddNewCustomerAcquisitionGoals")
+    public Response<AddNewCustomerAcquisitionGoalsResponse> addNewCustomerAcquisitionGoalsAsync(
+        @WebParam(name = "AddNewCustomerAcquisitionGoalsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddNewCustomerAcquisitionGoalsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "AddNewCustomerAcquisitionGoals", action = "AddNewCustomerAcquisitionGoals")
+    public Future<?> addNewCustomerAcquisitionGoalsAsync(
+        @WebParam(name = "AddNewCustomerAcquisitionGoalsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddNewCustomerAcquisitionGoalsRequest parameters,
+        @WebParam(name = "AddNewCustomerAcquisitionGoalsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<AddNewCustomerAcquisitionGoalsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.AddNewCustomerAcquisitionGoalsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "AddNewCustomerAcquisitionGoals", action = "AddNewCustomerAcquisitionGoals")
+    @WebResult(name = "AddNewCustomerAcquisitionGoalsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public AddNewCustomerAcquisitionGoalsResponse addNewCustomerAcquisitionGoals(
+        @WebParam(name = "AddNewCustomerAcquisitionGoalsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddNewCustomerAcquisitionGoalsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.UpdateNewCustomerAcquisitionGoalsResponse>
+     */
+    @WebMethod(operationName = "UpdateNewCustomerAcquisitionGoals", action = "UpdateNewCustomerAcquisitionGoals")
+    public Response<UpdateNewCustomerAcquisitionGoalsResponse> updateNewCustomerAcquisitionGoalsAsync(
+        @WebParam(name = "UpdateNewCustomerAcquisitionGoalsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateNewCustomerAcquisitionGoalsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "UpdateNewCustomerAcquisitionGoals", action = "UpdateNewCustomerAcquisitionGoals")
+    public Future<?> updateNewCustomerAcquisitionGoalsAsync(
+        @WebParam(name = "UpdateNewCustomerAcquisitionGoalsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateNewCustomerAcquisitionGoalsRequest parameters,
+        @WebParam(name = "UpdateNewCustomerAcquisitionGoalsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<UpdateNewCustomerAcquisitionGoalsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.UpdateNewCustomerAcquisitionGoalsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "UpdateNewCustomerAcquisitionGoals", action = "UpdateNewCustomerAcquisitionGoals")
+    @WebResult(name = "UpdateNewCustomerAcquisitionGoalsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public UpdateNewCustomerAcquisitionGoalsResponse updateNewCustomerAcquisitionGoals(
+        @WebParam(name = "UpdateNewCustomerAcquisitionGoalsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateNewCustomerAcquisitionGoalsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetNewCustomerAcquisitionGoalsByAccountIdResponse>
+     */
+    @WebMethod(operationName = "GetNewCustomerAcquisitionGoalsByAccountId", action = "GetNewCustomerAcquisitionGoalsByAccountId")
+    public Response<GetNewCustomerAcquisitionGoalsByAccountIdResponse> getNewCustomerAcquisitionGoalsByAccountIdAsync(
+        @WebParam(name = "GetNewCustomerAcquisitionGoalsByAccountIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetNewCustomerAcquisitionGoalsByAccountIdRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetNewCustomerAcquisitionGoalsByAccountId", action = "GetNewCustomerAcquisitionGoalsByAccountId")
+    public Future<?> getNewCustomerAcquisitionGoalsByAccountIdAsync(
+        @WebParam(name = "GetNewCustomerAcquisitionGoalsByAccountIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetNewCustomerAcquisitionGoalsByAccountIdRequest parameters,
+        @WebParam(name = "GetNewCustomerAcquisitionGoalsByAccountIdResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetNewCustomerAcquisitionGoalsByAccountIdResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetNewCustomerAcquisitionGoalsByAccountIdResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetNewCustomerAcquisitionGoalsByAccountId", action = "GetNewCustomerAcquisitionGoalsByAccountId")
+    @WebResult(name = "GetNewCustomerAcquisitionGoalsByAccountIdResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetNewCustomerAcquisitionGoalsByAccountIdResponse getNewCustomerAcquisitionGoalsByAccountId(
+        @WebParam(name = "GetNewCustomerAcquisitionGoalsByAccountIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetNewCustomerAcquisitionGoalsByAccountIdRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetBrandKitsByAccountIdResponse>
+     */
+    @WebMethod(operationName = "GetBrandKitsByAccountId", action = "GetBrandKitsByAccountId")
+    public Response<GetBrandKitsByAccountIdResponse> getBrandKitsByAccountIdAsync(
+        @WebParam(name = "GetBrandKitsByAccountIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetBrandKitsByAccountIdRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetBrandKitsByAccountId", action = "GetBrandKitsByAccountId")
+    public Future<?> getBrandKitsByAccountIdAsync(
+        @WebParam(name = "GetBrandKitsByAccountIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetBrandKitsByAccountIdRequest parameters,
+        @WebParam(name = "GetBrandKitsByAccountIdResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetBrandKitsByAccountIdResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetBrandKitsByAccountIdResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetBrandKitsByAccountId", action = "GetBrandKitsByAccountId")
+    @WebResult(name = "GetBrandKitsByAccountIdResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetBrandKitsByAccountIdResponse getBrandKitsByAccountId(
+        @WebParam(name = "GetBrandKitsByAccountIdRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetBrandKitsByAccountIdRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetBrandKitsByIdsResponse>
+     */
+    @WebMethod(operationName = "GetBrandKitsByIds", action = "GetBrandKitsByIds")
+    public Response<GetBrandKitsByIdsResponse> getBrandKitsByIdsAsync(
+        @WebParam(name = "GetBrandKitsByIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetBrandKitsByIdsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetBrandKitsByIds", action = "GetBrandKitsByIds")
+    public Future<?> getBrandKitsByIdsAsync(
+        @WebParam(name = "GetBrandKitsByIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetBrandKitsByIdsRequest parameters,
+        @WebParam(name = "GetBrandKitsByIdsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetBrandKitsByIdsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetBrandKitsByIdsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetBrandKitsByIds", action = "GetBrandKitsByIds")
+    @WebResult(name = "GetBrandKitsByIdsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetBrandKitsByIdsResponse getBrandKitsByIds(
+        @WebParam(name = "GetBrandKitsByIdsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetBrandKitsByIdsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetClipchampTemplatesResponse>
+     */
+    @WebMethod(operationName = "GetClipchampTemplates", action = "GetClipchampTemplates")
+    public Response<GetClipchampTemplatesResponse> getClipchampTemplatesAsync(
+        @WebParam(name = "GetClipchampTemplatesRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetClipchampTemplatesRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetClipchampTemplates", action = "GetClipchampTemplates")
+    public Future<?> getClipchampTemplatesAsync(
+        @WebParam(name = "GetClipchampTemplatesRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetClipchampTemplatesRequest parameters,
+        @WebParam(name = "GetClipchampTemplatesResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetClipchampTemplatesResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetClipchampTemplatesResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetClipchampTemplates", action = "GetClipchampTemplates")
+    @WebResult(name = "GetClipchampTemplatesResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetClipchampTemplatesResponse getClipchampTemplates(
+        @WebParam(name = "GetClipchampTemplatesRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetClipchampTemplatesRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetSupportedClipchampAudioResponse>
+     */
+    @WebMethod(operationName = "GetSupportedClipchampAudio", action = "GetSupportedClipchampAudio")
+    public Response<GetSupportedClipchampAudioResponse> getSupportedClipchampAudioAsync(
+        @WebParam(name = "GetSupportedClipchampAudioRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetSupportedClipchampAudioRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetSupportedClipchampAudio", action = "GetSupportedClipchampAudio")
+    public Future<?> getSupportedClipchampAudioAsync(
+        @WebParam(name = "GetSupportedClipchampAudioRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetSupportedClipchampAudioRequest parameters,
+        @WebParam(name = "GetSupportedClipchampAudioResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetSupportedClipchampAudioResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetSupportedClipchampAudioResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetSupportedClipchampAudio", action = "GetSupportedClipchampAudio")
+    @WebResult(name = "GetSupportedClipchampAudioResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetSupportedClipchampAudioResponse getSupportedClipchampAudio(
+        @WebParam(name = "GetSupportedClipchampAudioRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetSupportedClipchampAudioRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetSupportedFontsResponse>
+     */
+    @WebMethod(operationName = "GetSupportedFonts", action = "GetSupportedFonts")
+    public Response<GetSupportedFontsResponse> getSupportedFontsAsync(
+        @WebParam(name = "GetSupportedFontsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetSupportedFontsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetSupportedFonts", action = "GetSupportedFonts")
+    public Future<?> getSupportedFontsAsync(
+        @WebParam(name = "GetSupportedFontsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetSupportedFontsRequest parameters,
+        @WebParam(name = "GetSupportedFontsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetSupportedFontsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetSupportedFontsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetSupportedFonts", action = "GetSupportedFonts")
+    @WebResult(name = "GetSupportedFontsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetSupportedFontsResponse getSupportedFonts(
+        @WebParam(name = "GetSupportedFontsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetSupportedFontsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetHealthCheckResponse>
+     */
+    @WebMethod(operationName = "GetHealthCheck", action = "GetHealthCheck")
+    public Response<GetHealthCheckResponse> getHealthCheckAsync(
+        @WebParam(name = "GetHealthCheckRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetHealthCheckRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetHealthCheck", action = "GetHealthCheck")
+    public Future<?> getHealthCheckAsync(
+        @WebParam(name = "GetHealthCheckRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetHealthCheckRequest parameters,
+        @WebParam(name = "GetHealthCheckResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetHealthCheckResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetHealthCheckResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetHealthCheck", action = "GetHealthCheck")
+    @WebResult(name = "GetHealthCheckResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetHealthCheckResponse getHealthCheck(
+        @WebParam(name = "GetHealthCheckRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetHealthCheckRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetDiagnosticsResponse>
+     */
+    @WebMethod(operationName = "GetDiagnostics", action = "GetDiagnostics")
+    public Response<GetDiagnosticsResponse> getDiagnosticsAsync(
+        @WebParam(name = "GetDiagnosticsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetDiagnosticsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetDiagnostics", action = "GetDiagnostics")
+    public Future<?> getDiagnosticsAsync(
+        @WebParam(name = "GetDiagnosticsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetDiagnosticsRequest parameters,
+        @WebParam(name = "GetDiagnosticsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetDiagnosticsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetDiagnosticsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetDiagnostics", action = "GetDiagnostics")
+    @WebResult(name = "GetDiagnosticsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetDiagnosticsResponse getDiagnostics(
+        @WebParam(name = "GetDiagnosticsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetDiagnosticsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetAnnotationOptOutResponse>
+     */
+    @WebMethod(operationName = "GetAnnotationOptOut", action = "GetAnnotationOptOut")
+    public Response<GetAnnotationOptOutResponse> getAnnotationOptOutAsync(
+        @WebParam(name = "GetAnnotationOptOutRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetAnnotationOptOutRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetAnnotationOptOut", action = "GetAnnotationOptOut")
+    public Future<?> getAnnotationOptOutAsync(
+        @WebParam(name = "GetAnnotationOptOutRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetAnnotationOptOutRequest parameters,
+        @WebParam(name = "GetAnnotationOptOutResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetAnnotationOptOutResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetAnnotationOptOutResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetAnnotationOptOut", action = "GetAnnotationOptOut")
+    @WebResult(name = "GetAnnotationOptOutResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetAnnotationOptOutResponse getAnnotationOptOut(
+        @WebParam(name = "GetAnnotationOptOutRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetAnnotationOptOutRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.UpdateAnnotationOptOutResponse>
+     */
+    @WebMethod(operationName = "UpdateAnnotationOptOut", action = "UpdateAnnotationOptOut")
+    public Response<UpdateAnnotationOptOutResponse> updateAnnotationOptOutAsync(
+        @WebParam(name = "UpdateAnnotationOptOutRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateAnnotationOptOutRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "UpdateAnnotationOptOut", action = "UpdateAnnotationOptOut")
+    public Future<?> updateAnnotationOptOutAsync(
+        @WebParam(name = "UpdateAnnotationOptOutRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateAnnotationOptOutRequest parameters,
+        @WebParam(name = "UpdateAnnotationOptOutResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<UpdateAnnotationOptOutResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.UpdateAnnotationOptOutResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "UpdateAnnotationOptOut", action = "UpdateAnnotationOptOut")
+    @WebResult(name = "UpdateAnnotationOptOutResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public UpdateAnnotationOptOutResponse updateAnnotationOptOut(
+        @WebParam(name = "UpdateAnnotationOptOutRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateAnnotationOptOutRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.AddLinkedInSegmentsResponse>
+     */
+    @WebMethod(operationName = "AddLinkedInSegments", action = "AddLinkedInSegments")
+    public Response<AddLinkedInSegmentsResponse> addLinkedInSegmentsAsync(
+        @WebParam(name = "AddLinkedInSegmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddLinkedInSegmentsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "AddLinkedInSegments", action = "AddLinkedInSegments")
+    public Future<?> addLinkedInSegmentsAsync(
+        @WebParam(name = "AddLinkedInSegmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddLinkedInSegmentsRequest parameters,
+        @WebParam(name = "AddLinkedInSegmentsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<AddLinkedInSegmentsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.AddLinkedInSegmentsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "AddLinkedInSegments", action = "AddLinkedInSegments")
+    @WebResult(name = "AddLinkedInSegmentsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public AddLinkedInSegmentsResponse addLinkedInSegments(
+        @WebParam(name = "AddLinkedInSegmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        AddLinkedInSegmentsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.DeleteLinkedInSegmentsResponse>
+     */
+    @WebMethod(operationName = "DeleteLinkedInSegments", action = "DeleteLinkedInSegments")
+    public Response<DeleteLinkedInSegmentsResponse> deleteLinkedInSegmentsAsync(
+        @WebParam(name = "DeleteLinkedInSegmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        DeleteLinkedInSegmentsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "DeleteLinkedInSegments", action = "DeleteLinkedInSegments")
+    public Future<?> deleteLinkedInSegmentsAsync(
+        @WebParam(name = "DeleteLinkedInSegmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        DeleteLinkedInSegmentsRequest parameters,
+        @WebParam(name = "DeleteLinkedInSegmentsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<DeleteLinkedInSegmentsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.DeleteLinkedInSegmentsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "DeleteLinkedInSegments", action = "DeleteLinkedInSegments")
+    @WebResult(name = "DeleteLinkedInSegmentsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public DeleteLinkedInSegmentsResponse deleteLinkedInSegments(
+        @WebParam(name = "DeleteLinkedInSegmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        DeleteLinkedInSegmentsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.UpdateLinkedInSegmentsResponse>
+     */
+    @WebMethod(operationName = "UpdateLinkedInSegments", action = "UpdateLinkedInSegments")
+    public Response<UpdateLinkedInSegmentsResponse> updateLinkedInSegmentsAsync(
+        @WebParam(name = "UpdateLinkedInSegmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateLinkedInSegmentsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "UpdateLinkedInSegments", action = "UpdateLinkedInSegments")
+    public Future<?> updateLinkedInSegmentsAsync(
+        @WebParam(name = "UpdateLinkedInSegmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateLinkedInSegmentsRequest parameters,
+        @WebParam(name = "UpdateLinkedInSegmentsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<UpdateLinkedInSegmentsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.UpdateLinkedInSegmentsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "UpdateLinkedInSegments", action = "UpdateLinkedInSegments")
+    @WebResult(name = "UpdateLinkedInSegmentsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public UpdateLinkedInSegmentsResponse updateLinkedInSegments(
+        @WebParam(name = "UpdateLinkedInSegmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        UpdateLinkedInSegmentsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetLinkedInSegmentsResponse>
+     */
+    @WebMethod(operationName = "GetLinkedInSegments", action = "GetLinkedInSegments")
+    public Response<GetLinkedInSegmentsResponse> getLinkedInSegmentsAsync(
+        @WebParam(name = "GetLinkedInSegmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetLinkedInSegmentsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetLinkedInSegments", action = "GetLinkedInSegments")
+    public Future<?> getLinkedInSegmentsAsync(
+        @WebParam(name = "GetLinkedInSegmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetLinkedInSegmentsRequest parameters,
+        @WebParam(name = "GetLinkedInSegmentsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetLinkedInSegmentsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetLinkedInSegmentsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetLinkedInSegments", action = "GetLinkedInSegments")
+    @WebResult(name = "GetLinkedInSegmentsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetLinkedInSegmentsResponse getLinkedInSegments(
+        @WebParam(name = "GetLinkedInSegmentsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetLinkedInSegmentsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetCompanyListDetailsResponse>
+     */
+    @WebMethod(operationName = "GetCompanyListDetails", action = "GetCompanyListDetails")
+    public Response<GetCompanyListDetailsResponse> getCompanyListDetailsAsync(
+        @WebParam(name = "GetCompanyListDetailsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetCompanyListDetailsRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetCompanyListDetails", action = "GetCompanyListDetails")
+    public Future<?> getCompanyListDetailsAsync(
+        @WebParam(name = "GetCompanyListDetailsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetCompanyListDetailsRequest parameters,
+        @WebParam(name = "GetCompanyListDetailsResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetCompanyListDetailsResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetCompanyListDetailsResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetCompanyListDetails", action = "GetCompanyListDetails")
+    @WebResult(name = "GetCompanyListDetailsResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetCompanyListDetailsResponse getCompanyListDetails(
+        @WebParam(name = "GetCompanyListDetailsRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetCompanyListDetailsRequest parameters)
+        throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
+    ;
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns jakarta.xml.ws.Response<com.microsoft.bingads.v13.campaignmanagement.GetUetTagAuthKeyResponse>
+     */
+    @WebMethod(operationName = "GetUetTagAuthKey", action = "GetUetTagAuthKey")
+    public Response<GetUetTagAuthKeyResponse> getUetTagAuthKeyAsync(
+        @WebParam(name = "GetUetTagAuthKeyRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetUetTagAuthKeyRequest parameters);
+
+    /**
+     * 
+     * @param asyncHandler
+     * @param parameters
+     * @return
+     *     returns java.util.concurrent.Future<? extends java.lang.Object>
+     */
+    @WebMethod(operationName = "GetUetTagAuthKey", action = "GetUetTagAuthKey")
+    public Future<?> getUetTagAuthKeyAsync(
+        @WebParam(name = "GetUetTagAuthKeyRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetUetTagAuthKeyRequest parameters,
+        @WebParam(name = "GetUetTagAuthKeyResponse", targetNamespace = "", partName = "asyncHandler")
+        AsyncHandler<GetUetTagAuthKeyResponse> asyncHandler);
+
+    /**
+     * 
+     * @param parameters
+     * @return
+     *     returns com.microsoft.bingads.v13.campaignmanagement.GetUetTagAuthKeyResponse
+     * @throws AdApiFaultDetail_Exception
+     * @throws ApiFaultDetail_Exception
+     */
+    @WebMethod(operationName = "GetUetTagAuthKey", action = "GetUetTagAuthKey")
+    @WebResult(name = "GetUetTagAuthKeyResponse", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+    public GetUetTagAuthKeyResponse getUetTagAuthKey(
+        @WebParam(name = "GetUetTagAuthKeyRequest", targetNamespace = "https://bingads.microsoft.com/CampaignManagement/v13", partName = "parameters")
+        GetUetTagAuthKeyRequest parameters)
         throws AdApiFaultDetail_Exception, ApiFaultDetail_Exception
     ;
 
